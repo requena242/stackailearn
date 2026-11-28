@@ -261,7 +261,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Resultado: un correo corto, con [FALTA] donde la nota calla.
    <!-- fuente: prompt chatgpt-notas-a-correo. El prompt convierte notas en correo y plan, marca [FALTA] y no inventa dueños ni fechas. El ejemplo deja los precios como [FALTA] y no convierte en tarea la idea del filtro. -->
-89. (perplexity-investigar-competidor, hilo de 3)
+89. [usado 2026-11-28] (perplexity-investigar-competidor, hilo de 3)
    1/ Lo que casi nadie hace en Perplexity: pedir el mapa y prohibir el informe.
    2/ Prompt listo para copiar:
 
