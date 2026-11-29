@@ -279,7 +279,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Resultado: hipótesis primero. El diff, cuando tú lo pidas.
    <!-- fuente: prompt cursor-depurar-con-contexto. El primer mensaje no edita: hipótesis de más a menos probable, archivos permitidos y el comando lo lanza quien escribe. El diff llega al decir «aplica la hipótesis N». -->
-91. (lovable-primer-prompt-sin-alcance, hilo de 3)
+91. [usado 2026-11-29] (lovable-primer-prompt-sin-alcance, hilo de 3)
    1/ Login, pagos y admin. Tres cosas que el primer prompt de Lovable no debe pedir.
    2/ Prompt listo para copiar:
 
