@@ -270,7 +270,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/prompts/perplexity-investigar-competidor/
    <!-- fuente: prompt perplexity-investigar-competidor. Pide mapa con Hecho, Estimación u Opinión, fuente con fecha y URL, sin top 10 ni informe final. El ejemplo no copia una cifra de precio: hay que abrir la página. -->
-90. (cursor-depurar-con-contexto, suelto)
+90. [usado 2026-11-29] (cursor-depurar-con-contexto, suelto)
    Deja de decirle «arréglalo» a Cursor.
 
    Prompt:
