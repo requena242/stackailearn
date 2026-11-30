@@ -74,7 +74,7 @@ Una fila = un PR. El bot coge la primera `queued`. Estados: `queued` → `in-pr`
 | 68 | Ideogram: primer flujo de imagen con texto | tutorial | `ideogram-primer-flujo` | published | Enlaza ideogram-vs-midjourney-tipografia. Ficha ya existe |
 | 69 | Midjourney vs Leonardo para imágenes | comparativa | `midjourney-vs-leonardo` | published | Mergeado PR #239. Enlaza leonardo-primer-flujo + midjourney-prompts-que-funcionan |
 | 70 | Lovable: primera app a partir de un prompt | tutorial | `lovable-primera-app` | published | Mergeado PR #245 |
-| 71 | v0: primer prototipo de UI | tutorial | `v0-primer-prototipo` | queued | Enlaza cursor-vs-v0-prototipo + v0-vs-lovable-ui |
+| 71 | v0: primer prototipo de UI | tutorial | `v0-primer-prototipo` | in-pr | Enlaza cursor-vs-v0-prototipo + v0-vs-lovable-ui |
 | 72 | Kling vs Runway para un clip | comparativa | `kling-vs-runway-clip` | queued | Enlaza kling-primer-clip + runway-primer-clip |
 | 73 | Grok Bot: primer teammate | tutorial | `grok-bot-primer-teammate` | queued | Enlaza grok-bot-segundo-teammate. No mezclar con el chat web de Grok |
 | 74 | Gemini vs Claude para el día a día | comparativa | `gemini-vs-claude-diario` | queued | Enlaza gemini-vs-chatgpt-diario + grok-vs-claude-diario |

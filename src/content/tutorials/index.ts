@@ -1,4 +1,5 @@
 import type { Tutorial } from "@/types/content";
+import { v0PrimerPrototipo } from "./v0-primer-prototipo";
 import { lovablePrimeraApp } from "./lovable-primera-app";
 import { ideogramPrimerFlujo } from "./ideogram-primer-flujo";
 import { makePrimeraAutomatizacion } from "./make-primera-automatizacion";
@@ -50,6 +51,7 @@ import { runwayPrimerClip } from "./runway-primer-clip";
 import { grokBotPrimer } from "./supporting";
 
 export const catalogTutorials: Tutorial[] = [
+  v0PrimerPrototipo,
   lovablePrimeraApp,
   ideogramPrimerFlujo,
   makePrimeraAutomatizacion,
