@@ -288,7 +288,7 @@ Desde el #60. El siguiente sin usar es el primer n√∫mero que no lleva `[usado ‚Ä
 
    https://stackailearn.com/es/prompts/lovable-primer-prompt-sin-alcance/
    <!-- fuente: prompt lovable-primer-prompt-sin-alcance. El primer mensaje nombra 1 o 2 pantallas y deja fuera login, base de datos, pagos y admin. El ejemplo acaba en preview, sin publicar. -->
-92. (notebooklm-briefing-de-fuentes, suelto)
+92. [usado 2026-11-30] (notebooklm-briefing-de-fuentes, suelto)
    Para un briefing con cita, ChatGPT pierde. Gana NotebookLM.
 
    Prompt:
