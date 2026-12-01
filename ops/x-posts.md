@@ -297,7 +297,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Resultado: un briefing citado. Lo que no subiste, no entra.
    <!-- fuente: prompt notebooklm-briefing-de-fuentes. NotebookLM responde solo con las fuentes del cuaderno, cita cada afirmación y marca [NO ESTÁ EN LAS FUENTES]. No busca en la web. -->
-80. (ideogram-primer-flujo, suelto)
+80. [usado 2026-12-01] (ideogram-primer-flujo, suelto)
    Magic Prompt reescribe tu póster antes de que lo veas. En Ideogram viene encendido y puede traducir tu prompt al inglés.
 
    Apágalo antes de Generate. Elige Ideogram 4.5 o 4.0: en Auto no hay interruptor. El titular, entre comillas y cerca del inicio.
