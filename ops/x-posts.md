@@ -304,7 +304,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/ideogram-primer-flujo/
    <!-- fuente: tutorial ideogram-primer-flujo. Magic Prompt empieza encendido y puede traducir el prompt al inglés. Auto no tiene el interruptor; 4.5 y 4.0 sí. Texto entre comillas y cerca del inicio del prompt. -->
-81. (make-primera-automatizacion, suelto)
+81. [usado 2026-12-01] (make-primera-automatizacion, suelto)
    No actives el escenario de Make a ciegas. El horario cambia cuántas veces se comprueba la hoja, y cada chequeo de Watch New Rows es 1 operación.
 
    Antes: una fila de muestra, Run once y leer las burbujas. Activate scenario va el último.
