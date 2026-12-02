@@ -4507,6 +4507,179 @@ export const comparisons: Comparison[] = [
       },
     },
   },
+  {
+    slug: "kling-vs-runway-clip",
+    toolSlugs: ["kling", "runway"],
+    updatedAt: "2026-12-02",
+    copy: {
+      es: {
+        title: "Kling vs Runway para un clip (2026)",
+        excerpt:
+          "Los dos animan un still que ya existe. Kling documenta sujeto + movimiento y un modo más rápido para la primera salida. Runway documenta la prueba en Gen-4 Turbo, a 5 créditos por segundo, antes de subir de modelo.",
+        verdict:
+          "Para el primer clip cuando quieres contar el coste antes de generar — una acción, una cámara, 5 segundos — Runway. La guía Creating with Gen-4 Video (Runway la marca como generación anterior y apunta a Gen-4.5) recomienda probar en Turbo: 5 créditos por segundo, 25 créditos en 5 segundos. El texto describe el movimiento, porque el encuadre ya está en la imagen. El flujo está en runway-primer-clip. Pasa a Gen-4 (12 créditos por segundo) o a Gen-4.5 (12 créditos por segundo, plan Standard o superior) solo cuando ese gesto ya se lee. Para el primer clip cuando el still es la escena y diriges al sujeto con la fórmula publicada — sujeto + movimiento — Kling. La guía Image-to-Video (24 de noviembre de 2025) dice que la escena ya está en la foto y que Standard Mode saca el vídeo más rápido que Professional Mode. El flujo está en kling-primer-clip: unos 5 segundos y dos o tres tomas en el modo más rápido. La guía de Kling 4.0 mantiene ese camino en Keyframes (primer fotograma), con duración de 3 a 30 segundos y 10 por defecto; el tutorial acorta la primera prueba a propósito. Si el JPG aún no existe, midjourney-prompts-que-funcionan. Ninguno de los dos monta el spot.",
+        rows: [
+          {
+            label: "Mejor para",
+            values: [
+              "Un clip desde un still en el que el prompt nombra al sujeto y su movimiento. La guía Image-to-Video lo deja así: la escena ya está en la foto",
+              "Una prueba con el coste escrito: Gen-4 Turbo, 5 segundos, una acción y una cámara. La guía de Gen-4 pide que el texto hable del movimiento",
+            ],
+          },
+          {
+            label: "Dónde se genera",
+            values: [
+              "Web en klingai.com. La ficha del catálogo lista también iOS y Android. En Kling 4.0 hay dos entradas que no se combinan en la misma generación: Omni Reference (por defecto) y Keyframes",
+              "Web en runwayml.com, en Generate Video, con el still como primer fotograma. La guía de Gen-4 lista Web e iOS App. La guía de Gen-4.5 lista Web",
+            ],
+          },
+          {
+            label: "Cómo se dirige el clip",
+            values: [
+              "Fórmula de la guía Image-to-Video: sujeto + movimiento y, si hace falta, fondo + movimiento. Frases simples y un movimiento que quepa en la foto. Si el texto se aleja mucho de la imagen, la guía avisa de un corte de cámara. En Keyframes de Kling 4.0 el primer fotograma se escribe así: la imagen es el primer fotograma y el texto dice lo que pasa después",
+              "La guía de Gen-4: el prompt va casi entero al movimiento, porque sujeto, composición, color, luz y estilo ya están en la imagen. runway-primer-clip lo concreta en una acción y una cámara. En imagen-a-vídeo, la guía de Gen-4.5 pide el movimiento de la escena",
+            ],
+          },
+          {
+            label: "Primer flujo",
+            values: [
+              "kling-primer-clip (15 min): still que ya funciona, imagen-a-vídeo, sujeto + movimiento, unos 5 s, 2–3 tomas en el modo más rápido y descarga del keeper",
+              "runway-primer-clip (15 min): Generate Video, Gen-4 Turbo, una acción y una cámara, 5 s, 2–3 tomas y export del keeper. Gen-4.5 queda para cuando el gesto ya funciona en Turbo",
+            ],
+          },
+          {
+            label: "Duración y modo de prueba",
+            values: [
+              "La guía Image-to-Video documenta 5 s o 10 s, Standard Mode (salida más rápida) y Professional Mode (calidad visual mayor), y relaciones 16:9, 9:16 y 1:1. Kling 4.0 Keyframes documenta 3–30 s en pasos de 1 s, por defecto 10 s, y 720p, 1080p o 4K. kling-primer-clip se queda en unos 5 s y deja fuera del intento 1 el multi-shot, el audio nativo y las referencias de elemento. En la sección de vídeo largo de la guía de Kling 4.0, el multi-shot viene activado por defecto en una generación de 3 a 30 s",
+              "Gen-4 y Gen-4 Turbo: 5 s o 10 s. La guía dice que una acción simple cabe en 5 s y que varios movimientos se benefician de 10 s. Turbo: 5 créditos por segundo (5 s = 25 créditos; 10 s = 50). Gen-4: 12 créditos por segundo (5 s = 60; 10 s = 120). Recomiendan probar en Turbo y pasar a Gen-4 si hace falta. Gen-4 exige imagen de entrada. Gen-4.5: de 2 a 10 s, 12 créditos por segundo, salida a 720p",
+            ],
+          },
+          {
+            label: "Cómo se cuenta el uso",
+            values: [
+              "Créditos o generaciones, según la política vigente del sitio. La ficha avisa de que el cupo, la marca de agua y la resolución del acceso gratuito cambian. La guía Image-to-Video no publica cuántos créditos gasta un clip de 5 s. Las cifras de plan están en klingai.com/membership/membership-plan",
+              "Créditos del producto, separados de los créditos de la API (guía How do credits work). Free: 125 créditos de un solo depósito, no caducan. Standard: 625 al mes. Pro y Unlimited: 2.250. Max: 9.500. Team: 6.900 por asiento, compartidos. En Standard, Pro y Unlimited los créditos del mes caducan en la fecha de facturación. Un clip de 5 s en Gen-4 Turbo son 25 créditos: 125 ÷ 25 = 5 tomas de ese tipo si no gastas el saldo en otra generación. Gen-4.5 a 5 s son 60 créditos",
+            ],
+          },
+          {
+            label: "Riesgo",
+            values: [
+              "La guía Image-to-Video dice que la física compleja (un bote, un lanzamiento alto) sigue siendo difícil, y que un prompt muy lejos de la foto puede forzar un corte. La ficha añade manos, texto en pantalla y acciones imposibles. Subir de modo o de duración con un gesto que no se lee en la prueba corta gasta el cupo en el mismo fallo",
+              "Abrir Gen-4.5 o pedir 10 s antes de que el gesto se lea. Gen-4.5 no está en el plan Free: pide Standard o superior y va a 12 créditos por segundo. La ficha: manos, texto y física fina siguen fallando. En Free no se pueden comprar créditos extra",
+            ],
+          },
+          {
+            label: "Plan de entrada",
+            values: [
+              "Acceso gratuito con créditos o generaciones diarias, según la ficha. Los planes de pago suelen quitar la marca de agua y ampliar duración o calidad. Revisa klingai.com/membership/membership-plan antes de prometer un entregable. No hay URL de afiliado de Kling en el catálogo: el enlace de la ficha es la oficial",
+              "Plan Free con el depósito de 125 créditos. La prueba documentada es Gen-4 Turbo a 5 s (25 créditos). Gen-4.5 exige Standard o superior. La guía de créditos nombra después Standard, Pro, Unlimited, Max y Team",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "¿Por cuál empiezo?",
+            a: "Si el still ya está y quieres una primera toma con el coste escrito — 25 créditos en Gen-4 Turbo, 5 segundos, una acción y una cámara — runway-primer-clip. Si quieres la fórmula sujeto + movimiento de la guía Image-to-Video, o abres Kling en el móvil, kling-primer-clip. Si aún no hay JPG, midjourney-prompts-que-funcionan. Si ya tienes créditos en una de las dos, la ficha de Kling deja probar el gesto ahí.",
+          },
+          {
+            q: "¿Cuál es más barato?",
+            a: "Esta página no elige un ganador de precio. Runway publica créditos por segundo: Turbo a 5, Gen-4 y Gen-4.5 a 12, y un depósito Free de 125. Kling no publica, en la guía Image-to-Video, cuántos créditos gasta un clip de 5 s. El cupo gratuito y lo que incluye cada plan están en klingai.com/membership/membership-plan. Dibuja duración, modo y si el clip puede llevar marca de agua, y lee esa página junto a la guía How do credits work de Runway.",
+          },
+          {
+            q: "¿Empiezo en texto-a-vídeo?",
+            a: "No para el primer clip útil. La guía Image-to-Video de Kling dice que la escena ya está en la foto y que el texto va al sujeto y al movimiento. La guía de Gen-4 dice lo mismo del encuadre: el prompt describe el movimiento. kling-primer-clip y runway-primer-clip empiezan subiendo el still. Texto-a-vídeo existe en las dos; en Kling 4.0 también entra por Omni Reference.",
+          },
+          {
+            q: "¿Uno sustituye al otro?",
+            a: "No en el mismo primer paso, y ninguno sustituye un editor. kling-primer-clip es sujeto + movimiento y una prueba corta. runway-primer-clip es Gen-4 Turbo, una acción y una cámara. El mismo JPG en las dos es la prueba que deja kling-primer-clip para ver qué gesto se lee, no una nota de calidad. El montaje, el color y la locución van fuera. Si la duda es still contra clip, midjourney-vs-runway. Para el reparto still, motion y voz, mejores-herramientas-ia-video: ahí el motion documentado es Runway.",
+          },
+        ],
+      },
+      en: {
+        title: "Kling vs Runway for a clip (2026)",
+        excerpt:
+          "Both animate a still that already exists. Kling documents subject + movement and a faster mode for the first output. Runway documents the test on Gen-4 Turbo, at 5 credits per second, before you step up a model.",
+        verdict:
+          "For a first clip when you want the cost counted before you generate — one action, one camera, 5 seconds — Runway. The Creating with Gen-4 Video guide (Runway marks it as an older generation and points to Gen-4.5) recommends testing in Turbo: 5 credits per second, 25 credits for 5 seconds. The text describes motion, because the frame is already in the image. The flow is runway-primer-clip. Move to Gen-4 (12 credits per second) or Gen-4.5 (12 credits per second, Standard plan or higher) only once that gesture already reads. For a first clip when the still is the scene and you direct the subject with the published formula — subject + movement — Kling. The Image-to-Video guide (24 November 2025) says the scene is already in the photo and that Standard Mode outputs video faster than Professional Mode. The flow is kling-primer-clip: about 5 seconds and two or three takes in the faster mode. The Kling 4.0 guide keeps that path in Keyframes (first frame), with a duration of 3 to 30 seconds and a default of 10; the tutorial shortens the first test on purpose. If the JPG does not exist yet, midjourney-prompts-que-funcionan. Neither one edits the spot.",
+        rows: [
+          {
+            label: "Best for",
+            values: [
+              "A clip from a still where the prompt names the subject and its movement. The Image-to-Video guide puts it that way: the scene is already in the photo",
+              "A test with the cost written down: Gen-4 Turbo, 5 seconds, one action and one camera. The Gen-4 guide asks the text to talk about motion",
+            ],
+          },
+          {
+            label: "Where you generate",
+            values: [
+              "Web at klingai.com. The catalog card also lists iOS and Android. Kling 4.0 has two entries that do not combine in the same generation: Omni Reference (the default) and Keyframes",
+              "Web at runwayml.com, in Generate Video, with the still as the first frame. The Gen-4 guide lists Web and the iOS App. The Gen-4.5 guide lists Web",
+            ],
+          },
+          {
+            label: "How you steer the clip",
+            values: [
+              "Formula from the Image-to-Video guide: subject + movement and, if needed, background + movement. Simple sentences and a movement that fits the photo. If the text strays far from the image, the guide warns of a camera cut. In Kling 4.0 Keyframes the first frame is written like this: the image is the first frame and the text says what happens next",
+              "The Gen-4 guide: the prompt is almost entirely motion, because subject, composition, color, light and style are already in the image. runway-primer-clip makes that one action and one camera. For image-to-video, the Gen-4.5 guide asks for the motion of the scene",
+            ],
+          },
+          {
+            label: "First flow",
+            values: [
+              "kling-primer-clip (15 min): a still that already works, image-to-video, subject + movement, about 5 s, 2–3 takes in the faster mode and a download of the keeper",
+              "runway-primer-clip (15 min): Generate Video, Gen-4 Turbo, one action and one camera, 5 s, 2–3 takes and an export of the keeper. Gen-4.5 waits until the gesture already works in Turbo",
+            ],
+          },
+          {
+            label: "Duration and test mode",
+            values: [
+              "The Image-to-Video guide documents 5 s or 10 s, Standard Mode (faster output) and Professional Mode (higher visual quality), and ratios 16:9, 9:16 and 1:1. Kling 4.0 Keyframes documents 3–30 s in 1 s steps, default 10 s, and 720p, 1080p or 4K. kling-primer-clip stays near 5 s and leaves multi-shot, native audio and element references off attempt 1. In the long-form section of the Kling 4.0 guide, multi-shot is on by default for a 3 to 30 s generation",
+              "Gen-4 and Gen-4 Turbo: 5 s or 10 s. The guide says a simple action fits in 5 s and that several movements benefit from 10 s. Turbo: 5 credits per second (5 s = 25 credits; 10 s = 50). Gen-4: 12 credits per second (5 s = 60; 10 s = 120). They recommend testing in Turbo and moving to Gen-4 if you need to. Gen-4 requires an input image. Gen-4.5: 2 to 10 s, 12 credits per second, 720p output",
+            ],
+          },
+          {
+            label: "How usage is counted",
+            values: [
+              "Credits or generations, under the site’s current policy. The card warns that the free allowance, watermark and resolution can change. The Image-to-Video guide does not publish how many credits a 5 s clip spends. Plan figures are on klingai.com/membership/membership-plan",
+              "Product credits, separate from API credits (How do credits work). Free: a one-time deposit of 125 credits that does not expire. Standard: 625 a month. Pro and Unlimited: 2,250. Max: 9,500. Team: 6,900 per seat, shared. On Standard, Pro and Unlimited the month’s credits expire on the billing date. A 5 s Gen-4 Turbo clip is 25 credits: 125 ÷ 25 = 5 takes of that kind if you do not spend the balance on another generation. Gen-4.5 at 5 s is 60 credits",
+            ],
+          },
+          {
+            label: "Risk",
+            values: [
+              "The Image-to-Video guide says complex physics (a bounce, a high throw) is still hard, and that a prompt far from the photo can force a cut. The card adds hands, on-screen type and impossible actions. Stepping up mode or duration on a gesture that does not read in the short test spends the allowance on the same failure",
+              "Opening Gen-4.5 or asking for 10 s before the gesture reads. Gen-4.5 is not on the Free plan: it requires Standard or higher and costs 12 credits per second. The card: hands, type and fine physics still fail. On Free you cannot buy extra credits",
+            ],
+          },
+          {
+            label: "Entry plan",
+            values: [
+              "Free access with credits or daily generations, per the card. Paid plans typically remove the watermark and extend duration or quality. Check klingai.com/membership/membership-plan before you promise a deliverable. There is no Kling affiliate URL in the catalog: the card links to the official site",
+              "The Free plan with the 125-credit deposit. The documented test is Gen-4 Turbo at 5 s (25 credits). Gen-4.5 requires Standard or higher. The credits guide names Standard, Pro, Unlimited, Max and Team after that",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Which one do I start with?",
+            a: "If the still is ready and you want a first take with the cost written down — 25 credits on Gen-4 Turbo, 5 seconds, one action and one camera — runway-primer-clip. If you want the subject + movement formula from the Image-to-Video guide, or you open Kling on a phone, kling-primer-clip. If there is no JPG yet, midjourney-prompts-que-funcionan. If you already have credits in one of them, the Kling card says to test the gesture there.",
+          },
+          {
+            q: "Which one is cheaper?",
+            a: "This page does not pick a price winner. Runway publishes credits per second: Turbo at 5, Gen-4 and Gen-4.5 at 12, and a Free deposit of 125. Kling does not publish, in the Image-to-Video guide, how many credits a 5 s clip spends. The free allowance and what each plan includes are on klingai.com/membership/membership-plan. Sketch duration, mode and whether the clip can carry a watermark, and read that page next to Runway’s How do credits work guide.",
+          },
+          {
+            q: "Do I start in text-to-video?",
+            a: "Not for the first useful clip. Kling’s Image-to-Video guide says the scene is already in the photo and the text goes to the subject and the movement. The Gen-4 guide says the same about the frame: the prompt describes motion. kling-primer-clip and runway-primer-clip both start by uploading the still. Text-to-video exists in both; on Kling 4.0 it also enters through Omni Reference.",
+          },
+          {
+            q: "Does one replace the other?",
+            a: "Not for the same first step, and neither replaces an editor. kling-primer-clip is subject + movement and a short test. runway-primer-clip is Gen-4 Turbo, one action and one camera. The same JPG in both is the test kling-primer-clip leaves for seeing which gesture reads, not a quality score. Edit, color and voiceover happen elsewhere. If the question is still versus clip, midjourney-vs-runway. For the split across still, motion and voice, mejores-herramientas-ia-video: the motion role documented there is Runway.",
+          },
+        ],
+      },
+    },
+  },
 ];
 
 export function getComparison(slug: string) {
