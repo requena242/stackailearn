@@ -309,7 +309,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Antes: una fila de muestra, Run once y leer las burbujas. Activate scenario va el último.
    <!-- fuente: tutorial make-primera-automatizacion. El intervalo cambia el consumo del disparador; Watch New Rows cuenta 1 operación por chequeo. Fila de muestra, Run once y leer burbujas; Activate scenario solo después. -->
-82. (ideogram-primer-flujo, suelto)
+82. [usado 2026-12-02] (ideogram-primer-flujo, suelto)
    Una letra mal en el póster de Ideogram no obliga a repetirlo todo. Si la escena te vale, abre Studio y usa Layerize text: el texto pasa a capas editables.
 
    Es beta y falla con letra decorativa: verás «No text layers were created». Revisa el fondo reconstruido.
