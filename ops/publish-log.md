@@ -85,3 +85,4 @@ Una línea por página mergeada.
 | 2026-11-25 | comparativa | midjourney-vs-leonardo | Midjourney vs Leonardo para imágenes (2026) | https://stackailearn.com/es/compare/midjourney-vs-leonardo/ | https://stackailearn.com/en/compare/midjourney-vs-leonardo/ |
 | 2026-11-27 | tutorial | lovable-primera-app | Lovable: primera app a partir de un prompt | https://stackailearn.com/es/tutorials/lovable-primera-app/ | https://stackailearn.com/en/tutorials/lovable-primera-app/ |
 | 2026-11-30 | tutorial | v0-primer-prototipo | v0: primer prototipo de UI | https://stackailearn.com/es/tutorials/v0-primer-prototipo/ | https://stackailearn.com/en/tutorials/v0-primer-prototipo/ |
+| 2026-12-02 | comparativa | kling-vs-runway-clip | Kling vs Runway para un clip (2026) | https://stackailearn.com/es/compare/kling-vs-runway-clip/ | https://stackailearn.com/en/compare/kling-vs-runway-clip/ |
