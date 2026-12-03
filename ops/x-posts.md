@@ -342,3 +342,57 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/hermes-agent-primer-flujo/
    <!-- fuente: tutorial hermes-agent-primer-flujo. Un bot mudo en Telegram casi nunca es Telegram: modelo corto de contexto, setup a medias o gateway sobre un CLI roto. Flujo: install, modelo con ≥64K, chat con tools, doctor; gateway y cron al segundo día. -->
+93. (midjourney-prompts-que-funcionan, hilo de 3)
+   1/ «Cinematic, 8k, masterpiece» es el error caro. Midjourney te devuelve el mismo café de stock.
+   2/ Sujeto, ángulo, luz, fondo y una exclusión. Copia este plano:
+
+   [sujeto concreto], [plano y ángulo], [luz], [fondo], sin [exclusión] --ar [9:16, 4:5 o 16:9]
+   3/ No elijas el still que más brilla. Elige el que respeta sujeto, ángulo y luz. En la siguiente cambia solo la luz o solo la cámara.
+
+   https://stackailearn.com/es/tutorials/midjourney-prompts-que-funcionan/
+   <!-- fuente: tutorial midjourney-prompts-que-funcionan. Orden: sujeto, plano y ángulo, luz, fondo y una exclusión, con --ar según el destino (9:16 stories, 4:5 feed, 16:9 web). Sin cinematic, ultra detailed, masterpiece ni 8k. El grid se elige por sujeto, ángulo y luz. La siguiente iteración cambia un solo eje: luz o cámara. -->
+94. (v0-primer-prototipo, hilo de 2)
+   1/ ¿La app entera o una pantalla? En el primer prompt de v0 gana la pantalla.
+
+   Prompt:
+
+   Primera versión de [pantalla]: [qué hace], para [quién]. Solo estas piezas: [lista]. Datos de muestra. Fuera: login y base de datos. Next.js, TypeScript, Tailwind CSS y shadcn/ui.
+   2/ De ese prompt a la preview del sandbox. La URL de producción sale al pulsar Publish.
+
+   https://stackailearn.com/es/tutorials/v0-primer-prototipo/
+   <!-- fuente: tutorial v0-primer-prototipo. Start with UI: una pantalla, datos de muestra, sin login ni base de datos, con Next.js, TypeScript, Tailwind CSS y shadcn/ui. La preview corre en el sandbox. La URL de producción aparece al pulsar Publish. -->
+95. (ideogram-primer-flujo, suelto)
+   Casi nadie lo hace en Ideogram: titular en inglés, entre comillas, al principio.
+
+   A poster. At the top, the words "[TITULAR]" in bold sans-serif, [color] on a [fondo].
+
+   Resultado: el titular que coincide. Una letra de más invalida el póster. Apaga Magic Prompt en 4.5 o 4.0.
+   <!-- fuente: tutorial ideogram-primer-flujo. Patrón: A poster. At the top, the words "OPEN DAILY" in bold sans-serif, titular entre comillas y cerca del inicio. El texto sale con más precisión en inglés; un acento puede fallar y hay que leerlo letra a letra. Magic Prompt empieza encendido y reescribe el prompt: se apaga en Ideogram 4.5 o 4.0. Auto no tiene ese interruptor. Una letra de más invalida el póster. -->
+96. (kling-primer-clip, suelto)
+   En Kling el JPG ya trae el estilo. El prompt solo trae el gesto.
+
+   Prompt:
+
+   [Sujeto] [un solo movimiento]. Cámara fija. No repitas luz ni estilo.
+
+   Resultado: imagen-a-vídeo, dos o tres tomas de unos 5 s. Si fallan igual, cambia el verbo, no el modo.
+
+   https://stackailearn.com/es/tutorials/kling-primer-clip/
+   <!-- fuente: tutorial kling-primer-clip. Imagen-a-vídeo desde un still. Fórmula sujeto + movimiento, sin repetir luz ni estilo. Unos 5 segundos y dos o tres tomas. Si las tres fallan igual, cambia el verbo antes de subir de modo o de duración. -->
+97. (gemini-workspace-primer-flujo, hilo de 3)
+   1/ De «contesta este correo» a una lista que puedes señalar en el hilo.
+   2/ Pega esto en Pregunta a Gemini, con el hilo abierto:
+
+   Resume solo este hilo abierto, sin borrador y sin recomendaciones. Lista: decisiones ya tomadas, preguntas abiertas, fechas, nombres y cualquier frase que suene a compromiso. Si no lo ves en el hilo, escribe «no consta».
+   3/ No redactes el correo todavía. Señala cada fecha y cada nombre. Lo que no esté se queda en «no consta».
+
+   https://stackailearn.com/es/tutorials/gemini-workspace-primer-flujo/
+   <!-- fuente: tutorial gemini-workspace-primer-flujo. Primer mensaje de Pregunta a Gemini, con el hilo abierto: resumen sin borrador ni recomendaciones, con «no consta» si el dato no está. Fechas, nombres y cifras se contrastan con los mensajes antes de redactar. -->
+98. (grok-bot-primera-rutina, hilo de 2)
+   1/ Objetivo, formato, límites y dónde parar:
+
+   Objetivo: [entregable]. Fuentes: [dónde mirar]. Formato: [cómo devolverlo]. No toques producción, envíos ni borrado. Si no hay datos nuevos, responde «sin cambios» en tres líneas. Para en un borrador y espera mi OK.
+   2/ Grok Bot no es el chat de Grok. Sale un borrador, en el Bot de ese oficio y en horario laborable. No programes la rutina hasta que te haya salido igual dos veces.
+
+   https://stackailearn.com/es/tutorials/grok-bot-primera-rutina/
+   <!-- fuente: tutorial grok-bot-primera-rutina. La intención lleva objetivo, fuentes, formato, límites (producción, envíos, borrado) y parada en un borrador. Si no hay datos nuevos, responder «sin cambios» en tres líneas. Horario laborable, no de madrugada. Grok Bot no es el chat de Grok. -->
