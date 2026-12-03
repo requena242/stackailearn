@@ -314,7 +314,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Es beta y falla con letra decorativa: verás «No text layers were created». Revisa el fondo reconstruido.
    <!-- fuente: tutorial ideogram-primer-flujo. Studio > Layerize text da capas editables; está en beta; con letra estilizada puede salir No text layers were created; revisar palabras y fondo reconstruido. -->
-83. (claude-escritura-larga, suelto)
+83. [usado 2026-12-03] (claude-escritura-larga, suelto)
    «Reescribe esto» le quita la voz a tu texto. Claude lo deja en tono de comunicado y a veces cambia cifras.
 
    Pide primero el mapa: tesis, secciones, repeticiones. Pega un párrafo tuyo como ejemplo de voz. Reescribe una sección por mensaje.
