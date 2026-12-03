@@ -321,7 +321,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/claude-escritura-larga/
    <!-- fuente: tutorial claude-escritura-larga. Un rewrite global alisa repeticiones útiles, cambia cifras y deja un registro único. Primero el mapa (tesis, secciones, repeticiones y frases flojas) sin reescribir. Voz fijada con un párrafo de ejemplo, no con adjetivos. Una sección por mensaje. -->
-84. (chatgpt-analizar-excel, suelto)
+84. [usado 2026-12-03] (chatgpt-analizar-excel, suelto)
    «Analízame este Excel» da un resumen que suena cerrado y no cuadra. ChatGPT lee .xls, .xlsx y .csv, pero no firma el número.
 
    Una sola tabla, cabeceras en la fila 1, sin preámbulo. Pide el mapa de columnas y contrasta tres cifras en el original.
