@@ -328,7 +328,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/chatgpt-analizar-excel/
    <!-- fuente: tutorial chatgpt-analizar-excel. Acepta .xls, .xlsx y .csv. El primer resumen mezcla totales que no cuadran. Una sola tabla con cabeceras en la fila 1; borrar el preámbulo del CSV exportado. Pedir mapa de hojas y columnas y contrastar tres cifras en el archivo. -->
-85. (cursor-cloud-agent-primer-pr, hilo de 3)
+85. [usado 2026-12-04] (cursor-cloud-agent-primer-pr, hilo de 3)
    1/ Delegar un cambio a Cursor Cloud Agent sin que te devuelva un PR enorme. Tres pasos.
    2/ Encarga un objetivo acotado: un fix de test, un typo en docs o un bug con síntoma reproducible. Con criterios de éxito, no una receta de líneas.
    3/ El agente trabaja en una rama en la nube y abre el PR. Tú revisas el diff, los checks y el alcance en GitHub antes de mergear, no el párrafo del chat.
