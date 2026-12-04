@@ -17,6 +17,7 @@ import { notionAiBasesDatos } from "./notion-ai-bases-datos";
 import { chatgptProjectsPrimerFlujo } from "./chatgpt-projects-primer-flujo";
 import { chatgptProjectsOrganizarTrabajo } from "./chatgpt-projects-organizar-trabajo";
 import { cursorCloudAgentPrimerPr } from "./cursor-cloud-agent-primer-pr";
+import { grokBotPrimerTeammate } from "./grok-bot-primer-teammate";
 import { grokBotPrimeraRutina } from "./grok-bot-primera-rutina";
 import { grokBotSegundoTeammate } from "./grok-bot-segundo-teammate";
 import { claudeAnalizarPdf } from "./claude-analizar-pdf";
@@ -48,7 +49,6 @@ import { elevenlabsPrimerVoiceover } from "./elevenlabs-primer-voiceover";
 import { sunoPrimerTema } from "./suno-primer-tema";
 import { sunoVariacionesStems } from "./suno-variaciones-stems";
 import { runwayPrimerClip } from "./runway-primer-clip";
-import { grokBotPrimer } from "./supporting";
 
 export const catalogTutorials: Tutorial[] = [
   v0PrimerPrototipo,
@@ -92,7 +92,7 @@ export const catalogTutorials: Tutorial[] = [
   notionAiPrimerFlujo,
   grokBusquedaTiempoReal,
   grokPrimerFlujo,
-  grokBotPrimer,
+  grokBotPrimerTeammate,
   hermesAgentPrimer,
   hermesAgentSegundoFlujo,
   chatgptPrimerosPasos,
