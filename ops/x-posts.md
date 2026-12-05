@@ -335,7 +335,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/cursor-cloud-agent-primer-pr/
    <!-- fuente: tutorial cursor-cloud-agent-primer-pr. Cloud Agent corre en una máquina aislada de Cursor, clona el repo de GitHub y entrega rama y PR. Sin criterios claros hace un PR enorme. Primer encargo acotado: fix de test, typo en docs, bug con síntoma reproducible. Revisar diff, checks y alcance en GitHub antes de mergear. -->
-86. (hermes-agent-primer-flujo, suelto)
+86. [usado 2026-12-05] (hermes-agent-primer-flujo, suelto)
    Si tu bot de Telegram no responde, casi nunca es Telegram. Es un modelo con poco contexto o un setup a medias.
 
    En Hermes Agent: instala, elige un modelo de 64K o más, comprueba un chat con tools y pasa hermes doctor. El gateway, el segundo día.
