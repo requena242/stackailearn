@@ -342,7 +342,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/hermes-agent-primer-flujo/
    <!-- fuente: tutorial hermes-agent-primer-flujo. Un bot mudo en Telegram casi nunca es Telegram: modelo corto de contexto, setup a medias o gateway sobre un CLI roto. Flujo: install, modelo con ≥64K, chat con tools, doctor; gateway y cron al segundo día. -->
-93. (midjourney-prompts-que-funcionan, hilo de 3)
+93. [usado 2026-12-05] (midjourney-prompts-que-funcionan, hilo de 3)
    1/ «Cinematic, 8k, masterpiece» es el error caro. Midjourney te devuelve el mismo café de stock.
    2/ Sujeto, ángulo, luz, fondo y una exclusión. Copia este plano:
 
