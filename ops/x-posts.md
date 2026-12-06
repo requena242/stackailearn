@@ -351,7 +351,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/midjourney-prompts-que-funcionan/
    <!-- fuente: tutorial midjourney-prompts-que-funcionan. Orden: sujeto, plano y ángulo, luz, fondo y una exclusión, con --ar según el destino (9:16 stories, 4:5 feed, 16:9 web). Sin cinematic, ultra detailed, masterpiece ni 8k. El grid se elige por sujeto, ángulo y luz. La siguiente iteración cambia un solo eje: luz o cámara. -->
-94. (v0-primer-prototipo, hilo de 2)
+94. [usado 2026-12-06] (v0-primer-prototipo, hilo de 2)
    1/ ¿La app entera o una pantalla? En el primer prompt de v0 gana la pantalla.
 
    Prompt:
