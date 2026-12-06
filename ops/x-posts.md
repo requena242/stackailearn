@@ -361,7 +361,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/v0-primer-prototipo/
    <!-- fuente: tutorial v0-primer-prototipo. Start with UI: una pantalla, datos de muestra, sin login ni base de datos, con Next.js, TypeScript, Tailwind CSS y shadcn/ui. La preview corre en el sandbox. La URL de producción aparece al pulsar Publish. -->
-95. (ideogram-primer-flujo, suelto)
+95. [usado 2026-12-06] (ideogram-primer-flujo, suelto)
    Casi nadie lo hace en Ideogram: titular en inglés, entre comillas, al principio.
 
    A poster. At the top, the words "[TITULAR]" in bold sans-serif, [color] on a [fondo].
@@ -396,3 +396,34 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/grok-bot-primera-rutina/
    <!-- fuente: tutorial grok-bot-primera-rutina. La intención lleva objetivo, fuentes, formato, límites (producción, envíos, borrado) y parada en un borrador. Si no hay datos nuevos, responder «sin cambios» en tres líneas. Horario laborable, no de madrugada. Grok Bot no es el chat de Grok. -->
+99. (lovable-primera-app, suelto)
+   El error caro en Lovable: enviar con Chat o con Plan.
+
+   Chat no crea el proyecto. Plan no cambia el código. El selector tiene que decir Build.
+
+   Cierra con No login or database yet. La preview no es el sitio en vivo. Ese cambia al pulsar Publish y luego Publish changes.
+   <!-- fuente: tutorial lovable-primera-app. En el dashboard, Chat abre un chat y no crea el proyecto. Plan escribe un plan y no cambia el código. El selector tiene que decir Build (Make changes directly). La guía cierra el prompt con No login or database yet. La preview se actualiza al momento. El sitio en vivo cambia al pulsar Publish y luego Publish changes. -->
+100. (grok-bot-primer-teammate, hilo de 2)
+   1/ Casi nadie lee la approval card de Grok Bot.
+
+   Allow once hace esa acción y no guarda regla. Always allow la hace y guarda una regla en Custom Rules. Deny no la hace.
+   2/ Oficio de una frase: resumes notas internas. No envías, no publicas y no cambias producción.
+
+   Handoff: contexto, entregable, formato, límites y punto de parada. Este encargo no pide comandos en tu ordenador: Deny once. Always allow ahí cambia el ajuste para todos tus Bots.
+   <!-- fuente: tutorial grok-bot-primer-teammate. Allow once hace la acción y no guarda regla. Always allow la hace y guarda una regla Allow en Custom Rules. Deny no la hace. Oficio de ejemplo: «Resumes notas internas. No envías, no publicas y no cambias producción.» Handoff de cinco piezas: contexto, entregable, formato, límites y punto de parada. Si una tarjeta pide comandos en el ordenador local, este primer encargo no lo necesita: Deny once. Always allow en esa pregunta cambia el ajuste para todos tus Bots. -->
+101. (notebooklm-audio-overview, suelto)
+   Tres marcas y un formato. No generes los cuatro el mismo día.
+
+   Anota OK, DUDOSO o NO ESTÁ EN FUENTES. Si la cifra no cuadra, manda el pasaje, no la voz.
+
+   Critique: dos voces que evalúan. Debate: a favor y en contra. Longer solo está en inglés.
+   <!-- fuente: tutorial notebooklm-audio-overview. No generes los cuatro formatos el mismo día: uno por objetivo. Anota OK / DUDOSO / NO ESTÁ EN FUENTES. Si una cifra no cuadra, confía en el pasaje citado, no en la voz. Critique: dos voces con evaluación. Debate: a favor y en contra. Longer solo está disponible en inglés. -->
+102. (cursor-reglas-proyecto, suelto)
+   .md en .cursor/rules pierde. Gana .mdc.
+
+   Con alwaysApply en true, globs y description se ignoran. Un glob que no coincide es la causa más común de que la regla no corra.
+
+   Ni Tab ni Inline Edit cargan las reglas del proyecto. La prueba es en Agent.
+
+   https://stackailearn.com/es/tutorials/cursor-reglas-proyecto/
+   <!-- fuente: tutorial cursor-reglas-proyecto. Un .md suelto en .cursor/rules no entra: la extensión es .mdc. Con alwaysApply true, globs y description se ignoran. Un glob que no coincide es la causa más común de «esta regla no corre». Tab e Inline Edit no usan las project rules; la prueba es en Agent. -->
