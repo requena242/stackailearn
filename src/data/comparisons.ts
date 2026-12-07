@@ -4680,6 +4680,187 @@ export const comparisons: Comparison[] = [
       },
     },
   },
+  {
+    slug: "gemini-vs-claude-diario",
+    toolSlugs: ["gemini", "claude"],
+    updatedAt: "2026-12-07",
+    copy: {
+      es: {
+        title: "Gemini vs Claude para el día a día",
+        excerpt:
+          "Dos asistentes para el escritorio: uno en Gmail, Drive y el panel del hilo; el otro en el documento que vas a reescribir, con Projects y un ejemplo de voz.",
+        verdict:
+          "Elige Gemini cuando el día pasa por Gmail, Drive, Docs o Calendar y el entregable es corto: un email, un acta, un checklist o un plan. En el ordenador, Pregunta a Gemini es el panel del hilo (el mismo tipo de panel en Docs, Drive, Sheets, Slides y Chat), no el chat de gemini.google.com: fijas un archivo de Drive y contrastas fechas y nombres antes de pegar en Responder. El flujo está en gemini-workspace-primer-flujo. Elige Claude cuando el entregable es un documento, un informe o un texto que vas a pasar varias veces: la ficha lo deja para reescritura por capas, y un Project guarda instrucciones, un ejemplo de voz y archivos (hasta cinco Projects en el plan gratis; en planes de pago la ayuda de Anthropic describe un modo RAG que amplía el conocimiento). Primer brief: claude-briefing-documento. Combo habitual: el hilo y el archivo de Drive en Gemini; el documento largo que sale de ese seguimiento en Claude. Si ya comparaste Gemini con ChatGPT para el escritorio, sigue en gemini-vs-chatgpt-diario. Si el otro eje del día es actualidad frente a documento, la pieza es grok-vs-claude-diario. Para citas solo de fuentes que tú subiste a un cuaderno, ninguno sustituye a NotebookLM.",
+        rows: [
+          {
+            label: "Mejor para",
+            values: [
+              "Emails, actas cortas, checklists y planes cuando el día ya está en Google",
+              "Informes, artículos y docs que vas a reescribir, con voz y archivos de referencia",
+            ],
+          },
+          {
+            label: "Dónde lo abres",
+            values: [
+              "gemini.google.com y apps de iOS y Android. En el ordenador, Pregunta a Gemini arriba a la derecha en Gmail; el mismo tipo de panel en Docs, Drive, Sheets, Slides y Chat. La aplicación de gemini.google.com es otro chat: no ve el hilo que tienes abierto",
+              "claude.ai, apps de iOS y Android, y escritorio (Windows y macOS). API aparte, para producto",
+            ],
+          },
+          {
+            label: "Escritura del día",
+            values: [
+              "Borrador corto con formato explícito: viñetas, tabla o asunto + cuerpo. Los Gems, en gemini.google.com, repiten un estilo de briefing; el flujo del panel de Gmail no los necesita",
+              "Por capas: primero la estructura, luego un bloque, no el texto entero de golpe. El tono va en las instrucciones de un Project, con un párrafo de ejemplo. Artifacts y Claude Docs están en el plan gratis",
+            ],
+          },
+          {
+            label: "Contexto que se queda",
+            values: [
+              "Fuera de Workspace, el contexto lo adjuntas tú. En el panel, Añadir fuentes fija el archivo en esa conversación; una conversación nueva no se lo lleva. El panel no hereda un doc que no añadiste o que no puedes ver",
+              "Memoria en todos los planes. Projects con instrucciones y archivos: hasta cinco en gratis. En Pro, Max, Team y Enterprise, RAG amplía el conocimiento cerca del límite de contexto (la ayuda dice hasta 10 veces). Un chat no hereda otro hilo salvo que viva en la base de conocimiento",
+            ],
+          },
+          {
+            label: "Archivos",
+            values: [
+              "En el chat de gemini.google.com: imagen, PDF y texto, según plan. En el panel de Gmail: Documentos, Hojas, Presentaciones y PDFs de Drive, con permiso de lectura. Un PDF del escritorio hay que subirlo a Drive antes; Añadir desde Drive no coge archivos locales. La ayuda avisa de que, con demasiadas fuentes o textos muy largos, Gemini puede usar solo una parte",
+              "PDF o doc en el chat, y documentos, texto o código en la base de conocimiento de un Project. Crear y editar archivos con ejecución de código está en Free, Pro y Max. El mapa de un PDF largo, con página citada, está en claude-analizar-pdf",
+            ],
+          },
+          {
+            label: "Fuentes y búsqueda",
+            values: [
+              "En el panel puedes desactivar Búsqueda web. Eso quita la web abierta de ese turno; no convierte el archivo en un corpus cerrado. La ayuda de Google dice que Gemini puede omitir una fuente, citar un documento que no sostiene la frase o inventarse una fuente. Citas solo de un cuaderno: NotebookLM",
+              "Búsqueda web en Free, Pro y Max. Research, la pasada más larga, está en Pro y Max. La ficha lo deja fuera cuando el primer entregable es una lista de citas clicables (ahí Perplexity) o cuando cada afirmación tiene que citar solo un corpus cerrado (NotebookLM)",
+            ],
+          },
+          {
+            label: "Plan de entrada",
+            values: [
+              "Gratis con límites de uso y de modelo. Google AI Pro / Ultra y planes de Workspace con Gemini abren modelos más capaces, más contexto y funciones en Gmail, Docs y Meet según el plan. Pregunta a Gemini en Gmail pide un plan apto de Workspace o de IA de Google; también está en Google Workspace Experiments para cuentas personales. La API es aparte. El importe está en las páginas de Google",
+              "Gratis con límites de uso y hasta cinco Projects. Pro suma más uso, Research y tareas que puedes encargar o programar. Max ofrece 5x o 20x el uso de Pro. Compartir el Project con el equipo está en Team y Enterprise. El importe cambia: míralo en la página de planes de Anthropic",
+            ],
+          },
+          {
+            label: "Riesgo principal",
+            values: [
+              "Enviar el primer borrador del panel: fechas y compromisos que no están en el hilo, o fiarte de un doc que no fijaste. La ficha: inventa detalles si no le pides marcar lo incierto",
+              "Publicar el documento sin contrastar cifras y nombres, o asumir que un chat recuerda otro hilo sin haberlo volcado al conocimiento del Project. Si no le das el texto completo, rellena el hueco con la misma confianza",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "¿Puedo quedarme con uno solo para el día a día?",
+            a: "Si el día es Gmail, Drive y borradores cortos, Gemini cubre ese tramo: el panel ve el hilo y tú fijas el archivo. Si el día es reescribir documentos y guardar instrucciones por encargo, Claude es el que tiene Projects, Artifacts y Docs en el flujo de escritura. Mucha gente deja el otro en el plan gratis para contrastar un párrafo. El eje con ChatGPT está en gemini-vs-chatgpt-diario y en claude-vs-chatgpt-escritura. El eje con el asistente Grok, en grok-vs-claude-diario.",
+          },
+          {
+            q: "¿Cuál para emails y mensajes cortos?",
+            a: "Gemini, si redactas desde Gmail o el día ya está en Docs: asunto y cuerpo en el panel, y no envíes una cifra que no puedas señalar en el hilo o en el archivo. La ficha de Claude deja fuera el email corto de unas ochenta palabras. Claude encaja si el mensaje sale de un Project con instrucciones de voz o de un documento que ya estás editando.",
+          },
+          {
+            q: "¿Cuál para un informe o un documento largo?",
+            a: "Claude. Brief con objetivo, audiencia y tono, esquema antes de la prosa, y una sección por mensaje: claude-briefing-documento. Si el material ya es un PDF, el mapa con página citada está en claude-analizar-pdf. En planes de pago el conocimiento del Project puede pasar a RAG. Gemini en Gmail puede crear un documento de Google de seguimiento desde el panel, pero gemini-workspace-primer-flujo deja el documento largo fuera de ese hilo y apunta a claude-briefing-documento.",
+          },
+          {
+            q: "¿Cuál si el trabajo es un hilo de Gmail y un archivo de Drive?",
+            a: "Gemini, en el panel Pregunta a Gemini, no en gemini.google.com. Un hilo, un archivo (Doc, Hoja, Presentación o PDF de Drive), Búsqueda web desactivada si no quieres la web abierta, y Fuentes abierto antes de pegar en Responder. El método es gemini-workspace-primer-flujo. Si cada frase tiene que citar solo fuentes de un cuaderno, el flujo es notebooklm-primer-briefing.",
+          },
+          {
+            q: "¿Hace falta un plan de pago?",
+            a: "No para probar el chat. Gemini tiene acceso gratuito con límites de uso y de modelo; Pregunta a Gemini en Gmail pide un plan apto de Workspace o de IA de Google, y también está en Google Workspace Experiments para cuentas personales. Claude es gratis con tope de uso y hasta cinco Projects; Pro añade más uso y Research, y Max multiplica el uso de Pro (5x o 20x). El importe cambia: míralo en las páginas de planes de Google y en la de Anthropic.",
+          },
+        ],
+      },
+      en: {
+        title: "Gemini vs Claude for daily work",
+        excerpt:
+          "Two assistants for the desk: one in Gmail, Drive and the thread panel; the other on the document you will rewrite, with Projects and a voice sample.",
+        verdict:
+          "Pick Gemini when the day runs through Gmail, Drive, Docs or Calendar and the deliverable is short: an email, notes, a checklist or a plan. On a computer, Ask Gemini is the thread panel (the same kind of panel in Docs, Drive, Sheets, Slides and Chat), not the gemini.google.com chat: you pin a Drive file and check dates and names before you paste into Reply. The flow is gemini-workspace-primer-flujo. Pick Claude when the deliverable is a document, a report or a text you will pass several times: the tool card keeps it for layered rewriting, and a Project stores instructions, a voice sample and files (up to five Projects on the free plan; on paid plans Anthropic’s help describes a RAG mode that expands knowledge). First brief: claude-briefing-documento. Usual combo: the thread and the Drive file in Gemini; the long document that comes out of that follow-up in Claude. If you already compared Gemini with ChatGPT for the desk, continue at gemini-vs-chatgpt-diario. If the other daily axis is current events versus a document, the piece is grok-vs-claude-diario. For citations only from sources you uploaded to a notebook, neither replaces NotebookLM.",
+        rows: [
+          {
+            label: "Best for",
+            values: [
+              "Email, short notes, checklists and plans when the day already lives in Google",
+              "Reports, articles and docs you will rewrite, with a voice and reference files",
+            ],
+          },
+          {
+            label: "Where you open it",
+            values: [
+              "gemini.google.com and the iOS and Android apps. On a computer, Ask Gemini at the top right in Gmail; the same kind of panel in Docs, Drive, Sheets, Slides and Chat. The gemini.google.com app is a different chat: it does not see the thread you have open",
+              "claude.ai, iOS and Android apps, and desktop (Windows and macOS). Separate API, for a product",
+            ],
+          },
+          {
+            label: "Daily writing",
+            values: [
+              "A short draft with an explicit format: bullets, a table, or subject + body. Gems, on gemini.google.com, repeat a briefing style; the Gmail panel flow does not need them",
+              "In layers: structure first, then one block, not the whole text at once. Tone lives in Project instructions, with a sample paragraph. Artifacts and Claude Docs are on the free plan",
+            ],
+          },
+          {
+            label: "Context that stays",
+            values: [
+              "Outside Workspace, you attach the context yourself. In the panel, Add sources pins the file to that conversation; a new conversation does not bring it along. The panel does not inherit a doc you did not add or cannot view",
+              "Memory on every plan. Projects with instructions and files: up to five on free. On Pro, Max, Team and Enterprise, RAG expands knowledge near the context limit (help says up to 10 times). One chat does not inherit another thread unless it lives in the knowledge base",
+            ],
+          },
+          {
+            label: "Files",
+            values: [
+              "In the gemini.google.com chat: image, PDF and text, per plan. In the Gmail panel: Google Docs, Sheets, Slides and Drive PDFs, with view permission. A PDF on the desktop has to be uploaded to Drive first; Add from Drive does not take local files. Help warns that too many sources, or sources with too much text, can make Gemini use only part of the content",
+              "A PDF or doc in chat, and documents, text or code in a Project knowledge base. Create and edit files with code execution on Free, Pro and Max. The map of a long PDF, with a cited page, is claude-analizar-pdf",
+            ],
+          },
+          {
+            label: "Sources and search",
+            values: [
+              "In the panel you can turn Web search off. That takes the open web out of that turn; it does not make the file a closed corpus. Google’s help says Gemini can omit a source it did use, cite a document that does not support the sentence, or invent a source. Citations only from a notebook: NotebookLM",
+              "Web search on Free, Pro and Max. Research, the longer pass, is on Pro and Max. The tool card leaves Claude out when the first deliverable is a list of clickable citations (that is Perplexity) or when every claim must cite only a closed corpus (NotebookLM)",
+            ],
+          },
+          {
+            label: "Entry plan",
+            values: [
+              "Free with usage and model limits. Google AI Pro / Ultra and Workspace plans with Gemini unlock stronger models, more context and features in Gmail, Docs and Meet depending on the plan. Ask Gemini in Gmail needs an eligible Workspace or Google AI plan; it is also in Google Workspace Experiments for personal accounts. The API is separate. The price is on Google’s plan pages",
+              "Free with usage caps and up to five Projects. Pro adds more usage, Research and tasks you can hand off or schedule. Max offers 5x or 20x Pro usage. Sharing a Project with a team is on Team and Enterprise. The amount changes: check it on Anthropic’s plans page",
+            ],
+          },
+          {
+            label: "Main risk",
+            values: [
+              "Sending the panel’s first draft: dates and commitments that are not in the thread, or trusting a doc you did not pin. The tool card: it invents details if you do not ask it to flag what is uncertain",
+              "Publishing the document without checking figures and names, or assuming one chat remembers another thread without moving that into Project knowledge. If you do not give it the full text, it fills the gap with the same confidence",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Can I keep just one for daily work?",
+            a: "If the day is Gmail, Drive and short drafts, Gemini covers that stretch: the panel sees the thread and you pin the file. If the day is rewriting documents and saving instructions per job, Claude is the one with Projects, Artifacts and Docs in the writing flow. Many people leave the other on the free plan to contrast a paragraph. The ChatGPT axis is gemini-vs-chatgpt-diario and claude-vs-chatgpt-escritura. The axis with the Grok assistant is grok-vs-claude-diario.",
+          },
+          {
+            q: "Which one for email and short messages?",
+            a: "Gemini, if you draft from Gmail or the day already lives in Docs: subject and body in the panel, and do not send a figure you cannot point to in the thread or the file. The Claude card leaves out a short email of about eighty words. Claude fits when the message comes out of a Project with voice instructions or a document you are already editing.",
+          },
+          {
+            q: "Which one for a report or a long document?",
+            a: "Claude. A brief with goal, audience and tone, an outline before the prose, and one section per message: claude-briefing-documento. If the material is already a PDF, the map with a cited page is claude-analizar-pdf. On paid plans, Project knowledge can switch to RAG. Gemini in Gmail can create a follow-up Google Doc from the panel, but gemini-workspace-primer-flujo leaves the long document outside that thread and points to claude-briefing-documento.",
+          },
+          {
+            q: "Which one if the job is a Gmail thread and a Drive file?",
+            a: "Gemini, in the Ask Gemini panel, not at gemini.google.com. One thread, one file (a Doc, Sheet, Slides deck or Drive PDF), Web search off if you do not want the open web, and Sources open before you paste into Reply. The method is gemini-workspace-primer-flujo. If every sentence must cite only sources in a notebook, the flow is notebooklm-primer-briefing.",
+          },
+          {
+            q: "Do I need a paid plan?",
+            a: "Not to try the chat. Gemini has free access with usage and model limits; Ask Gemini in Gmail needs an eligible Workspace or Google AI plan, and it is also in Google Workspace Experiments for personal accounts. Claude is free with a usage cap and up to five Projects; Pro adds more usage and Research, and Max multiplies Pro usage (5x or 20x). The amount changes: check it on Google’s plan pages and on Anthropic’s.",
+          },
+        ],
+      },
+    },
+  },
 ];
 
 export function getComparison(slug: string) {
