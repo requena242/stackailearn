@@ -368,7 +368,7 @@ Desde el #60. El siguiente sin usar es el primer n煤mero que no lleva `[usado 鈥
 
    Resultado: el titular que coincide. Una letra de m谩s invalida el p贸ster. Apaga Magic Prompt en 4.5 o 4.0.
    <!-- fuente: tutorial ideogram-primer-flujo. Patr贸n: A poster. At the top, the words "OPEN DAILY" in bold sans-serif, titular entre comillas y cerca del inicio. El texto sale con m谩s precisi贸n en ingl茅s; un acento puede fallar y hay que leerlo letra a letra. Magic Prompt empieza encendido y reescribe el prompt: se apaga en Ideogram 4.5 o 4.0. Auto no tiene ese interruptor. Una letra de m谩s invalida el p贸ster. -->
-96. (kling-primer-clip, suelto)
+96. [usado 2026-12-07] (kling-primer-clip, suelto)
    En Kling el JPG ya trae el estilo. El prompt solo trae el gesto.
 
    Prompt:
