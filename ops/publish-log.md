@@ -87,3 +87,4 @@ Una línea por página mergeada.
 | 2026-11-30 | tutorial | v0-primer-prototipo | v0: primer prototipo de UI | https://stackailearn.com/es/tutorials/v0-primer-prototipo/ | https://stackailearn.com/en/tutorials/v0-primer-prototipo/ |
 | 2026-12-02 | comparativa | kling-vs-runway-clip | Kling vs Runway para un clip (2026) | https://stackailearn.com/es/compare/kling-vs-runway-clip/ | https://stackailearn.com/en/compare/kling-vs-runway-clip/ |
 | 2026-12-04 | tutorial | grok-bot-primer-teammate | Grok Bot: primer teammate (2026) | https://stackailearn.com/es/tutorials/grok-bot-primer-teammate/ | https://stackailearn.com/en/tutorials/grok-bot-primer-teammate/ |
+| 2026-12-07 | comparativa | gemini-vs-claude-diario | Gemini vs Claude para el día a día | https://stackailearn.com/es/compare/gemini-vs-claude-diario/ | https://stackailearn.com/en/compare/gemini-vs-claude-diario/ |
