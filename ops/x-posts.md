@@ -427,3 +427,10 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/cursor-reglas-proyecto/
    <!-- fuente: tutorial cursor-reglas-proyecto. Un .md suelto en .cursor/rules no entra: la extensión es .mdc. Con alwaysApply true, globs y description se ignoran. Un glob que no coincide es la causa más común de «esta regla no corre». Tab e Inline Edit no usan las project rules; la prueba es en Agent. -->
+103. [usado 2026-12-07] (gemini-vs-claude-diario, suelto)
+   Gemini o Claude: no elijas por el modelo, elige por dónde vive tu día.
+
+   Gmail, Drive y un email corto: Gemini, desde el panel del hilo. Un documento que vas a reescribir con tu voz: Claude, con Projects.
+
+   https://stackailearn.com/es/compare/gemini-vs-claude-diario/
+   <!-- fuente: comparativa gemini-vs-claude-diario. Gemini si el día pasa por Gmail y Drive y el entregable es corto (panel Pregunta a Gemini sobre el hilo). Claude si el entregable es un documento que vas a reescribir con voz, con Projects. -->
