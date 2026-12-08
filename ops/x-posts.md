@@ -379,7 +379,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/kling-primer-clip/
    <!-- fuente: tutorial kling-primer-clip. Imagen-a-vídeo desde un still. Fórmula sujeto + movimiento, sin repetir luz ni estilo. Unos 5 segundos y dos o tres tomas. Si las tres fallan igual, cambia el verbo antes de subir de modo o de duración. -->
-97. (gemini-workspace-primer-flujo, hilo de 3)
+97. [usado 2026-12-08] (gemini-workspace-primer-flujo, hilo de 3)
    1/ De «contesta este correo» a una lista que puedes señalar en el hilo.
    2/ Pega esto en Pregunta a Gemini, con el hilo abierto:
 
