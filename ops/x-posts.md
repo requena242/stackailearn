@@ -388,7 +388,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/gemini-workspace-primer-flujo/
    <!-- fuente: tutorial gemini-workspace-primer-flujo. Primer mensaje de Pregunta a Gemini, con el hilo abierto: resumen sin borrador ni recomendaciones, con «no consta» si el dato no está. Fechas, nombres y cifras se contrastan con los mensajes antes de redactar. -->
-98. (grok-bot-primera-rutina, hilo de 2)
+98. [usado 2026-12-08] (grok-bot-primera-rutina, hilo de 2)
    1/ Objetivo, formato, límites y dónde parar:
 
    Objetivo: [entregable]. Fuentes: [dónde mirar]. Formato: [cómo devolverlo]. No toques producción, envíos ni borrado. Si no hay datos nuevos, responde «sin cambios» en tres líneas. Para en un borrador y espera mi OK.
