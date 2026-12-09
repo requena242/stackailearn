@@ -10,6 +10,7 @@ import { chatgptAnalizarExcel } from "./chatgpt-analizar-excel";
 import { chatgptMemoriaPersonalizacion } from "./chatgpt-memoria-personalizacion";
 import { descriptEditarPodcast } from "./descript-editar-podcast";
 import { cursorDepurarErrores } from "./cursor-depurar-errores";
+import { cursorRevisarPr } from "./cursor-revisar-pr";
 import { cursorReglasProyecto } from "./cursor-reglas-proyecto";
 import { notebooklmPrimerBriefing } from "./notebooklm-primer-briefing";
 import { notebooklmAudioOverview } from "./notebooklm-audio-overview";
@@ -64,6 +65,7 @@ export const catalogTutorials: Tutorial[] = [
   chatgptMemoriaPersonalizacion,
   descriptEditarPodcast,
   cursorDepurarErrores,
+  cursorRevisarPr,
   cursorReglasProyecto,
   klingPrimerClip,
   notebooklmAudioOverview,
