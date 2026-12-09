@@ -434,3 +434,13 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/gemini-vs-claude-diario/
    <!-- fuente: comparativa gemini-vs-claude-diario. Gemini si el día pasa por Gmail y Drive y el entregable es corto (panel Pregunta a Gemini sobre el hilo). Claude si el entregable es un documento que vas a reescribir con voz, con Projects. -->
+
+104. [usado 2026-12-09] (cursor-revisar-pr, suelto)
+   Cursor review no arranca Bugbot si lo publica un bot.
+
+   El comentario tiene que salir de tu usuario.
+
+   Antes de mergear, deja tu criterio por escrito: qué debía quedar resuelto, qué carpetas puede tocar el diff y qué compruebas tú.
+
+   https://stackailearn.com/es/tutorials/cursor-revisar-pr/
+   <!-- fuente: tutorial cursor-revisar-pr. El comentario cursor review o bugbot run tiene que salir de tu usuario: Bugbot lo ignora si lo publica una cuenta bot o una GitHub App. Criterio de revisión en tres líneas: pregunta (qué tenía que quedar resuelto), alcance (carpetas que el diff puede tocar) y hecho (qué compruebas tú además de los comentarios). -->
