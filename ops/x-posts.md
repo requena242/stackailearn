@@ -396,7 +396,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/grok-bot-primera-rutina/
    <!-- fuente: tutorial grok-bot-primera-rutina. La intención lleva objetivo, fuentes, formato, límites (producción, envíos, borrado) y parada en un borrador. Si no hay datos nuevos, responder «sin cambios» en tres líneas. Horario laborable, no de madrugada. Grok Bot no es el chat de Grok. -->
-99. (lovable-primera-app, suelto)
+99. [usado 2026-12-09] (lovable-primera-app, suelto)
    El error caro en Lovable: enviar con Chat o con Plan.
 
    Chat no crea el proyecto. Plan no cambia el código. El selector tiene que decir Build.
@@ -444,3 +444,35 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/cursor-revisar-pr/
    <!-- fuente: tutorial cursor-revisar-pr. El comentario cursor review o bugbot run tiene que salir de tu usuario: Bugbot lo ignora si lo publica una cuenta bot o una GitHub App. Criterio de revisión en tres líneas: pregunta (qué tenía que quedar resuelto), alcance (carpetas que el diff puede tocar) y hecho (qué compruebas tú además de los comentarios). -->
+
+105. (grok-bot-segundo-teammate, suelto)
+   Error caro con Grok Bot: crear el Bot #2 sin que el #1 funcione.
+
+   Un primer flujo inestable lo contamina todo.
+
+   Y una sesión abierta del Bot #1 es la causa más común de «leyó el archivo equivocado». Ciérrala antes de pasar el mando.
+   <!-- fuente: tutorial grok-bot-segundo-teammate. Errores: crear el Bot #2 antes de que el #1 funcione (un primer flujo inestable contamina todo) y dejar sesiones del Bot #1 abiertas. Varios bots de una cuenta comparten el Agent Computer. Una sesión del Bot #1 abierta mientras el #2 trabaja es la causa más común de «leyó el archivo equivocado» o «envió desde la cuenta incorrecta». Cerrar antes de entregar Agent Computer al #2. -->
+106. (grok-busqueda-tiempo-real, suelto)
+   Un post de X no prueba el hecho. Prueba que alguien lo dijo.
+
+   El hecho vive en la página o el documento que abras. Cita ese enlace, no a Grok.
+
+   Pon la fecha en la pregunta: «qué se publicó el 26 de octubre de 2026» se puede contrastar.
+
+   https://stackailearn.com/es/tutorials/grok-busqueda-tiempo-real/
+   <!-- fuente: tutorial grok-busqueda-tiempo-real. Un post de X como prueba del hecho: el post prueba que alguien lo dijo, el hecho vive en la página, el comunicado o el documento que abras. Citar el enlace que abriste; Grok es el camino hasta la fuente. Pregunta sin fecha: «Qué pasa con X» mezcla meses; «Qué se publicó el 26 de octubre de 2026 sobre X» se puede contrastar. -->
+107. (chatgpt-gpts-cuando, suelto)
+   Tres señales de que no necesitas un GPT.
+
+   Es para una sola pregunta. Tus instrucciones son «sé profesional». Subiste veinte PDFs mezclados.
+
+   El GPT compensa cuando repites el mismo rol. Menos archivos y reglas explícitas.
+   <!-- fuente: tutorial chatgpt-gpts-cuando. Errores comunes: crear un GPT para una sola pregunta (un chat con buen briefing termina en cinco minutos; el GPT compensa cuando repites el rol) e instrucciones vagas con knowledge dump («Sé profesional» más veinte PDFs mezclados dan respuestas genéricas; menos archivos, reglas explícitas). -->
+108. (hermes-agent-segundo-flujo, hilo de 2)
+   1/ Casi nadie comprueba esto antes del gateway de Hermes: hermes doctor.
+
+   Si algo falla, arréglalo antes de seguir. Telegram no arregla un CLI roto.
+   2/ Y no pruebes con «hola». Un saludo no demuestra tools.
+
+   Pide algo que solo se responda leyendo el disco. Si el bot parece online y no contesta a nadie, revisa user ID y token en gateway setup.
+   <!-- fuente: tutorial hermes-agent-segundo-flujo. Antes del gateway: hermes doctor; si algo falla, arreglar con hermes model o hermes setup. Gateway antes de un chat local estable: Telegram no arregla un CLI roto. Probar con «hola» no demuestra tools: pedir algo que solo se responda leyendo el disco. Allowlist vacía o token mal copiado: el bot parece online y no contesta a nadie; revisar user ID y token en gateway setup. -->
