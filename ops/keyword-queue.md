@@ -78,7 +78,7 @@ Una fila = un PR. El bot coge la primera `queued`. Estados: `queued` → `in-pr`
 | 72 | Kling vs Runway para un clip | comparativa | `kling-vs-runway-clip` | published | Mergeado PR #261 |
 | 73 | Grok Bot: primer teammate | tutorial | `grok-bot-primer-teammate` | published | Mergeado PR #267 |
 | 74 | Gemini vs Claude para el día a día | comparativa | `gemini-vs-claude-diario` | published | Mergeado PR #274 |
-| 75 | Cursor: revisar un PR con el agente | tutorial | `cursor-revisar-pr` | in-pr | Enlaza cursor-cloud-agent-primer-pr + cursor-depurar-errores |
+| 75 | Cursor: revisar un PR con el agente | tutorial | `cursor-revisar-pr` | published | Mergeado PR #279 |
 | 76 | Perplexity vs Gemini para buscar | comparativa | `perplexity-vs-gemini-busqueda` | queued | Enlaza perplexity-vs-chatgpt-busqueda |
 | 77 | Notion AI: notas de una reunión | tutorial | `notion-ai-notas-reunion` | queued | Enlaza notion-ai-primer-flujo |
 | 78 | CapCut vs Descript para un vídeo corto | comparativa | `capcut-vs-descript-video` | queued | Enlaza capcut-subtitulos-broll + descript-editar-podcast |
