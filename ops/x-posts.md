@@ -403,7 +403,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Cierra con No login or database yet. La preview no es el sitio en vivo. Ese cambia al pulsar Publish y luego Publish changes.
    <!-- fuente: tutorial lovable-primera-app. En el dashboard, Chat abre un chat y no crea el proyecto. Plan escribe un plan y no cambia el código. El selector tiene que decir Build (Make changes directly). La guía cierra el prompt con No login or database yet. La preview se actualiza al momento. El sitio en vivo cambia al pulsar Publish y luego Publish changes. -->
-100. (grok-bot-primer-teammate, hilo de 2)
+100. [usado 2026-12-10] (grok-bot-primer-teammate, hilo de 2)
    1/ Casi nadie lee la approval card de Grok Bot.
 
    Allow once hace esa acción y no guarda regla. Always allow la hace y guarda una regla en Custom Rules. Deny no la hace.
