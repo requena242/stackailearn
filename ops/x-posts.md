@@ -411,7 +411,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Handoff: contexto, entregable, formato, límites y punto de parada. Este encargo no pide comandos en tu ordenador: Deny once. Always allow ahí cambia el ajuste para todos tus Bots.
    <!-- fuente: tutorial grok-bot-primer-teammate. Allow once hace la acción y no guarda regla. Always allow la hace y guarda una regla Allow en Custom Rules. Deny no la hace. Oficio de ejemplo: «Resumes notas internas. No envías, no publicas y no cambias producción.» Handoff de cinco piezas: contexto, entregable, formato, límites y punto de parada. Si una tarjeta pide comandos en el ordenador local, este primer encargo no lo necesita: Deny once. Always allow en esa pregunta cambia el ajuste para todos tus Bots. -->
-101. (notebooklm-audio-overview, suelto)
+101. [usado 2026-12-10] (notebooklm-audio-overview, suelto)
    Tres marcas y un formato. No generes los cuatro el mismo día.
 
    Anota OK, DUDOSO o NO ESTÁ EN FUENTES. Si la cifra no cuadra, manda el pasaje, no la voz.
