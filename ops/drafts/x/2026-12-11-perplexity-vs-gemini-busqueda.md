@@ -5,10 +5,10 @@ URL: https://stackailearn.com/es/compare/perplexity-vs-gemini-busqueda/
 
 ## Standalone (ES)
 
-Perplexity o Gemini para buscar: depende de dónde viva la respuesta.
+Gemini sin botón Sources no es un fallo.
 
-Web abierta y citas numeradas que abres: Perplexity. Web más tu Gmail, Drive o NotebookLM: Gemini.
+Según la ayuda de Google, ese botón sale solo cuando la respuesta trae enlaces. Sin botón, esa respuesta no citó nada.
 
-Sin botón Sources en Gemini, esa respuesta no trajo enlaces.
+Perplexity pone citas numeradas en cada respuesta. Las abres antes de usar el dato.
 
 https://stackailearn.com/es/compare/perplexity-vs-gemini-busqueda/

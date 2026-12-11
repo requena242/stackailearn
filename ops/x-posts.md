@@ -477,11 +477,11 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Pide algo que solo se responda leyendo el disco. Si el bot parece online y no contesta a nadie, revisa user ID y token en gateway setup.
    <!-- fuente: tutorial hermes-agent-segundo-flujo. Antes del gateway: hermes doctor; si algo falla, arreglar con hermes model o hermes setup. Gateway antes de un chat local estable: Telegram no arregla un CLI roto. Probar con «hola» no demuestra tools: pedir algo que solo se responda leyendo el disco. Allowlist vacía o token mal copiado: el bot parece online y no contesta a nadie; revisar user ID y token en gateway setup. -->
 109. [usado 2026-12-11] (perplexity-vs-gemini-busqueda, suelto)
-   Perplexity o Gemini para buscar: depende de dónde viva la respuesta.
+   Gemini sin botón Sources no es un fallo.
 
-   Web abierta y citas numeradas que abres: Perplexity. Web más tu Gmail, Drive o NotebookLM: Gemini.
+   Según la ayuda de Google, ese botón sale solo cuando la respuesta trae enlaces. Sin botón, esa respuesta no citó nada.
 
-   Sin botón Sources en Gemini, esa respuesta no trajo enlaces.
+   Perplexity pone citas numeradas en cada respuesta. Las abres antes de usar el dato.
 
    https://stackailearn.com/es/compare/perplexity-vs-gemini-busqueda/
-   <!-- fuente: comparativa perplexity-vs-gemini-busqueda. Perplexity: answer engine con citas numeradas que se abren para contrastar. Gemini: Search, Gmail, Drive y cuadernos de NotebookLM en Deep Research (Workspace conectado); si no hay botón Sources, esa respuesta no trajo enlaces. -->
+   <!-- fuente: comparativa perplexity-vs-gemini-busqueda. La ayuda de Google, citada en la pieza: el botón Sources sale cuando hay enlaces; si no está, esa respuesta no trajo enlaces. Perplexity: cada respuesta incluye citas numeradas al original. La fila «Antes de usar el dato» dice que abras la cita. -->
