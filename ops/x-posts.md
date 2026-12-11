@@ -418,7 +418,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Critique: dos voces que evalúan. Debate: a favor y en contra. Longer solo está en inglés.
    <!-- fuente: tutorial notebooklm-audio-overview. No generes los cuatro formatos el mismo día: uno por objetivo. Anota OK / DUDOSO / NO ESTÁ EN FUENTES. Si una cifra no cuadra, confía en el pasaje citado, no en la voz. Critique: dos voces con evaluación. Debate: a favor y en contra. Longer solo está disponible en inglés. -->
-102. (cursor-reglas-proyecto, suelto)
+102. [usado 2026-12-11] (cursor-reglas-proyecto, suelto)
    .md en .cursor/rules pierde. Gana .mdc.
 
    Con alwaysApply en true, globs y description se ignoran. Un glob que no coincide es la causa más común de que la regla no corra.
