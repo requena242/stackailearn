@@ -4861,6 +4861,187 @@ export const comparisons: Comparison[] = [
       },
     },
   },
+  {
+    slug: "perplexity-vs-gemini-busqueda",
+    toolSlugs: ["perplexity", "gemini"],
+    updatedAt: "2026-12-11",
+    copy: {
+      es: {
+        title: "Perplexity vs Gemini para buscar",
+        excerpt:
+          "Perplexity es un answer engine: busca en la web y pone citas numeradas en la respuesta. Gemini es el asistente de Google: algunas respuestas se apoyan en Search y el botón Sources aparece cuando hay enlaces.",
+        verdict:
+          "Elige Perplexity cuando la pregunta es de la web abierta y vas a abrir las citas. El centro de ayuda lo describe como un answer engine que busca, resume y cita; Pro Search, si el plan lo incluye, se aplica solo al usar Search y puede partir una pregunta compleja en varias búsquedas. Pasado ese límite queda la búsqueda básica, que la ayuda deja para un hecho rápido. Elige Gemini cuando la búsqueda tiene que juntar la web con Gmail, Drive, un archivo que subes o un cuaderno de NotebookLM, o cuando ya estás en gemini.google.com y quieres ver si esa respuesta trae Sources. En el chat, la ayuda de Google dice que algunas respuestas se apoyan en Search y que Sources sale cuando hay enlaces: si el botón no está, esa respuesta no trajo links. Para un informe largo los dos tienen Deep Research. El de Perplexity es el informe citado de la web (competencia, literatura, mercado). El de Gemini deja editar el plan, quitar Google Search y exportar a Docs. Si la duda era Perplexity o la búsqueda dentro de ChatGPT, sigue en perplexity-vs-chatgpt-busqueda. Abrir las fuentes, en perplexity-investigacion-con-fuentes.",
+        rows: [
+          {
+            label: "Para qué pregunta",
+            values: [
+              "Answer engine: pregunta en lenguaje normal, búsqueda en la web y un resumen con citas. La ayuda pide contrastar las fuentes. Encaja cuando el trabajo es qué se ha publicado y de dónde sale",
+              "Asistente en gemini.google.com. Algunas respuestas se apoyan en resultados de Google Search, y puede usar información pública de Search con el historial apagado o sin sesión. La misma ayuda dice que puede equivocarse y describir mal cómo cita",
+            ],
+          },
+          {
+            label: "Citas",
+            values: [
+              "Cada respuesta incluye citas numeradas al original. En Pro Search, si la respuesta usa fuentes, las cita, y la ayuda dice que las abras para comprobar lo importante. Algunas llevan etiqueta Government, Academic o Trusted: describe el sitio, no la frase, y no sustituye leerla. Sin etiqueta no es un juicio de calidad",
+              "A veces hay enlaces, en el texto o en el botón Sources, con un panel a la derecha. Pueden ser webs públicas, archivos que subiste o documentos y correos de Workspace si lo conectaste. Si no ves Sources, la ayuda dice que esa respuesta no trajo enlaces. También avisa de que Gemini puede presentar como hecho algo inexacto, incluso al explicar cómo cita",
+            ],
+          },
+          {
+            label: "Búsqueda corta",
+            values: [
+              "Search. Pro Search no es un interruptor: se aplica solo si el plan lo incluye, hasta el límite. En una pregunta compleja puede hacer varias búsquedas y juntarlas en una respuesta citada. El follow-up sigue en la misma sesión. Pasado el límite, la búsqueda básica queda para un hecho rápido",
+              "Pregunta en el chat. La información pública de Google Search se usa sola; Connected Apps no cambia eso. Para ver de dónde sale, abre Sources si el botón está. El follow-up sigue en el hilo. Si no hay botón, esa respuesta no incluyó enlaces",
+            ],
+          },
+          {
+            label: "Informe largo",
+            values: [
+              "Deep Research, en el menú + o escribiendo / en la web. La ayuda lo deja para una pregunta con muchas fuentes y un informe: análisis de competencia, revisión de literatura o análisis de mercado. Para una respuesta corta con fuentes, usa Search. Está en Pro, Max, Enterprise Pro y Enterprise Max; el límite mensual es más alto en Max. Si crea un Markdown, puedes descargarlo o exportarlo a PDF o DOCX",
+              "Deep Research en gemini.google.com: Add files y luego Deep Research. Google Search entra marcado; puedes quitarlo. Puedes sumar Gmail o Drive si la app de Workspace está conectada, subir archivos y añadir cuadernos de NotebookLM. Editas el plan y pulsas Start research. La ayuda dice que suele tardar unos 5–10 minutos. Desde Share & export sale a Docs. Hace falta tener 18 años o más e iniciar sesión. Pro y Ultra suben el límite de informes; en Ultra el informe puede llevar gráficos, salvo que hayas incluido servicios de Workspace",
+            ],
+          },
+          {
+            label: "Acotar fuentes",
+            values: [
+              "Focus y el selector de fuentes ya no están en la barra de inicio: Perplexity clasifica la pregunta. Académico: More → Academic, perplexity.ai/academic, o la frase «use academic sources only» en el prompt. Un plugin conectado: + → Use a plugin, o @. Archivos de un Project: abre la sesión dentro de ese Project",
+              "En Deep Research, Sources marca qué entra. Google Search viene marcado; lo quitas si el informe debe quedarse en las otras fuentes. Gmail y Drive solo con Workspace conectado. En el chat, @ elige una app conectada; eso no apaga la información pública de Search",
+            ],
+          },
+          {
+            label: "Tus archivos",
+            values: [
+              "Una sesión dentro de un Project busca los archivos subidos a ese Project junto con la web. Cómo agrupar hilos: perplexity-collections. Un plugin conectado se apunta con + o con @",
+              "En Deep Research puedes subir archivos, sumar un cuaderno de NotebookLM y, con Workspace conectado, Gmail y Drive. En el chat, Sources puede listar el archivo que subiste o el documento de Workspace. El panel de Gmail, que es otro flujo, está en gemini-workspace-primer-flujo",
+            ],
+          },
+          {
+            label: "Plan de entrada",
+            values: [
+              "El plan Free (Standard) deja la búsqueda básica y un cupo limitado de Pro Search al día; Pro amplía Pro Search. Deep Research está en Pro, Max, Enterprise Pro y Enterprise Max. El cupo cambia: está en el artículo de planes del centro de ayuda",
+              "La información pública de Search no exige iniciar sesión. Deep Research sí: sesión iniciada y 18 años o más, con límites diarios y de informes a la vez. Google AI Pro y Google AI Ultra suben el límite de informes. El precio está en las páginas de planes de Google",
+            ],
+          },
+          {
+            label: "Antes de usar el dato",
+            values: [
+              "Abre la cita. La etiqueta del dominio no prueba la frase. La guía del answer engine pide contrastar las fuentes. El método de abrirlas está en perplexity-investigacion-con-fuentes",
+              "Si hay Sources, ábrelos. Si no hay botón, esa respuesta no trajo enlaces. La ayuda dice que contrastes la respuesta y que no la uses como consejo médico, legal o financiero",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "¿Gemini con Search sustituye a Perplexity?",
+            a: "Para una ronda de preguntas en la que el trabajo es abrir citas, Perplexity es el answer engine: citas numeradas en cada respuesta y, si el plan incluye Pro Search, se aplica al usar Search. Gemini a veces muestra Sources y a veces no. Si ya estás en un hilo de Gemini y solo quieres ver si esa respuesta trae enlaces, abre Sources. El mismo cruce con la búsqueda de ChatGPT está en perplexity-vs-chatgpt-busqueda.",
+          },
+          {
+            q: "¿Sigue existiendo Focus en Perplexity?",
+            a: "En la barra de inicio, no. El centro de ayuda dice que Focus y el selector de fuentes (Web y Academic) se quitaron y que Perplexity clasifica la pregunta. Para fuentes académicas: More → Academic en la barra lateral, perplexity.ai/academic, o la frase «use academic sources only» en el prompt.",
+          },
+          {
+            q: "¿Qué Deep Research uso?",
+            a: "Perplexity cuando el informe es de la web y encaja en los ejemplos de la ayuda: competencia, literatura o mercado. Search si basta una respuesta con fuentes. Gemini cuando el plan debe incluir Gmail, Drive, un archivo o un cuaderno de NotebookLM, o cuando quieres el informe en un Doc. En Gemini, Google Search entra marcado y puedes quitarlo. Hace falta tener 18 años o más e iniciar sesión; la ayuda dice que el informe suele tardar unos 5–10 minutos.",
+          },
+          {
+            q: "¿La etiqueta Academic o Trusted basta para citar?",
+            a: "No. En Perplexity la etiqueta describe el sitio entero, no el artículo ni la frase, y la ayuda dice que no sustituye leer la fuente. Sin etiqueta no es un juicio de calidad. En Gemini, un enlace de Sources es el puntero: ábrelo. La referencia del texto es la fuente que abriste. El método está en perplexity-investigacion-con-fuentes.",
+          },
+          {
+            q: "¿Y si las fuentes ya las elegí yo?",
+            a: "Si cada frase tiene que salir de un cuaderno cerrado, el flujo es NotebookLM: notebooklm-primer-briefing y notebooklm-vs-perplexity-investigacion. Perplexity entra antes, cuando aún buscas qué se ha publicado. Gemini Deep Research puede sumar un cuaderno y, si quitas Google Search, dejar la web pública fuera de ese informe.",
+          },
+        ],
+      },
+      en: {
+        title: "Perplexity vs Gemini for search",
+        excerpt:
+          "Perplexity is an answer engine: it searches the web and puts numbered citations on the answer. Gemini is Google’s assistant: some answers are grounded on Search, and the Sources button shows up when there are links.",
+        verdict:
+          "Pick Perplexity when the question is on the open web and you will open the citations. The help center describes it as an answer engine that searches, summarizes and cites; Pro Search, if your plan includes it, applies on its own when you use Search and can split a complex question into several searches. Past that limit, basic search remains, which the help center keeps for a quick fact. Pick Gemini when the search has to combine the web with Gmail, Drive, a file you upload or a NotebookLM notebook, or when you are already on gemini.google.com and want to see whether that answer has Sources. In the chat, Google’s help says some answers are grounded on Search and that Sources appears when there are links: if the button is missing, that answer brought none. For a long report both have Deep Research. Perplexity’s is the cited web report (competitors, literature, a market). Gemini’s lets you edit the plan, turn Google Search off and export to Docs. If the question was Perplexity or search inside ChatGPT, continue at perplexity-vs-chatgpt-busqueda. Opening the sources is perplexity-investigacion-con-fuentes.",
+        rows: [
+          {
+            label: "Which question",
+            values: [
+              "An answer engine: a plain-language question, a web search and a summary with citations. Help asks you to check the sources. It fits when the job is what was published and where it comes from",
+              "The assistant at gemini.google.com. Some answers are grounded on Google Search results, and it can use public information from Search with History off or signed out. The same help says it can be wrong and can misdescribe how it cites",
+            ],
+          },
+          {
+            label: "Citations",
+            values: [
+              "Each answer includes numbered citations to the original. In Pro Search, when an answer draws on sources, it cites them, and help says to open them to check important claims. Some carry a Government, Academic or Trusted label: it describes the site, not the sentence, and it does not replace reading it. No label is not a quality judgment",
+              "Sometimes there are links, in the text or on the Sources button, with a panel on the right. They can be public websites, files you uploaded, or Workspace docs and emails if you connected it. If you do not see Sources, help says that answer did not include links. It also warns that Gemini can present inaccurate information as fact, including when it explains how it cites",
+            ],
+          },
+          {
+            label: "Short search",
+            values: [
+              "Search. Pro Search is not a switch: it applies on its own if the plan includes it, up to the limit. On a complex question it can run several searches and combine them into one cited answer. A follow-up stays in the same session. Past the limit, basic search remains for a quick fact",
+              "Ask in the chat. Public information from Google Search is used on its own; Connected Apps do not change that. To see where a claim comes from, open Sources if the button is there. A follow-up stays in the thread. If there is no button, that answer did not include links",
+            ],
+          },
+          {
+            label: "Long report",
+            values: [
+              "Deep Research, from the + menu or by typing / on the web. Help keeps it for a question that needs many sources and a report: a competitor analysis, a literature review or a market analysis. For a short answer with sources, use Search. It is on Pro, Max, Enterprise Pro and Enterprise Max; the monthly limit is higher on Max. If it creates a Markdown file, you can download it or export it as PDF or DOCX",
+              "Deep Research at gemini.google.com: Add files, then Deep Research. Google Search is on by default; you can turn it off. You can add Gmail or Drive if the Workspace app is connected, upload files and add NotebookLM notebooks. You edit the plan and click Start research. Help says it usually takes about 5–10 minutes. Share & export sends it to Docs. You need to be 18 or over and signed in. Pro and Ultra raise the report limit; on Ultra the report may include charts, unless you included Workspace services",
+            ],
+          },
+          {
+            label: "Narrowing sources",
+            values: [
+              "Focus and the source picker are no longer on the home search bar: Perplexity classifies the question. Academic: More → Academic, perplexity.ai/academic, or the phrase “use academic sources only” in the prompt. A connected plugin: + → Use a plugin, or @. Project files: start the session inside that Project",
+              "In Deep Research, Sources chooses what goes in. Google Search starts selected; clear it if the report should stay on the other sources. Gmail and Drive only with Workspace connected. In the chat, @ picks a connected app; that does not turn off public information from Search",
+            ],
+          },
+          {
+            label: "Your files",
+            values: [
+              "A session inside a Project searches the files uploaded to that Project alongside the web. How to group threads: perplexity-collections. A connected plugin is targeted with + or @",
+              "In Deep Research you can upload files, add a NotebookLM notebook and, with Workspace connected, Gmail and Drive. In the chat, Sources can list the file you uploaded or the Workspace document. The Gmail panel, which is a different flow, is gemini-workspace-primer-flujo",
+            ],
+          },
+          {
+            label: "Entry plan",
+            values: [
+              "The Free (Standard) plan leaves basic search and a limited Pro Search allowance per day; Pro extends Pro Search. Deep Research is on Pro, Max, Enterprise Pro and Enterprise Max. The allowance changes: it is on the plans article in the help center",
+              "Public information from Search does not require you to sign in. Deep Research does: signed in and 18 or over, with daily limits and a limit on reports at the same time. Google AI Pro and Google AI Ultra raise the report limit. The price is on Google’s plan pages",
+            ],
+          },
+          {
+            label: "Before you use the fact",
+            values: [
+              "Open the citation. A domain label does not prove the sentence. The answer-engine guide asks you to check the sources. The method for opening them is perplexity-investigacion-con-fuentes",
+              "If Sources is there, open it. If the button is missing, that answer brought no links. Help says to double-check the response and not to use it as medical, legal or financial advice",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Does Gemini with Search replace Perplexity?",
+            a: "For a run of questions where the job is opening citations, Perplexity is the answer engine: numbered citations on each answer and, if the plan includes Pro Search, it applies when you use Search. Gemini sometimes shows Sources and sometimes does not. If you are already in a Gemini thread and only want to see whether that answer has links, open Sources. The same split with ChatGPT search is perplexity-vs-chatgpt-busqueda.",
+          },
+          {
+            q: "Does Focus still exist in Perplexity?",
+            a: "Not on the home search bar. The help center says Focus and the source picker (Web and Academic) were removed and that Perplexity classifies the question. For academic sources: More → Academic in the left sidebar, perplexity.ai/academic, or the phrase “use academic sources only” in the prompt.",
+          },
+          {
+            q: "Which Deep Research do I use?",
+            a: "Perplexity when the report is from the web and matches the help examples: competitors, literature or a market. Search when a short answer with sources is enough. Gemini when the plan should include Gmail, Drive, a file or a NotebookLM notebook, or when you want the report in a Doc. In Gemini, Google Search starts selected and you can turn it off. You need to be 18 or over and signed in; help says the report usually takes about 5–10 minutes.",
+          },
+          {
+            q: "Is an Academic or Trusted label enough to cite?",
+            a: "No. In Perplexity the label describes the whole site, not the article or the sentence, and help says it does not replace reading the source. No label is not a quality judgment. In Gemini, a Sources link is the pointer: open it. The reference in your text is the source you opened. The method is perplexity-investigacion-con-fuentes.",
+          },
+          {
+            q: "What if I already chose the sources?",
+            a: "If every sentence has to come from a closed notebook, the flow is NotebookLM: notebooklm-primer-briefing and notebooklm-vs-perplexity-investigacion. Perplexity comes first, when you are still looking up what was published. Gemini Deep Research can add a notebook and, if you turn Google Search off, leave the public web out of that report.",
+          },
+        ],
+      },
+    },
+  },
 ];
 
 export function getComparison(slug: string) {
