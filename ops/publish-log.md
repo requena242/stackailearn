@@ -89,3 +89,4 @@ Una línea por página mergeada.
 | 2026-12-04 | tutorial | grok-bot-primer-teammate | Grok Bot: primer teammate (2026) | https://stackailearn.com/es/tutorials/grok-bot-primer-teammate/ | https://stackailearn.com/en/tutorials/grok-bot-primer-teammate/ |
 | 2026-12-07 | comparativa | gemini-vs-claude-diario | Gemini vs Claude para el día a día | https://stackailearn.com/es/compare/gemini-vs-claude-diario/ | https://stackailearn.com/en/compare/gemini-vs-claude-diario/ |
 | 2026-12-09 | tutorial | cursor-revisar-pr | Cursor: revisar un PR con el agente (2026) | https://stackailearn.com/es/tutorials/cursor-revisar-pr/ | https://stackailearn.com/en/tutorials/cursor-revisar-pr/ |
+| 2026-12-11 | comparativa | perplexity-vs-gemini-busqueda | Perplexity vs Gemini para buscar | https://stackailearn.com/es/compare/perplexity-vs-gemini-busqueda/ | https://stackailearn.com/en/compare/perplexity-vs-gemini-busqueda/ |
