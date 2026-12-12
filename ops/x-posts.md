@@ -452,7 +452,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Y una sesión abierta del Bot #1 es la causa más común de «leyó el archivo equivocado». Ciérrala antes de pasar el mando.
    <!-- fuente: tutorial grok-bot-segundo-teammate. Errores: crear el Bot #2 antes de que el #1 funcione (un primer flujo inestable contamina todo) y dejar sesiones del Bot #1 abiertas. Varios bots de una cuenta comparten el Agent Computer. Una sesión del Bot #1 abierta mientras el #2 trabaja es la causa más común de «leyó el archivo equivocado» o «envió desde la cuenta incorrecta». Cerrar antes de entregar Agent Computer al #2. -->
-106. (grok-busqueda-tiempo-real, suelto)
+106. [usado 2026-12-12] (grok-busqueda-tiempo-real, suelto)
    Un post de X no prueba el hecho. Prueba que alguien lo dijo.
 
    El hecho vive en la página o el documento que abras. Cita ese enlace, no a Grok.
