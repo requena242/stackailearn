@@ -445,7 +445,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    https://stackailearn.com/es/tutorials/cursor-revisar-pr/
    <!-- fuente: tutorial cursor-revisar-pr. El comentario cursor review o bugbot run tiene que salir de tu usuario: Bugbot lo ignora si lo publica una cuenta bot o una GitHub App. Criterio de revisión en tres líneas: pregunta (qué tenía que quedar resuelto), alcance (carpetas que el diff puede tocar) y hecho (qué compruebas tú además de los comentarios). -->
 
-105. (grok-bot-segundo-teammate, suelto)
+105. [usado 2026-12-12] (grok-bot-segundo-teammate, suelto)
    Error caro con Grok Bot: crear el Bot #2 sin que el #1 funcione.
 
    Un primer flujo inestable lo contamina todo.
