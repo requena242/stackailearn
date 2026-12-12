@@ -485,3 +485,50 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/perplexity-vs-gemini-busqueda/
    <!-- fuente: comparativa perplexity-vs-gemini-busqueda. La ayuda de Google, citada en la pieza: el botón Sources sale cuando hay enlaces; si no está, esa respuesta no trajo enlaces. Perplexity: cada respuesta incluye citas numeradas al original. La fila «Antes de usar el dato» dice que abras la cita. -->
+
+110. (notion-ai-primer-flujo, hilo de 3)
+   1/ De «resume la reunión» a un acta que puedes tachar.
+
+   Ábrelo en Notion AI sobre la página de la reunión. Un chat vacío no sabe qué se dijo.
+   2/ Prompt:
+
+   Lista solo decisiones tomadas, con dueño y fecha límite. Añade preguntas abiertas sin resolver. No hagas un resumen bonito. Si algo no está en mis notas, márcalo [NO DICHO].
+   3/ Resultado: viñetas de decisiones con dueño y fecha, y preguntas abiertas. Si tus notas están incompletas, aparece [NO DICHO].
+   <!-- fuente: tutorial notion-ai-primer-flujo. «Resume la reunión» produce prosa. Se abre la página de la reunión: un chat vacío no sabe qué se dijo y produce dueños inventados. Prompt: decisiones tomadas, con dueño y fecha límite, preguntas abiertas sin resolver, sin resumen bonito, y [NO DICHO] si no está en las notas. Resultado: viñetas de decisiones con dueño y fecha, y preguntas abiertas; [NO DICHO] si las notas están incompletas. -->
+111. (kling-vs-runway-clip, suelto)
+   Si el still ya es la escena, gana Kling. Si cuentas el coste antes, gana Runway.
+
+   Kling: sujeto y movimiento. Standard Mode es más rápido que Professional Mode.
+
+   Runway: una acción y una cámara. El texto describe el movimiento.
+
+   Ninguno monta el spot.
+
+   https://stackailearn.com/es/compare/kling-vs-runway-clip/
+   <!-- fuente: comparativa kling-vs-runway-clip. Kling cuando el still es la escena y diriges al sujeto con sujeto + movimiento; Standard Mode saca el vídeo más rápido que Professional Mode. Runway cuando quieres contar el coste antes de generar: una acción y una cámara; el texto describe el movimiento porque el encuadre ya está en la imagen. Ninguno de los dos monta el spot. -->
+112. (claude-briefing-documento, hilo de 2)
+   1/ No le pidas a Claude el documento entero en el primer mensaje.
+
+   Es la vía rápida hacia cifras inventadas y un tono genérico. Pide solo el esquema.
+   2/ Prompt:
+
+   Eres redactor de propuestas B2B. Con el contexto que te doy, propón un outline de secciones con una frase de propósito por sección. No redactes prosa todavía.
+
+   Resultado: secciones numeradas y una frase de propósito por bloque. Sin párrafos de borrador.
+   <!-- fuente: tutorial claude-briefing-documento. «Escribe el informe completo» en el primer mensaje es la vía rápida hacia cifras inventadas y un tono genérico. No pidas el documento completo en el primer turno: declara el rol («Eres redactor de propuestas B2B») y pide solo el esquema, un outline con una frase de propósito por sección, sin prosa. Resultado: secciones numeradas y una frase de propósito por bloque, sin párrafos de borrador. -->
+113. (chatgpt-primeros-pasos, hilo de 3)
+   1/ Objetivo, audiencia, formato y restricciones. Con eso el borrador de ChatGPT se puede revisar.
+
+   Añade debajo los hechos. Si un hecho no está, no tiene derecho a inventarlo.
+   2/ Pega esto y rellénalo:
+
+   1) Objetivo: qué tiene que conseguir el texto.
+   2) Audiencia: quién lo lee y qué sabe ya.
+   3) Formato: longitud, estructura, idioma.
+   4) Restricciones: lo que no quieres.
+
+   Si te falta un dato, pregunta o escribe [FALTA].
+   3/ En la misma frase pide A, B y C: la más directa, la más cálida y la más corta.
+
+   Resultado: bloques A, B y C. Te quedas con una letra. No mezcles frases de varios bloques.
+   <!-- fuente: tutorial chatgpt-primeros-pasos. Briefing: objetivo, audiencia, formato y restricciones. Hechos debajo; si un hecho no está, el modelo no tiene derecho a inventarlo. Cierre del prompt: «Si te falta un dato, pregunta o escribe [FALTA]». En la misma frase, versiones A (la más directa), B (la más cálida) y C (la más corta). Resultado: bloques etiquetados A/B/C; eliges una letra y no mezclas frases. -->
