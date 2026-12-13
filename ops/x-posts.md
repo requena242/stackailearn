@@ -468,7 +468,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    El GPT compensa cuando repites el mismo rol. Menos archivos y reglas explícitas.
    <!-- fuente: tutorial chatgpt-gpts-cuando. Errores comunes: crear un GPT para una sola pregunta (un chat con buen briefing termina en cinco minutos; el GPT compensa cuando repites el rol) e instrucciones vagas con knowledge dump («Sé profesional» más veinte PDFs mezclados dan respuestas genéricas; menos archivos, reglas explícitas). -->
-108. (hermes-agent-segundo-flujo, hilo de 2)
+108. [usado 2026-12-13] (hermes-agent-segundo-flujo, hilo de 2)
    1/ Casi nadie comprueba esto antes del gateway de Hermes: hermes doctor.
 
    Si algo falla, arréglalo antes de seguir. Telegram no arregla un CLI roto.
