@@ -461,7 +461,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/grok-busqueda-tiempo-real/
    <!-- fuente: tutorial grok-busqueda-tiempo-real. Un post de X como prueba del hecho: el post prueba que alguien lo dijo, el hecho vive en la página, el comunicado o el documento que abras. Citar el enlace que abriste; Grok es el camino hasta la fuente. Pregunta sin fecha: «Qué pasa con X» mezcla meses; «Qué se publicó el 26 de octubre de 2026 sobre X» se puede contrastar. -->
-107. (chatgpt-gpts-cuando, suelto)
+107. [usado 2026-12-13] (chatgpt-gpts-cuando, suelto)
    Tres señales de que no necesitas un GPT.
 
    Es para una sola pregunta. Tus instrucciones son «sé profesional». Subiste veinte PDFs mezclados.
