@@ -15,6 +15,7 @@ import { cursorReglasProyecto } from "./cursor-reglas-proyecto";
 import { notebooklmPrimerBriefing } from "./notebooklm-primer-briefing";
 import { notebooklmAudioOverview } from "./notebooklm-audio-overview";
 import { notionAiBasesDatos } from "./notion-ai-bases-datos";
+import { notionAiNotasReunion } from "./notion-ai-notas-reunion";
 import { chatgptProjectsPrimerFlujo } from "./chatgpt-projects-primer-flujo";
 import { chatgptProjectsOrganizarTrabajo } from "./chatgpt-projects-organizar-trabajo";
 import { cursorCloudAgentPrimerPr } from "./cursor-cloud-agent-primer-pr";
@@ -52,6 +53,7 @@ import { sunoVariacionesStems } from "./suno-variaciones-stems";
 import { runwayPrimerClip } from "./runway-primer-clip";
 
 export const catalogTutorials: Tutorial[] = [
+  notionAiNotasReunion,
   v0PrimerPrototipo,
   lovablePrimeraApp,
   ideogramPrimerFlujo,
