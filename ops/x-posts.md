@@ -532,3 +532,13 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Resultado: bloques A, B y C. Te quedas con una letra. No mezcles frases de varios bloques.
    <!-- fuente: tutorial chatgpt-primeros-pasos. Briefing: objetivo, audiencia, formato y restricciones. Hechos debajo; si un hecho no está, el modelo no tiene derecho a inventarlo. Cierre del prompt: «Si te falta un dato, pregunta o escribe [FALTA]». En la misma frase, versiones A (la más directa), B (la más cálida) y C (la más corta). Resultado: bloques etiquetados A/B/C; eliges una letra y no mezclas frases. -->
+
+114. [usado 2026-12-14] (notion-ai-notas-reunion, suelto)
+   Si no abres las citas del resumen de Notetaker, guardas dueños, fechas y frases que el audio no sostiene.
+
+   Pasa el cursor. La cita muestra el fragmento del transcript.
+
+   Dueño, fecha o decisión que el fragmento no sostiene se queda fuera de la nota.
+
+   https://stackailearn.com/es/tutorials/notion-ai-notas-reunion/
+   <!-- fuente: tutorial notion-ai-notas-reunion. Publicar el resumen de Notetaker sin abrir las citas guarda dueños, fechas y frases que el audio no sostiene. Al pasar el cursor, la cita muestra el fragmento del transcript. Dueño, fecha o decisión que el fragmento no sostiene se queda fuera de la nota. -->
