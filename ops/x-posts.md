@@ -486,7 +486,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    https://stackailearn.com/es/compare/perplexity-vs-gemini-busqueda/
    <!-- fuente: comparativa perplexity-vs-gemini-busqueda. La ayuda de Google, citada en la pieza: el botón Sources sale cuando hay enlaces; si no está, esa respuesta no trajo enlaces. Perplexity: cada respuesta incluye citas numeradas al original. La fila «Antes de usar el dato» dice que abras la cita. -->
 
-110. (notion-ai-primer-flujo, hilo de 3)
+110. [usado 2026-12-14] (notion-ai-primer-flujo, hilo de 3)
    1/ De «resume la reunión» a un acta que puedes tachar.
 
    Ábrelo en Notion AI sobre la página de la reunión. Un chat vacío no sabe qué se dijo.
@@ -542,3 +542,31 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/notion-ai-notas-reunion/
    <!-- fuente: tutorial notion-ai-notas-reunion. Publicar el resumen de Notetaker sin abrir las citas guarda dueños, fechas y frases que el audio no sostiene. Al pasar el cursor, la cita muestra el fragmento del transcript. Dueño, fecha o decisión que el fragmento no sostiene se queda fuera de la nota. -->
+115. (midjourney-vs-leonardo, suelto)
+   Lo que casi nadie mira antes de elegir entre Midjourney y Leonardo: el plan gratis.
+
+   Midjourney no lista ninguno. En Leonardo Free tienes 150 tokens al día que no se acumulan, y el modo privado es de pago.
+   <!-- fuente: comparativa midjourney-vs-leonardo. Veredicto: Midjourney exige suscripción, midjourney.com/pricing no lista un plan gratuito. En el plan Free de Leonardo la guía How to Generate Images limita la generación a Auto Image o Auto Video, con 150 tokens al día que no se acumulan, y el modo privado es de pago. -->
+116. (cursor-vs-claude-codigo, suelto)
+   Cursor contra Claude para programar es una pregunta mal hecha.
+
+   Claude: diseñar el enfoque y revisar un diff con calma. Cursor: aterrizar el cambio en archivos reales del repo.
+
+   Lo habitual es usar los dos: arquitectura en Claude, aplicar y pulir en Cursor.
+   <!-- fuente: comparativa cursor-vs-claude-codigo. Veredicto: Cursor gana cuando el cambio tiene que aterrizar en archivos reales del repo (diffs, refactors, tests con el proyecto indexado). Claude gana para diseñar el enfoque, revisar un diff pegado con calma, leer varios archivos o mantener un proyecto con instrucciones persistentes. Combinación habitual: arquitectura y revisión en Claude, aplicar y pulir en Cursor. -->
+117. (notion-ai-vs-chatgpt, suelto)
+   Tres textos que van a Notion AI y no a ChatGPT.
+
+   Actas. FAQs internas. Resúmenes de una base de datos.
+
+   Si el texto ya tiene página, dueño y contexto en el workspace, escribe ahí. Si empieza en blanco, ChatGPT.
+
+   https://stackailearn.com/es/compare/notion-ai-vs-chatgpt/
+   <!-- fuente: comparativa notion-ai-vs-chatgpt. Veredicto: Notion AI cuando el texto ya tiene página, dueño y contexto en el workspace: actas, FAQs internas, resúmenes de una base de datos. ChatGPT cuando el trabajo empieza en blanco, variantes de tono, GPTs guardados, código o brainstorming. -->
+118. (runway-vs-midjourney-stills, suelto)
+   Error caro: sacar stills de campaña con Runway.
+
+   Cada intento compite con créditos de vídeo y la iteración del look es más lenta.
+
+   Para un catálogo de imágenes fijas, Midjourney: grids, variaciones y --sref. Runway, solo si ya tienes un proyecto de motion abierto.
+   <!-- fuente: comparativa runway-vs-midjourney-stills. Veredicto: si el entregable es un still, Midjourney gana (grids, variaciones, export en alta resolución; --sref para un look de campaña en serie). Runway puede sacar un frame, pero cada intento compite con créditos de vídeo y la iteración de look es más lenta; usarlo para stills solo con un proyecto de motion abierto; para un catálogo de imágenes fijas no mezclar motores. -->
