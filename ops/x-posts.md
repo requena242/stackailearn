@@ -495,7 +495,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Lista solo decisiones tomadas, con dueño y fecha límite. Añade preguntas abiertas sin resolver. No hagas un resumen bonito. Si algo no está en mis notas, márcalo [NO DICHO].
    3/ Resultado: viñetas de decisiones con dueño y fecha, y preguntas abiertas. Si tus notas están incompletas, aparece [NO DICHO].
    <!-- fuente: tutorial notion-ai-primer-flujo. «Resume la reunión» produce prosa. Se abre la página de la reunión: un chat vacío no sabe qué se dijo y produce dueños inventados. Prompt: decisiones tomadas, con dueño y fecha límite, preguntas abiertas sin resolver, sin resumen bonito, y [NO DICHO] si no está en las notas. Resultado: viñetas de decisiones con dueño y fecha, y preguntas abiertas; [NO DICHO] si las notas están incompletas. -->
-111. (kling-vs-runway-clip, suelto)
+111. [usado 2026-12-15] (kling-vs-runway-clip, suelto)
    Si el still ya es la escena, gana Kling. Si cuentas el coste antes, gana Runway.
 
    Kling: sujeto y movimiento. Standard Mode es más rápido que Professional Mode.
