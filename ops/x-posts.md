@@ -542,7 +542,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/notion-ai-notas-reunion/
    <!-- fuente: tutorial notion-ai-notas-reunion. Publicar el resumen de Notetaker sin abrir las citas guarda dueños, fechas y frases que el audio no sostiene. Al pasar el cursor, la cita muestra el fragmento del transcript. Dueño, fecha o decisión que el fragmento no sostiene se queda fuera de la nota. -->
-115. (midjourney-vs-leonardo, suelto)
+115. [usado 2026-12-15] (midjourney-vs-leonardo, suelto)
    Lo que casi nadie mira antes de elegir entre Midjourney y Leonardo: el plan gratis.
 
    Midjourney no lista ninguno. En Leonardo Free tienes 150 tokens al día que no se acumulan, y el modo privado es de pago.
@@ -570,3 +570,49 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Para un catálogo de imágenes fijas, Midjourney: grids, variaciones y --sref. Runway, solo si ya tienes un proyecto de motion abierto.
    <!-- fuente: comparativa runway-vs-midjourney-stills. Veredicto: si el entregable es un still, Midjourney gana (grids, variaciones, export en alta resolución; --sref para un look de campaña en serie). Runway puede sacar un frame, pero cada intento compite con créditos de vídeo y la iteración de look es más lenta; usarlo para stills solo con un proyecto de motion abierto; para un catálogo de imágenes fijas no mezclar motores. -->
+119. (cursor-vs-chatgpt-codigo, suelto)
+   Deja de pedirle a ChatGPT que te deje el repo arreglado.
+
+   Ahí diseñas el enfoque, explicas y pegas un snippet. Al archivo lo pasas tú.
+
+   Si el cambio tiene que quedar en el repo, ábrelo en Cursor. Sale como diff en el editor.
+   <!-- fuente: comparativa cursor-vs-chatgpt-codigo. Veredicto: ChatGPT para diseñar, explicar y pegar snippets. Cursor cuando el cambio tiene que aterrizar en archivos reales del repo. Aplicar cambios: diffs en el editor frente a copiar y pegar a mano. Riesgo de ChatGPT: código desconectado del repo. -->
+120. (midjourney-vs-runway, suelto)
+   Error caro: generar el clip en Runway con el plano todavía flojo.
+
+   Si el still no existe, empieza en Midjourney. Pasa a Runway cuando ya aguanta y solo falta un gesto o una cámara.
+
+   Sobre un encuadre flojo, el modelo improvisa sujeto, luz y cámara a la vez.
+   <!-- fuente: comparativa midjourney-vs-runway. Veredicto: empieza en Midjourney si el plano aún no existe. Pasa a Runway cuando el still ya aguanta y solo falta un gesto o una cámara. FAQ: si no controlas el plano en un still, el modelo de vídeo improvisa sujeto, luz y cámara a la vez. -->
+121. (grok-vs-chatgpt, suelto)
+   Si preguntas qué pasa ahora, abre Grok. Si el trabajo se repite, abre ChatGPT.
+
+   Grok: primera lectura reciente y tono más seco. ChatGPT: GPTs, Projects y variantes del borrador.
+
+   Grok no es Grok Bot. El bot con ordenador es otra ficha.
+
+   https://stackailearn.com/es/compare/grok-vs-chatgpt/
+   <!-- fuente: comparativa grok-vs-chatgpt. Veredicto: Grok para una primera lectura de algo reciente o un tono más seco. ChatGPT cuando el trabajo es repetible (GPTs, proyectos) o el entregable es redacción con variantes. FAQ: Grok no es Grok Bot; el bot con ordenador es otra ficha. -->
+122. (mejores-herramientas-ia-escribir, suelto)
+   De elegir por el anuncio a mirar dónde empieza tu texto.
+
+   Si partes de cero y quieres variantes, ChatGPT. Si es un texto largo con tono cuidado, Claude. Si ya vive en la página, Notion AI.
+
+   Para idear desde cero, usa el chat.
+   <!-- fuente: comparativa mejores-herramientas-ia-escribir. Veredicto: ChatGPT para borradores y variar tono; Claude para texto largo y tono cuidado; Notion AI donde ya viven las notas. FAQ: el error es elegir por marketing y no por dónde empieza el texto. Para idear desde cero, un chat dedicado. -->
+123. (mejores-herramientas-ia-estudiar, suelto)
+   Cuatro momentos de estudio. Una herramienta para cada uno.
+
+   Temario que ya tienes, con cita al pasaje: NotebookLM. Practicar: ChatGPT. Capítulo largo: Claude. Aún sin fuentes: Perplexity.
+
+   Ninguna hace el examen por ti.
+   <!-- fuente: comparativa mejores-herramientas-ia-estudiar. Veredicto: NotebookLM si el temario ya está y quieres cita al pasaje; ChatGPT para practicar; Claude para un capítulo largo; Perplexity cuando aún no tienes las fuentes. FAQ: ninguna hace el examen por ti. -->
+124. (mejores-herramientas-ia-video, suelto)
+   Lo que casi nadie separa en un clip: plano, movimiento y voz.
+
+   Frames y look, en Midjourney. El movimiento, en Runway. La locución de un guion cerrado, en ElevenLabs. No le pidas la música.
+
+   El montaje lo haces tú. Ninguna de las tres lo hace.
+
+   https://stackailearn.com/es/compare/mejores-herramientas-ia-video/
+   <!-- fuente: comparativa mejores-herramientas-ia-video. Veredicto: Midjourney para frames y look; Runway para el clip en movimiento; ElevenLabs para locución sobre un guion cerrado. FAQ: ElevenLabs no hace la banda sonora. Ninguna de las tres sustituye el montaje final. -->
