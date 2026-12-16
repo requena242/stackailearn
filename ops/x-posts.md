@@ -506,7 +506,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/kling-vs-runway-clip/
    <!-- fuente: comparativa kling-vs-runway-clip. Kling cuando el still es la escena y diriges al sujeto con sujeto + movimiento; Standard Mode saca el vídeo más rápido que Professional Mode. Runway cuando quieres contar el coste antes de generar: una acción y una cámara; el texto describe el movimiento porque el encuadre ya está en la imagen. Ninguno de los dos monta el spot. -->
-112. (claude-briefing-documento, hilo de 2)
+112. [usado 2026-12-16] (claude-briefing-documento, hilo de 2)
    1/ No le pidas a Claude el documento entero en el primer mensaje.
 
    Es la vía rápida hacia cifras inventadas y un tono genérico. Pide solo el esquema.
