@@ -81,7 +81,7 @@ Una fila = un PR. El bot coge la primera `queued`. Estados: `queued` → `in-pr`
 | 75 | Cursor: revisar un PR con el agente | tutorial | `cursor-revisar-pr` | published | Mergeado PR #279 |
 | 76 | Perplexity vs Gemini para buscar | comparativa | `perplexity-vs-gemini-busqueda` | published | Mergeado PR #284 |
 | 77 | Notion AI: notas de una reunión | tutorial | `notion-ai-notas-reunion` | published | Mergeado PR #293 |
-| 78 | CapCut vs Descript para un vídeo corto | comparativa | `capcut-vs-descript-video` | in-pr | Enlaza capcut-subtitulos-broll + descript-editar-podcast |
+| 78 | CapCut vs Descript para un vídeo corto | comparativa | `capcut-vs-descript-video` | published | Mergeado PR #298. Enlaza capcut-subtitulos-broll + descript-editar-podcast |
 | 79 | NotebookLM: estudiar un temario con fuentes | tutorial | `notebooklm-estudiar-temario` | queued | Enlaza notebooklm-primer-briefing. Tras #65 |
 | 80 | ElevenLabs vs Descript para una locución | comparativa | `elevenlabs-vs-descript-locucion` | queued | Enlaza elevenlabs-primer-voiceover + descript-editar-podcast |
 | 81 | Gemini: resumir un hilo de Gmail en decisiones | prompt | `gemini-resumir-hilo-gmail` | queued | Ejemplo de hilo y resultado con decisiones, fechas y «no consta». Enlaza gemini-workspace-primer-flujo |
