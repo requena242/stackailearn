@@ -5042,6 +5042,179 @@ export const comparisons: Comparison[] = [
       },
     },
   },
+  {
+    slug: "capcut-vs-descript-video",
+    toolSlugs: ["capcut", "descript"],
+    updatedAt: "2026-12-16",
+    copy: {
+      es: {
+        title: "CapCut vs Descript para un vídeo corto (2026)",
+        excerpt:
+          "Los dos editan un vídeo que ya tienes. CapCut lo monta en la línea de tiempo: Auto captions y un plano de stock. Descript lo corta en el texto: borrar una palabra quita ese momento del vídeo, y los subtítulos salen del script.",
+        verdict:
+          "Para un vídeo corto en el que el trabajo es el plano — talking head en vertical, subtítulos que se leen en el móvil y un corte de B-roll — CapCut. La ayuda How do I recognise subtitles? (30 de enero de 2026, capcut.com) documenta Auto captions en la web, en el escritorio (Windows y macOS) y en el móvil (iOS y Android): idioma hablado, Generate, y corrección de texto, timing y estilo. El flujo está en capcut-subtitulos-broll. Para un vídeo corto en el que el trabajo es lo dicho — quitar tangentes y muletillas, y que el vídeo se mueva con el texto — Descript. La ayuda Edit like a doc (help.descript.com) dice que borrar una palabra quita ese momento del audio o del vídeo, y que cortar y pegar una frase mueve el medio con ella. La ayuda Captions construye los subtítulos desde el script que dejaste. El flujo del sitio, descript-editar-podcast, exporta el audio; la ayuda es la que aplica el mismo corte al vídeo. Si después de ese corte quieres el 9:16 y el stock de capcut-subtitulos-broll, el plano de apoyo va a CapCut. Si el talking head aún no existe, ninguno de los dos lo genera: runway-primer-clip o kling-primer-clip.",
+        rows: [
+          {
+            label: "Mejor para",
+            values: [
+              "Un short con subtítulos en pantalla y un corte visual en la línea de tiempo. La ficha lo deja para Reels, TikTok y Shorts con talking head. capcut-subtitulos-broll asume un A-roll de 30–90 s en 9:16",
+              "Un corto que sale de una grabación y se decide en el texto: qué frase se queda. Edit like a doc edita el vídeo al borrar palabras. descript-editar-podcast documenta ese corte en un episodio de 5–20 min y exporta el audio; el vídeo lo cubre la ayuda, no ese export",
+            ],
+          },
+          {
+            label: "Dónde se edita",
+            values: [
+              "Web en capcut.com, escritorio Windows y macOS, y app de iOS y Android. La ayuda de subtítulos del 30 de enero de 2026 documenta Auto captions en las tres. La ficha lista las mismas plataformas",
+              "Web en descript.com. La ficha lista también macOS y Windows, y Edit like a doc da atajos de Mac y de Windows. Esta página no documenta una app móvil: no está en la ficha",
+            ],
+          },
+          {
+            label: "Cómo se corta",
+            values: [
+              "En la línea de tiempo. capcut-subtitulos-broll recorta el A-roll, pone el B-roll en una pista de encima y deja la voz del A-roll. El artículo de captions del 13 de noviembre de 2026 corrige bloques: reescribir la palabra, partir el bloque en una pausa y acortar el que se queda en pantalla",
+              "En el script. Seleccionas el texto y pulsas Delete o Backspace: sale del transcript y del medio. Cortar y pegar mueve el audio o el vídeo con la frase. El borrado se puede deshacer: clic derecho en el límite del corte y Restore removed media. La FAQ de descript.com dice que la línea de tiempo está para el ajuste fino y que se puede hacer un vídeo entero sin tocarla",
+            ],
+          },
+          {
+            label: "Subtítulos",
+            values: [
+              "Auto captions (también Recognise subtitles): reconocimiento de voz del audio hablado. En la web, el artículo del 13 de noviembre de 2026 abre Captions, elige Auto captions, el idioma hablado y Generate. Ese panel lista también Manual captions, Upload caption file y Auto lyrics. Luego se editan texto, timing y estilo; fuente, tamaño, color y movimiento van cuando el texto ya está bien. El mismo artículo dice que el reconocimiento se equivoca con ruido, acentos, habla rápida o audio bajo, pide quitar la música antes de generar, una sola voz, y en la web Chrome o Edge. Hay que reproducir el vídeo entero con sonido antes de exportar. El export de un archivo de captions, en ese artículo, vale para las líneas reconocidas automáticamente. La ayuda de enero de 2026 añade que un export por lotes de .srt puede estar solo en escritorio o web, según región y versión. En escritorio documenta fuente, animación y, en algunas regiones, detección de hablante. El entregable de capcut-subtitulos-broll es el MP4 con los subtítulos quemados",
+              "La ayuda Captions los construye desde el script, con el tiempo y el sync del texto que dejaste. Panel Captions, un estilo para la escena actual o para todas, y en Properties fuente, tamaño, alineación, colores, trazo y animación de línea. Se puede separar una capa por hablante. Borrar la capa de captions no borra el script. descript-editar-podcast avisa de que exportar vídeo con captions es posible y de que ese flujo se queda en el audio",
+            ],
+          },
+          {
+            label: "Plano de apoyo",
+            values: [
+              "Stock con búsqueda. How to Use Stock Footage and Music in CapCut (13 de noviembre de 2026) usa, en escritorio, Media > Library para el plano y Audio > Music para la música, y describe en la web la pestaña Stock materials, con temas y búsqueda. capcut-subtitulos-broll coloca un insert corto encima del A-roll, del orden de 2–4 s, y mantiene la voz. La homepage nombra un generador de vídeo a partir de palabras o de una imagen. La ficha dice que esa ruta de AI media (texto-a-vídeo o imagen-a-vídeo) depende del plan y de la región, y que los modelos rotan en la UI. Si no aparece, el tutorial importa un MP4",
+              "La homepage dice que un hueco se puede rellenar con vídeo, voz, música o imágenes generados, eligiendo el modelo. Esta comparativa no cita ahí una biblioteca de stock con marca de uso comercial. El stock con búsqueda que queda documentado es el de CapCut, en capcut-subtitulos-broll",
+            ],
+          },
+          {
+            label: "Voz",
+            values: [
+              "Las ayudas de captions citadas aquí no documentan un Remove filler words. Piden una voz clara, sin música de fondo al generar, y corregir a mano nombres, cifras y jerga. capcut-subtitulos-broll hace esa revisión antes de estilizar",
+              "Remove filler words, en la ayuda Filler words: detecta um, uh y you know en transcripciones en inglés. En los planes actuales gasta AI credits. Cada caso se puede borrar (texto y audio), sustituir por un silencio, ignorar (tacha el texto y quita el audio) o quitar solo del transcript. Avoid harsh cuts se salta la muletilla que cortaría la palabra de al lado. Studio Sound, en su ayuda, baja ruido de fondo, eco y otras distracciones de una grabación: hace falta internet, se aplica al archivo entero, tiene un control de intensidad y gasta AI credits. No actúa sobre voz generada por texto. Edit like a doc nombra también Shorten word gaps para acortar pausas largas. descript-editar-podcast aplica las muletillas una vez y Studio Sound con moderación, y manda escuchar",
+            ],
+          },
+          {
+            label: "Primer flujo",
+            values: [
+              "capcut-subtitulos-broll (22 min): proyecto 9:16, importar el A-roll, Auto captions en el idioma hablado, corregir el texto, un solo estilo con contraste, un B-roll de stock o un MP4 importado, export MP4 y reproducir entero con sonido",
+              "descript-editar-podcast (25 min): proyecto de audio, esperar la transcripción, corregir nombres, borrar una o dos tangentes en el texto, Remove filler words una vez, Studio Sound con moderación, una línea regrabada u Overdub si el plan y el consentimiento están (la ficha lo deja según plan), y export MP3 o WAV. Underlord, en la homepage, es el editor de IA al que le dices qué quieres; el tutorial lo usa para una tarea corta, resumir temas o proponer un título, no para borrar sin escuchar",
+            ],
+          },
+          {
+            label: "Plan y licencia",
+            values: [
+              "La homepage de capcut.com dice que no hace falta tarjeta. La ficha habla de un tier gratuito con edición básica y captions, según la política vigente, y de CapCut Pro y los planes superiores para ampliar el export sin marca, los efectos y la generación con IA. El artículo de captions del 13 de noviembre de 2026 dice que el acceso cambia por plan, plataforma, cuenta, región y rollout, y que Auto captions puede incluir funciones solo de Pro: un plan Standard a veces las deja probar al editar y las marca al exportar. El Materials License Agreement (22 de enero de 2026) separa los materiales de uso personal de los Dual Use, marcados en la plataforma (commercial use o commercial); la música es otra biblioteca. Una ayuda aparte dice que hay materiales de pago y que el acceso puede variar por región, plataforma o grupo. Esta página no copia precios ni cupos: están en capcut.com. No hay URL de afiliado de CapCut en el catálogo: el enlace de la ficha es el oficial, https://www.capcut.com",
+              "La FAQ de descript.com dice que hay un plan gratuito, sin tarjeta, y que se cambia de plan al quedarse corto de límites. La ficha añade que los minutos de transcripción, la resolución de export, Overdub y las funciones de equipo dependen del plan. Remove filler words y Studio Sound gastan AI credits en los planes actuales; esta página no publica cuántos. Los límites están en descript.com. No hay URL de afiliado de Descript en el catálogo: el enlace de la ficha es el oficial, https://www.descript.com",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "¿Por cuál empiezo?",
+            a: "Si el archivo ya es un talking head y el short necesita subtítulos en pantalla y un plano de stock, capcut-subtitulos-broll. Si la grabación todavía tiene tangentes y muletillas, descript-editar-podcast: el tutorial exporta el audio, y Edit like a doc es la ayuda que aplica el mismo borrado de texto al vídeo. Si aún no hay plano, runway-primer-clip o kling-primer-clip.",
+          },
+          {
+            q: "¿Cuál es más barato?",
+            a: "Esta página no elige un ganador de precio. CapCut dice en la homepage que no hace falta tarjeta. Descript dice en su FAQ que hay un plan gratuito, sin tarjeta, y que se sube de plan al quedarse corto de límites. Los cupos, lo que queda en Pro y cuántos AI credits gasta una pasada no están copiados aquí. Léelos en capcut.com y en descript.com antes de prometer un volumen.",
+          },
+          {
+            q: "¿Los subtítulos salen listos?",
+            a: "No salen cerrados en ninguno de los dos. En CapCut, el artículo del 13 de noviembre de 2026 pide reproducir el vídeo entero con sonido: el reconocimiento se equivoca con ruido, acentos, habla rápida y términos. En Descript, la ayuda Captions sigue al script, así que un nombre mal transcrito se queda si no lo corriges. capcut-subtitulos-broll y descript-editar-podcast empiezan por esa corrección. En Descript, Remove filler words está documentado para transcripciones en inglés.",
+          },
+          {
+            q: "¿Uno sustituye al otro?",
+            a: "No en el mismo paso. CapCut es la línea de tiempo, el stock y el MP4 vertical de capcut-subtitulos-broll. Descript es el corte por texto, las muletillas en inglés y Studio Sound sobre la grabación. Si el short necesita las dos cosas, el orden de esta página es el texto en Descript y después el 9:16 y el B-roll en CapCut. Ninguno genera el talking head: eso es runway-primer-clip o kling-primer-clip. Para una locución desde un guion, la ficha de Descript apunta a ElevenLabs; no es este corte.",
+          },
+        ],
+      },
+      en: {
+        title: "CapCut vs Descript for a short video (2026)",
+        excerpt:
+          "Both edit a video you already have. CapCut builds it on the timeline: Auto captions and a stock shot. Descript cuts it in the text: delete a word and that moment leaves the video, and the captions come from the script.",
+        verdict:
+          "For a short video whose job is the picture — a vertical talking head, subtitles that read on a phone and one B-roll cut — CapCut. The help article How do I recognise subtitles? (30 January 2026, capcut.com) documents Auto captions on the web, on desktop (Windows and macOS) and on mobile (iOS and Android): spoken language, Generate, then fixes to text, timing and style. The flow is capcut-subtitulos-broll. For a short video whose job is what was said — cutting tangents and filler words, and having the video move with the text — Descript. The Edit like a doc article (help.descript.com) says deleting a word removes that moment from the audio or the video, and that cutting and pasting a sentence moves the media with it. The Captions article builds subtitles from the script you kept. The site flow, descript-editar-podcast, exports the audio; the help article is what applies the same cut to video. If you then want the 9:16 frame and the stock from capcut-subtitulos-broll, the supporting shot goes to CapCut. If the talking head does not exist yet, neither one generates it: runway-primer-clip or kling-primer-clip.",
+        rows: [
+          {
+            label: "Best for",
+            values: [
+              "A short with on-screen subtitles and a visual cut on the timeline. The card keeps it for Reels, TikTok and Shorts with a talking head. capcut-subtitulos-broll assumes a 30–90 s A-roll in 9:16",
+              "A short that comes from a recording and is decided in the text: which sentence stays. Edit like a doc edits the video when you delete words. descript-editar-podcast documents that cut on a 5–20 min episode and exports the audio; video is covered by the help article, not by that export",
+            ],
+          },
+          {
+            label: "Where you edit",
+            values: [
+              "Web at capcut.com, desktop on Windows and macOS, and the iOS and Android apps. The 30 January 2026 subtitles article documents Auto captions on all three. The card lists the same platforms",
+              "Web at descript.com. The card also lists macOS and Windows, and Edit like a doc gives Mac and Windows shortcuts. This page does not document a mobile app: it is not on the card",
+            ],
+          },
+          {
+            label: "How you cut",
+            values: [
+              "On the timeline. capcut-subtitulos-broll trims the A-roll, places B-roll on a track above it and keeps the A-roll voice. The 13 November 2026 captions article fixes blocks: retype the word, split the block at a pause and shorten the one that stays on screen",
+              "In the script. Select the text and press Delete or Backspace: it leaves the transcript and the media. Cut and paste moves the audio or the video with the sentence. The delete can be undone: right-click the edit boundary and choose Restore removed media. The descript.com FAQ says the timeline is there for fine control and that you can make a whole video without touching it",
+            ],
+          },
+          {
+            label: "Subtitles",
+            values: [
+              "Auto captions (also called Recognise subtitles): speech recognition of the spoken audio. On the web, the 13 November 2026 article opens Captions, chooses Auto captions, the spoken language and Generate. That panel also lists Manual captions, Upload caption file and Auto lyrics. You then edit text, timing and style; font, size, color and motion come once the wording is right. The same article says recognition mishears noise, accents, fast speech or low audio, and it asks you to remove music before generating, to keep one voice, and to use Chrome or Edge on the web. Play the full video with sound before export. A caption-file export, in that article, applies to automatically recognized lines. The January 2026 help adds that a batch .srt export may exist only on desktop or web, depending on region and version. On desktop it documents font, animation and, in some regions, speaker detection. The deliverable in capcut-subtitulos-broll is the MP4 with burned-in subtitles",
+              "The Captions article builds them from the script, with the timing and sync of the text you kept. Captions panel, one style for the current scene or for all scenes, and in Properties font, size, alignment, colors, stroke and line animation. You can give each speaker its own layer. Deleting the captions layer does not delete the script. descript-editar-podcast notes that exporting video with captions is possible and that its flow stays on the audio",
+            ],
+          },
+          {
+            label: "Supporting shot",
+            values: [
+              "Searchable stock. How to Use Stock Footage and Music in CapCut (13 November 2026) uses Media > Library for the shot and Audio > Music for the music on desktop, and describes a Stock materials tab on the web, with themes and search. capcut-subtitulos-broll places one short insert over the A-roll, on the order of 2–4 s, and keeps the voice. The homepage names a video generator from words or from an image. The card says that AI media route (text-to-video or image-to-video) depends on plan and region, and that the models rotate in the UI. If it is not there, the tutorial imports an MP4",
+              "The homepage says a gap can be filled with generated video, voice, music or images, choosing the model. This comparison does not cite a stock library with a commercial-use mark on that page. The searchable stock documented here is CapCut's, in capcut-subtitulos-broll",
+            ],
+          },
+          {
+            label: "Voice",
+            values: [
+              "The captions help cited here does not document a Remove filler words action. It asks for a clear voice, no background music while generating, and a manual fix of names, numbers and jargon. capcut-subtitulos-broll does that review before styling",
+              "Remove filler words, in the Filler words article: it detects um, uh and you know in English transcripts. On current plans it spends AI credits. Each instance can be deleted (text and audio), replaced with a gap, ignored (the text is struck and the audio is removed) or removed from the transcript only. Avoid harsh cuts skips a filler that would clip the neighboring word. Studio Sound, in its article, reduces background noise, echo and other distractions on a recording: it needs internet, applies to the whole file, has an intensity control and spends AI credits. It does not run on speech generated from text. Edit like a doc also names Shorten word gaps for long pauses. descript-editar-podcast runs filler removal once and Studio Sound in moderation, and tells you to listen",
+            ],
+          },
+          {
+            label: "First flow",
+            values: [
+              "capcut-subtitulos-broll (22 min): a 9:16 project, import the A-roll, Auto captions in the spoken language, fix the text, one high-contrast style, one stock B-roll or an imported MP4, export MP4 and play the whole file with sound",
+              "descript-editar-podcast (25 min): an audio project, wait for the transcript, fix names, delete one or two tangents in the text, Remove filler words once, Studio Sound in moderation, one re-recorded line or Overdub when the plan and consent are in place (the card keeps Overdub per plan), and export MP3 or WAV. Underlord, on the homepage, is the AI editor you tell what you want; the tutorial uses it for a narrow task, summarizing topics or suggesting a title, not for deleting without listening",
+            ],
+          },
+          {
+            label: "Plan and license",
+            values: [
+              "The capcut.com homepage says no credit card is required. The card describes a free tier with basic editing and captions, under the current policy, and CapCut Pro and higher plans as what extends watermark-free export, effects and AI generation. The 13 November 2026 captions article says access changes by plan, platform, account, region and rollout, and that Auto captions can include Pro-only functionality: a Standard plan sometimes lets you try it while editing and flags it at export. The Materials License Agreement (22 January 2026) separates personal-use materials from Dual Use materials, marked on the platform (commercial use or commercial); music is a separate library. Another help article says some materials are paid and that access can vary by region, platform or group. This page does not copy prices or allowances: they are on capcut.com. There is no CapCut affiliate URL in the catalog: the card links to the official site, https://www.capcut.com",
+              "The descript.com FAQ says there is a free plan, no credit card, and that you upgrade when you outgrow the limits. The card adds that transcription minutes, export resolution, Overdub and team features depend on the plan. Remove filler words and Studio Sound spend AI credits on current plans; this page does not publish how many. The limits are on descript.com. There is no Descript affiliate URL in the catalog: the card links to the official site, https://www.descript.com",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Which one do I start with?",
+            a: "If the file is already a talking head and the short needs on-screen subtitles and a stock shot, capcut-subtitulos-broll. If the recording still has tangents and fillers, descript-editar-podcast: the tutorial exports the audio, and Edit like a doc is the help article that applies the same text delete to video. If there is no shot yet, runway-primer-clip or kling-primer-clip.",
+          },
+          {
+            q: "Which one is cheaper?",
+            a: "This page does not pick a price winner. CapCut says on the homepage that no credit card is required. Descript says in its FAQ that there is a free plan, no credit card, and that you upgrade when you outgrow the limits. Allowances, what stays on Pro and how many AI credits one pass spends are not copied here. Read them on capcut.com and descript.com before you promise a volume.",
+          },
+          {
+            q: "Do the captions come out finished?",
+            a: "They are not finished in either one. On CapCut, the 13 November 2026 article asks you to play the full video with sound: recognition mishears noise, accents, fast speech and specialist terms. On Descript, the Captions article follows the script, so a mistranscribed name stays if you do not fix it. capcut-subtitulos-broll and descript-editar-podcast both start with that correction. On Descript, Remove filler words is documented for English transcripts.",
+          },
+          {
+            q: "Does one replace the other?",
+            a: "Not for the same step. CapCut is the timeline, the stock and the vertical MP4 in capcut-subtitulos-broll. Descript is the text cut, English filler words and Studio Sound on the recording. If the short needs both, the order on this page is the text in Descript and then the 9:16 frame and the B-roll in CapCut. Neither generates the talking head: that is runway-primer-clip or kling-primer-clip. For a voiceover from a script, the Descript card points to ElevenLabs; that is a different job.",
+          },
+        ],
+      },
+    },
+  },
 ];
 
 export function getComparison(slug: string) {
