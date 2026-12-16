@@ -616,3 +616,12 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/mejores-herramientas-ia-video/
    <!-- fuente: comparativa mejores-herramientas-ia-video. Veredicto: Midjourney para frames y look; Runway para el clip en movimiento; ElevenLabs para locución sobre un guion cerrado. FAQ: ElevenLabs no hace la banda sonora. Ninguna de las tres sustituye el montaje final. -->
+125. [usado 2026-12-16] (capcut-vs-descript-video, suelto)
+   CapCut o Descript para un vídeo corto: depende de dónde haces el trabajo.
+
+   Manda el plano: CapCut, con Auto captions y B-roll.
+
+   Manda lo dicho: Descript. Borras una palabra y quitas ese momento del vídeo.
+
+   https://stackailearn.com/es/compare/capcut-vs-descript-video/
+   <!-- fuente: comparativa capcut-vs-descript-video. Veredicto: CapCut cuando el trabajo es el plano (talking head vertical, subtítulos, corte de B-roll); Descript cuando el trabajo es lo dicho (borrar una palabra quita ese momento del vídeo). -->

@@ -91,3 +91,4 @@ Una línea por página mergeada.
 | 2026-12-09 | tutorial | cursor-revisar-pr | Cursor: revisar un PR con el agente (2026) | https://stackailearn.com/es/tutorials/cursor-revisar-pr/ | https://stackailearn.com/en/tutorials/cursor-revisar-pr/ |
 | 2026-12-11 | comparativa | perplexity-vs-gemini-busqueda | Perplexity vs Gemini para buscar | https://stackailearn.com/es/compare/perplexity-vs-gemini-busqueda/ | https://stackailearn.com/en/compare/perplexity-vs-gemini-busqueda/ |
 | 2026-12-14 | tutorial | notion-ai-notas-reunion | Notion AI: notas de una reunión contrastadas con la transcripción (2026) | https://stackailearn.com/es/tutorials/notion-ai-notas-reunion/ | https://stackailearn.com/en/tutorials/notion-ai-notas-reunion/ |
+| 2026-12-16 | comparativa | capcut-vs-descript-video | CapCut vs Descript para un vídeo corto (2026) | https://stackailearn.com/es/compare/capcut-vs-descript-video/ | https://stackailearn.com/en/compare/capcut-vs-descript-video/ |
