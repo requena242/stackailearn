@@ -516,7 +516,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Resultado: secciones numeradas y una frase de propósito por bloque. Sin párrafos de borrador.
    <!-- fuente: tutorial claude-briefing-documento. «Escribe el informe completo» en el primer mensaje es la vía rápida hacia cifras inventadas y un tono genérico. No pidas el documento completo en el primer turno: declara el rol («Eres redactor de propuestas B2B») y pide solo el esquema, un outline con una frase de propósito por sección, sin prosa. Resultado: secciones numeradas y una frase de propósito por bloque, sin párrafos de borrador. -->
-113. (chatgpt-primeros-pasos, hilo de 3)
+113. [usado 2026-12-17] (chatgpt-primeros-pasos, hilo de 3)
    1/ Objetivo, audiencia, formato y restricciones. Con eso el borrador de ChatGPT se puede revisar.
 
    Añade debajo los hechos. Si un hecho no está, no tiene derecho a inventarlo.
