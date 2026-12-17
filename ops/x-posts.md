@@ -547,7 +547,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Midjourney no lista ninguno. En Leonardo Free tienes 150 tokens al día que no se acumulan, y el modo privado es de pago.
    <!-- fuente: comparativa midjourney-vs-leonardo. Veredicto: Midjourney exige suscripción, midjourney.com/pricing no lista un plan gratuito. En el plan Free de Leonardo la guía How to Generate Images limita la generación a Auto Image o Auto Video, con 150 tokens al día que no se acumulan, y el modo privado es de pago. -->
-116. (cursor-vs-claude-codigo, suelto)
+116. [usado 2026-12-17] (cursor-vs-claude-codigo, suelto)
    Cursor contra Claude para programar es una pregunta mal hecha.
 
    Claude: diseñar el enfoque y revisar un diff con calma. Cursor: aterrizar el cambio en archivos reales del repo.
