@@ -625,3 +625,12 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/capcut-vs-descript-video/
    <!-- fuente: comparativa capcut-vs-descript-video. Veredicto: CapCut cuando el trabajo es el plano (talking head vertical, subtítulos, corte de B-roll); Descript cuando el trabajo es lo dicho (borrar una palabra quita ese momento del vídeo). -->
+126. [usado 2026-12-18] (notebooklm-estudiar-temario, suelto)
+   Error caro: preguntar a NotebookLM con todo el temario marcado.
+
+   La respuesta mezcla unidades.
+
+   Deja marcadas solo las fuentes de hoy. Abre la cita en el pasaje. Si la frase no está ahí, no entra en tu hoja de estudio.
+
+   https://stackailearn.com/es/tutorials/notebooklm-estudiar-temario/
+   <!-- fuente: tutorial notebooklm-estudiar-temario. Error caro: preguntar al cuaderno entero mezcla unidades. Dejar marcadas solo las fuentes de la unidad, abrir la cita en el pasaje, y si la frase no está en el pasaje no entra en la hoja de estudio. -->
