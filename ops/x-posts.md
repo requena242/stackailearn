@@ -554,7 +554,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Lo habitual es usar los dos: arquitectura en Claude, aplicar y pulir en Cursor.
    <!-- fuente: comparativa cursor-vs-claude-codigo. Veredicto: Cursor gana cuando el cambio tiene que aterrizar en archivos reales del repo (diffs, refactors, tests con el proyecto indexado). Claude gana para diseñar el enfoque, revisar un diff pegado con calma, leer varios archivos o mantener un proyecto con instrucciones persistentes. Combinación habitual: arquitectura y revisión en Claude, aplicar y pulir en Cursor. -->
-117. (notion-ai-vs-chatgpt, suelto)
+117. [usado 2026-12-18] (notion-ai-vs-chatgpt, suelto)
    Tres textos que van a Notion AI y no a ChatGPT.
 
    Actas. FAQs internas. Resúmenes de una base de datos.
