@@ -563,7 +563,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/notion-ai-vs-chatgpt/
    <!-- fuente: comparativa notion-ai-vs-chatgpt. Veredicto: Notion AI cuando el texto ya tiene página, dueño y contexto en el workspace: actas, FAQs internas, resúmenes de una base de datos. ChatGPT cuando el trabajo empieza en blanco, variantes de tono, GPTs guardados, código o brainstorming. -->
-118. (runway-vs-midjourney-stills, suelto)
+118. [usado 2026-12-19] (runway-vs-midjourney-stills, suelto)
    Error caro: sacar stills de campaña con Runway.
 
    Cada intento compite con créditos de vídeo y la iteración del look es más lenta.
