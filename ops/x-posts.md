@@ -570,7 +570,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Para un catálogo de imágenes fijas, Midjourney: grids, variaciones y --sref. Runway, solo si ya tienes un proyecto de motion abierto.
    <!-- fuente: comparativa runway-vs-midjourney-stills. Veredicto: si el entregable es un still, Midjourney gana (grids, variaciones, export en alta resolución; --sref para un look de campaña en serie). Runway puede sacar un frame, pero cada intento compite con créditos de vídeo y la iteración de look es más lenta; usarlo para stills solo con un proyecto de motion abierto; para un catálogo de imágenes fijas no mezclar motores. -->
-119. (cursor-vs-chatgpt-codigo, suelto)
+119. [usado 2026-12-19] (cursor-vs-chatgpt-codigo, suelto)
    Deja de pedirle a ChatGPT que te deje el repo arreglado.
 
    Ahí diseñas el enfoque, explicas y pegas un snippet. Al archivo lo pasas tú.
