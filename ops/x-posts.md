@@ -584,7 +584,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Sobre un encuadre flojo, el modelo improvisa sujeto, luz y cámara a la vez.
    <!-- fuente: comparativa midjourney-vs-runway. Veredicto: empieza en Midjourney si el plano aún no existe. Pasa a Runway cuando el still ya aguanta y solo falta un gesto o una cámara. FAQ: si no controlas el plano en un still, el modelo de vídeo improvisa sujeto, luz y cámara a la vez. -->
-121. (grok-vs-chatgpt, suelto)
+121. [usado 2026-12-20] (grok-vs-chatgpt, suelto)
    Si preguntas qué pasa ahora, abre Grok. Si el trabajo se repite, abre ChatGPT.
 
    Grok: primera lectura reciente y tono más seco. ChatGPT: GPTs, Projects y variantes del borrador.
@@ -634,3 +634,33 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/notebooklm-estudiar-temario/
    <!-- fuente: tutorial notebooklm-estudiar-temario. Error caro: preguntar al cuaderno entero mezcla unidades. Dejar marcadas solo las fuentes de la unidad, abrir la cita en el pasaje, y si la frase no está en el pasaje no entra en la hoja de estudio. -->
+127. (perplexity-vs-chatgpt-busqueda, suelto)
+   Para una pregunta con fuentes que vas a abrir, ChatGPT pierde. Gana Perplexity.
+
+   Si ya redactas en el mismo hilo y solo contrastas un dato, usa la búsqueda de ChatGPT.
+
+   El fallo habitual: leer el resumen como si fuera la fuente. Abre al menos dos citas.
+   <!-- fuente: comparativa perplexity-vs-chatgpt-busqueda. Veredicto: para una pregunta acotada con fuentes que vas a abrir, Perplexity gana. ChatGPT con búsqueda sirve cuando ya estás en un hilo de redacción y solo necesitas contrastar un dato. El fallo habitual: leer el resumen como si fuera la fuente y no abrir dos citas. Hábito: abrir al menos dos fuentes antes de copiar un dato. -->
+128. (mejor-ia-imagenes, suelto)
+   Error caro: sacar stills de campaña con Runway.
+
+   Si el entregable es un moodboard o un still fijo, gana Midjourney.
+
+   Runway saca frames, pero créditos e interfaz están pensados para vídeo. Úsalo para imágenes solo si ya trabajas ahí y necesitas un frame antes de animar.
+   <!-- fuente: comparativa mejor-ia-imagenes. Veredicto: para moodboards, concept art, stills de campaña y variaciones de estilo, Midjourney gana. Runway puede sacar stills, pero su interfaz y sus créditos están pensados para vídeo; úsalo para imágenes solo si ya trabajas en Runway y necesitas un frame de partida antes de animar. -->
+129. (mejores-herramientas-ia-codigo, suelto)
+   Tres pasos de código. Una herramienta para cada uno.
+
+   Aplicar el cambio en el repo, con diffs: Cursor. Diseñar el enfoque y pegar un snippet: ChatGPT. Revisar con calma: Claude.
+
+   Lo habitual: diseñar en Claude o ChatGPT y ejecutar en Cursor.
+   <!-- fuente: comparativa mejores-herramientas-ia-codigo. Veredicto: Cursor para aplicar cambios en el repo con diffs revisables. ChatGPT para diseñar enfoques y desatascar con snippets. Claude para revisar código con calma y leer varios archivos. Combinación habitual: arquitectura y revisión en Claude o ChatGPT, ejecutar y pulir en Cursor. -->
+130. (mejores-herramientas-ia-automatizar, suelto)
+   Lo que casi nadie separa al automatizar: si el flujo es una línea o se ramifica.
+
+   Línea recta con un paso de modelo: Zapier. Lienzo, JSON o un aviso a dos sitios: Make.
+
+   La IA no deja el flujo listo. Publish tras Data out. Activate tras Run once.
+
+   https://stackailearn.com/es/compare/mejores-herramientas-ia-automatizar/
+   <!-- fuente: comparativa mejores-herramientas-ia-automatizar. Veredicto: Zapier para un flujo recto con IA dentro del Zap (Publish solo después de leer Data out). Make para un escenario visual (Run once leído y entonces Activate scenario). Cuando el mismo disparo se ramifica, hay que transformar JSON o el aviso va a dos sitios según un campo, el criterio está en zapier-ai-vs-make. FAQ: la IA no monta el flujo sola. -->
