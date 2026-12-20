@@ -577,7 +577,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Si el cambio tiene que quedar en el repo, ábrelo en Cursor. Sale como diff en el editor.
    <!-- fuente: comparativa cursor-vs-chatgpt-codigo. Veredicto: ChatGPT para diseñar, explicar y pegar snippets. Cursor cuando el cambio tiene que aterrizar en archivos reales del repo. Aplicar cambios: diffs en el editor frente a copiar y pegar a mano. Riesgo de ChatGPT: código desconectado del repo. -->
-120. (midjourney-vs-runway, suelto)
+120. [usado 2026-12-20] (midjourney-vs-runway, suelto)
    Error caro: generar el clip en Runway con el plano todavía flojo.
 
    Si el still no existe, empieza en Midjourney. Pasa a Runway cuando ya aguanta y solo falta un gesto o una cámara.
