@@ -593,7 +593,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/grok-vs-chatgpt/
    <!-- fuente: comparativa grok-vs-chatgpt. Veredicto: Grok para una primera lectura de algo reciente o un tono más seco. ChatGPT cuando el trabajo es repetible (GPTs, proyectos) o el entregable es redacción con variantes. FAQ: Grok no es Grok Bot; el bot con ordenador es otra ficha. -->
-122. (mejores-herramientas-ia-escribir, suelto)
+122. [usado 2026-12-21] (mejores-herramientas-ia-escribir, suelto)
    De elegir por el anuncio a mirar dónde empieza tu texto.
 
    Si partes de cero y quieres variantes, ChatGPT. Si es un texto largo con tono cuidado, Claude. Si ya vive en la página, Notion AI.
