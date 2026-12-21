@@ -5215,6 +5215,179 @@ export const comparisons: Comparison[] = [
       },
     },
   },
+  {
+    slug: "elevenlabs-vs-descript-locucion",
+    toolSlugs: ["elevenlabs", "descript"],
+    updatedAt: "2026-12-21",
+    copy: {
+      es: {
+        title: "ElevenLabs vs Descript para una locución (2026)",
+        excerpt:
+          "Los dos pueden leer un guion en voz alta. ElevenLabs genera el audio en Text to Speech y lo descargas. Descript genera la misma clase de voz dentro del proyecto, con modelos de ElevenLabs, y deja el corte, el vídeo y la exportación en el mismo sitio.",
+        verdict:
+          "Para una locución cuyo entregable es el audio — un guion ya cerrado, una voz, un archivo que luego pegas en el clip — ElevenLabs. La guía de producto Text to Speech pide pegar el texto, elegir la voz, ajustar si hace falta y pulsar Generate. El flujo está en elevenlabs-primer-voiceover. Para una locución que tiene que vivir dentro de un vídeo o un episodio que ya editas por texto — el guion se escribe en el proyecto, o una toma grabada se sustituye por una voz — Descript. La ayuda Generate text-to-speech audio (help.descript.com) dice que Descript usa tres modelos de ElevenLabs: Multilingual v2, ElevenLabs v3 y ElevenLabs v4. Si el episodio ya está grabado y el trabajo es cortar tangentes, el flujo es descript-editar-podcast: ahí la voz ya existe. Ninguno de los dos monta el clip: el MP3 de ElevenLabs se pega en el editor, y en Descript el montaje es el propio proyecto.",
+        rows: [
+          {
+            label: "Mejor para",
+            values: [
+              "Una locución desde un guion, cuando el archivo de audio es el entregable. La página Text to Speech (elevenlabs.io) nombra voiceovers de vídeo, audiolibros y narración de podcast. elevenlabs-primer-voiceover asume un guion de 30–60 s y una voz de biblioteca",
+              "Una locución que se genera y se coloca en el mismo proyecto donde editas el vídeo o el audio. La ayuda de texto a voz genera el habla desde el guion con una voz de stock o un clon propio. descript-editar-podcast cubre el otro caso: el episodio ya grabado, cortado por texto y exportado en MP3 o WAV",
+            ],
+          },
+          {
+            label: "Dónde se hace",
+            values: [
+              "Web en elevenlabs.io, en Text to Speech. La ficha del catálogo lista web y API. elevenlabs-primer-voiceover se queda en la web de síntesis y deja fuera Voice Cloning, Studio y la API",
+              "Web en descript.com. La ficha lista también macOS y Windows. La ayuda de texto a voz trabaja dentro de la composición: Add speaker, Write mode y Done writing",
+            ],
+          },
+          {
+            label: "Cómo sale la voz",
+            values: [
+              "Pegas el guion, eliges la voz, eliges el modelo y pulsas Generate. La guía de producto ordena el peso así: primero la voz, después el modelo, después los ajustes. En la web, la FAQ de precios dice que cada modelo cuesta 1 crédito por carácter. El idioma del audio sale del texto; la guía de producto dice que el acento lo marca la voz, y pide una voz nativa del idioma",
+              "Asignas un Speaker con voz, escribes el guion en Write mode y, al pulsar Done writing, Descript genera el habla de todo el guion. Con varios hablantes, seleccionas el texto, pulsas @ y asignas el Speaker. Con v3 o v4 puedes añadir etiquetas de tono; la ayuda dice que Multilingual v2 no las admite. El habla generada no se edita en la línea de tiempo hasta convertirla en una capa de audio normal",
+            ],
+          },
+          {
+            label: "Voces y modelos",
+            values: [
+              "La guía de producto lista Default Voices, Voice Library, Voice Design, Instant Voice Cloning y Professional Voice Cloning. Para un idioma concreto pide una voz nativa: una voz inglesa leyendo francés suele conservar el acento inglés. Modelos documentados en esa guía: Eleven v4 (90+ idiomas, hasta 100.000 caracteres), Eleven v3 (70+ idiomas, 5.000 caracteres), Multilingual v2 (29 idiomas, 10.000 caracteres, el más estable en textos largos) y Flash v2.5. elevenlabs-primer-voiceover empieza por una voz de biblioteca, sin clonar",
+              "La ayuda Stock AI voices separa Recommended speakers, la lista corta de Descript, y voces de la comunidad de ElevenLabs. Esas voces de comunidad las puede retirar su dueño; para un uso repetido, la ayuda pide una Recommended. La tabla de precios (21 de diciembre de 2026) marca Stock AI speakers como Limited en Free, 25+ en Hobbyist y Creator, y 60+ en Business. El modelo se elige en App Settings > AI models > AI speech y vale para todos los proyectos. El clon propio exige una declaración de consentimiento grabada, en inglés, aunque el audio vaya en otro idioma",
+            ],
+          },
+          {
+            label: "Locución en español",
+            values: [
+              "La documentación de Text to Speech lista, para Multilingual v2, Spanish (Spain, Mexico). Esa lista de Multilingual v2 tiene 29 idiomas. Flash v2.5 documenta 32. Eleven v4 documenta 90+ idiomas y Eleven v3, 70+. La guía de producto pide una voz nativa del idioma del guion. Esta página no puntúa el acento: hay que oír la toma",
+              "La ayuda Generate text-to-speech audio lista los idiomas admitidos y, para el español, solo Spanish (US). Pide una voz cuya etiqueta de idioma coincida con el guion: si no coinciden, el audio puede generarse y sonar menos natural. Una locución que necesite español de España queda fuera de esa lista publicada",
+            ],
+          },
+          {
+            label: "Si ya hay una grabación",
+            values: [
+              "Text to Speech lee un texto. La documentación citada aquí no describe sustituir una frase ya grabada dentro de un episodio. Si la toma existe y hay que cortarla, ese trabajo no es esta generación",
+              "Convert to AI speech cambia la voz de una toma y deja las mismas palabras; gasta AI credits y la ayuda pide hacerlo pronto, antes de acumular cortes y capas. Regenerate, para cambiar lo que se dijo, pide un clon autorizado, solo admite audio en inglés y limita el reemplazo a 1.200 caracteres. descript-editar-podcast usa la regrabación o el parche de una línea, y deja el corte del episodio en el texto",
+            ],
+          },
+          {
+            label: "Primer flujo",
+            values: [
+              "elevenlabs-primer-voiceover (15 min): guion de 4–6 frases, Text to Speech, voz de biblioteca, Eleven v3 o Multilingual v2, 2–3 tomas, reescribir la frase que falla y descargar el MP3 para oírlo sobre el clip. El tutorial es de septiembre de 2026 y todavía nombra esos dos modelos; la guía actual también documenta Eleven v4",
+              "Para generar la locución dentro del proyecto: la ayuda de texto a voz, Speaker con voz, Write mode, Done writing, y escuchar. Para un episodio ya grabado: descript-editar-podcast (25 min), transcripción, cortes por texto, muletillas, Studio Sound y export MP3 o WAV. Ese tutorial apunta a elevenlabs-primer-voiceover cuando la voz todavía no existe",
+            ],
+          },
+          {
+            label: "Plan, uso y licencia",
+            values: [
+              "Precios leídos el 21 de diciembre de 2026 en elevenlabs.io/pricing, sin impuestos. Free: 0 USD al mes, 10.000 créditos. Starter: 6 USD al mes en facturación mensual, 30.000 créditos y Commercial License; el primer mes a 1 USD es una oferta de un solo uso. Creator: 22 USD y 121.000 créditos. Pro: 99 USD y 600.000 créditos. La FAQ de esa página dice que en la web Text to Speech gasta 1 crédito por carácter, y que una generación llega a 10.000 caracteres en Eleven v4 y a 5.000 en los demás modelos. La ayuda Can I publish the content I generate on the platform? dice que el plan gratuito no incluye licencia comercial, que al publicar en Free hay que atribuir elevenlabs.io o 11.ai en el título, y que los planes de pago incluyen licencia comercial si no usas Beta Services. El audio generado durante una suscripción de pago se puede usar comercialmente después, según esa misma ayuda. Hay enlace de afiliado de ElevenLabs en el catálogo; esta página no lo copia",
+              "Precios leídos el 21 de diciembre de 2026 en descript.com/pricing. Free: 0 USD, sin tarjeta según la FAQ. Hobbyist: 24 USD por persona al mes, o 16 USD al mes si se factura el año. Creator: 35 USD al mes, o 24 USD en anual. Business: 65 USD al mes, o 50 USD en anual. Enterprise: precio a consultar. La tabla marca Text-to-speech, Custom voice clones y Regenerate como Limited en Free e Included desde Hobbyist. Free incluye 60 minutos de media al mes y 100 AI credits de un solo depósito. La ayuda de créditos dice que AI speech gasta AI credits, que un texto a voz más largo gasta más, y que el modelo cambia el coste; no publica cuántos créditos gasta un carácter. Los términos (actualizados el 25 de febrero de 2025) dicen que, entre tú y Descript, el Output es tuyo en la medida en que la ley lo proteja, que el copyright de ese Output puede no estar claro, y que el uso puede quedar limitado por el plan. No hay URL de afiliado de Descript en el catálogo: el enlace de la ficha es el oficial, https://www.descript.com",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "¿Por cuál empiezo?",
+            a: "Si el guion ya está cerrado y necesitas el archivo de la locución, elevenlabs-primer-voiceover. Si la locución tiene que nacer dentro del vídeo o del episodio que ya montas en Descript, la ayuda Generate text-to-speech audio. Si el episodio ya está grabado, descript-editar-podcast: cortar esa toma es otro trabajo.",
+          },
+          {
+            q: "¿Descript usa otra voz distinta de ElevenLabs?",
+            a: "La ayuda de Descript dice que la síntesis usa tres modelos de ElevenLabs: Multilingual v2, v3 y v4. Las voces de stock incluyen una lista Recommended de Descript y voces de la comunidad de ElevenLabs, que su dueño puede retirar. Esta página no compara la calidad de una toma: hay que generarla y oírla. Lo que cambia es el sitio de trabajo: archivo suelto en ElevenLabs, o voz dentro del proyecto en Descript.",
+          },
+          {
+            q: "¿Cuál es más barato?",
+            a: "Esta página no elige un ganador de precio. El 21 de diciembre de 2026, ElevenLabs publicaba Free a 0 USD con 10.000 créditos y Starter a 6 USD al mes, con 1 crédito por carácter en la web. Descript publicaba Free a 0 USD, Hobbyist a 24 USD al mes o 16 USD al mes en anual, y el texto a voz como Limited en Free. Descript no publica en la ayuda de créditos cuántos AI credits gasta un carácter. Vuelve a leer elevenlabs.io/pricing y descript.com/pricing antes de encargar un volumen: las cifras cambian.",
+          },
+          {
+            q: "¿Puedo publicar la locución en un vídeo de cliente?",
+            a: "En ElevenLabs, la ayuda de publicación dice que el plan gratuito no sirve para uso comercial y pide atribución si publicas ese audio, y que los planes de pago incluyen licencia comercial fuera de Beta Services. En Descript, los términos dejan el Output en tus manos en la medida en que la ley lo proteja, avisan de que el copyright puede no estar claro y remiten a los límites del plan. La tabla de precios marca el texto a voz del plan Free como Limited. Lee elevenlabs.io y descript.com/terms antes de entregar el archivo. Un clon, en Descript, exige el consentimiento grabado de la persona.",
+          },
+        ],
+      },
+      en: {
+        title: "ElevenLabs vs Descript for a voiceover (2026)",
+        excerpt:
+          "Both can read a script aloud. ElevenLabs generates the audio in Text to Speech and you download it. Descript generates the same kind of voice inside the project, with ElevenLabs models, and keeps the cut, the video and the export in the same place.",
+        verdict:
+          "For a voiceover whose deliverable is the audio — a locked script, one voice, a file you then lay on the clip — ElevenLabs. The Text to Speech product guide asks you to paste the text, pick the voice, adjust if needed and press Generate. The flow is elevenlabs-primer-voiceover. For a voiceover that has to live inside a video or an episode you already edit as text — the script is written in the project, or a recorded take is replaced by a voice — Descript. The Generate text-to-speech audio help (help.descript.com) says Descript uses three ElevenLabs models: Multilingual v2, ElevenLabs v3 and ElevenLabs v4. If the episode is already recorded and the job is cutting tangents, the flow is descript-editar-podcast: the voice already exists. Neither one edits the clip: the ElevenLabs MP3 is placed in the editor, and in Descript the edit is the project itself.",
+        rows: [
+          {
+            label: "Best for",
+            values: [
+              "A voiceover from a script, when the audio file is the deliverable. The Text to Speech page (elevenlabs.io) names video voiceovers, audiobooks and podcast narration. elevenlabs-primer-voiceover assumes a 30–60 s script and a library voice",
+              "A voiceover that is generated and placed in the same project where you edit the video or the audio. The text-to-speech help generates speech from the script with a stock voice or your own clone. descript-editar-podcast covers the other case: an episode already recorded, cut in the text and exported as MP3 or WAV",
+            ],
+          },
+          {
+            label: "Where you make it",
+            values: [
+              "Web at elevenlabs.io, in Text to Speech. The catalog card lists web and API. elevenlabs-primer-voiceover stays on the web synthesis page and leaves out Voice Cloning, Studio and the API",
+              "Web at descript.com. The card also lists macOS and Windows. The text-to-speech help works inside the composition: Add speaker, Write mode and Done writing",
+            ],
+          },
+          {
+            label: "How the voice is made",
+            values: [
+              "Paste the script, pick the voice, pick the model and press Generate. The product guide ranks the weight this way: voice first, then model, then settings. On the website, the pricing FAQ says every model costs 1 credit per character. The audio language comes from the text; the product guide says the accent comes from the voice, and asks for a native voice for that language",
+              "Assign a Speaker with a voice, type the script in Write mode and, when you press Done writing, Descript generates speech for the whole script. With several speakers, select the text, press @ and assign the Speaker. On v3 or v4 you can add tone tags; the help says Multilingual v2 does not support them. Generated speech is not edited on the timeline until you convert it to a standard audio layer",
+            ],
+          },
+          {
+            label: "Voices and models",
+            values: [
+              "The product guide lists Default Voices, Voice Library, Voice Design, Instant Voice Cloning and Professional Voice Cloning. For a given language it asks for a native voice: an English voice reading French tends to keep the English accent. Models documented in that guide: Eleven v4 (90+ languages, up to 100,000 characters), Eleven v3 (70+ languages, 5,000 characters), Multilingual v2 (29 languages, 10,000 characters, the most stable on long-form) and Flash v2.5. elevenlabs-primer-voiceover starts from a library voice, without cloning",
+              "The Stock AI voices help separates Recommended speakers, Descript’s short list, and ElevenLabs community voices. A community voice can be removed by its owner; for repeated use, the help asks for a Recommended voice. The pricing table (21 December 2026) marks Stock AI speakers as Limited on Free, 25+ on Hobbyist and Creator, and 60+ on Business. The model is chosen in App Settings > AI models > AI speech and applies across projects. A custom clone needs a recorded consent statement, in English, even when the audio will be in another language",
+            ],
+          },
+          {
+            label: "Spanish voiceover",
+            values: [
+              "The Text to Speech documentation lists, for Multilingual v2, Spanish (Spain, Mexico). That Multilingual v2 list has 29 languages. Flash v2.5 documents 32. Eleven v4 documents 90+ languages and Eleven v3, 70+. The product guide asks for a native voice for the script language. This page does not score the accent: you have to hear the take",
+              "The Generate text-to-speech audio help lists the supported languages and, for Spanish, only Spanish (US). It asks for a voice whose language tag matches the script: if they do not match, audio may still generate and sound less natural. A voiceover that needs Spain Spanish falls outside that published list",
+            ],
+          },
+          {
+            label: "If a recording already exists",
+            values: [
+              "Text to Speech reads a text. The documentation cited here does not describe replacing a sentence already recorded inside an episode. If the take exists and needs cutting, that job is not this generation",
+              "Convert to AI speech changes the voice of a take and keeps the same words; it spends AI credits, and the help asks you to do it early, before cuts and layers pile up. Regenerate, to change what was said, needs an authorized clone, supports English audio only and caps the replacement at 1,200 characters. descript-editar-podcast uses a re-record or a one-line patch, and keeps the episode cut in the text",
+            ],
+          },
+          {
+            label: "First flow",
+            values: [
+              "elevenlabs-primer-voiceover (15 min): a 4–6 sentence script, Text to Speech, a library voice, Eleven v3 or Multilingual v2, 2–3 takes, rewrite the line that fails and download the MP3 to hear it over the clip. The tutorial is from September 2026 and still names those two models; the current guide also documents Eleven v4",
+              "To generate the voiceover inside the project: the text-to-speech help, a Speaker with a voice, Write mode, Done writing, then listen. For an episode already recorded: descript-editar-podcast (25 min), transcript, text cuts, filler words, Studio Sound and export MP3 or WAV. That tutorial points to elevenlabs-primer-voiceover when the voice does not exist yet",
+            ],
+          },
+          {
+            label: "Plan, usage and license",
+            values: [
+              "Prices read on 21 December 2026 at elevenlabs.io/pricing, excluding tax. Free: $0 a month, 10,000 credits. Starter: $6 a month on monthly billing, 30,000 credits and a Commercial License; the $1 first month is a one-time offer. Creator: $22 and 121,000 credits. Pro: $99 and 600,000 credits. The FAQ on that page says Text to Speech on the website costs 1 credit per character, and that one generation can run to 10,000 characters on Eleven v4 and 5,000 on the other models. The help article Can I publish the content I generate on the platform? says the free plan does not include a commercial license, that publishing on Free requires attributing elevenlabs.io or 11.ai in the title, and that paid plans include a commercial license if you are not using Beta Services. Audio generated during a paid subscription can be used commercially afterwards, according to that same article. The catalog has an ElevenLabs affiliate link; this page does not copy it",
+              "Prices read on 21 December 2026 at descript.com/pricing. Free: $0, no credit card according to the FAQ. Hobbyist: $24 per person per month, or $16 a month when billed yearly. Creator: $35 a month, or $24 on annual billing. Business: $65 a month, or $50 on annual billing. Enterprise: price on request. The table marks Text-to-speech, Custom voice clones and Regenerate as Limited on Free and Included from Hobbyist. Free includes 60 media minutes a month and 100 one-time AI credits. The credits help says AI speech spends AI credits, that a longer text-to-speech output spends more, and that the model changes the cost; it does not publish how many credits one character spends. The terms (updated 25 February 2025) say that, as between you and Descript, you own the Output to the extent the law protects it, that copyright in that Output may be unclear, and that use may be limited by the plan. There is no Descript affiliate URL in the catalog: the card links to the official site, https://www.descript.com",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Which one do I start with?",
+            a: "If the script is already locked and you need the voiceover file, elevenlabs-primer-voiceover. If the voiceover has to be born inside the video or the episode you already assemble in Descript, the Generate text-to-speech audio help. If the episode is already recorded, descript-editar-podcast: cutting that take is a different job.",
+          },
+          {
+            q: "Does Descript use a different voice from ElevenLabs?",
+            a: "Descript’s help says synthesis uses three ElevenLabs models: Multilingual v2, v3 and v4. Stock voices include a Descript Recommended list and ElevenLabs community voices, which the owner can remove. This page does not compare the quality of a take: generate it and listen. What changes is the place of work: a standalone file in ElevenLabs, or the voice inside the project in Descript.",
+          },
+          {
+            q: "Which one is cheaper?",
+            a: "This page does not pick a price winner. On 21 December 2026, ElevenLabs listed Free at $0 with 10,000 credits and Starter at $6 a month, with 1 credit per character on the website. Descript listed Free at $0, Hobbyist at $24 a month or $16 a month on annual billing, and text-to-speech as Limited on Free. Descript does not publish, in the credits help, how many AI credits one character spends. Read elevenlabs.io/pricing and descript.com/pricing again before you commission a volume: the figures change.",
+          },
+          {
+            q: "Can I publish the voiceover in a client video?",
+            a: "On ElevenLabs, the publishing help says the free plan cannot be used commercially and asks for attribution if you publish that audio, and that paid plans include a commercial license outside Beta Services. On Descript, the terms leave the Output with you to the extent the law protects it, warn that copyright may be unclear and point to the plan limits. The pricing table marks text-to-speech on the Free plan as Limited. Read elevenlabs.io and descript.com/terms before you hand over the file. A clone, on Descript, needs the person’s recorded consent.",
+          },
+        ],
+      },
+    },
+  },
 ];
 
 export function getComparison(slug: string) {
