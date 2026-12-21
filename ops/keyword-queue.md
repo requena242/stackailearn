@@ -83,7 +83,7 @@ Una fila = un PR. El bot coge la primera `queued`. Estados: `queued` → `in-pr`
 | 77 | Notion AI: notas de una reunión | tutorial | `notion-ai-notas-reunion` | published | Mergeado PR #293 |
 | 78 | CapCut vs Descript para un vídeo corto | comparativa | `capcut-vs-descript-video` | published | Mergeado PR #298. Enlaza capcut-subtitulos-broll + descript-editar-podcast |
 | 79 | NotebookLM: estudiar un temario con fuentes | tutorial | `notebooklm-estudiar-temario` | published | Mergeado PR #303. Enlaza notebooklm-primer-briefing. Tras #65 |
-| 80 | ElevenLabs vs Descript para una locución | comparativa | `elevenlabs-vs-descript-locucion` | in-pr | Enlaza elevenlabs-primer-voiceover + descript-editar-podcast |
+| 80 | ElevenLabs vs Descript para una locución | comparativa | `elevenlabs-vs-descript-locucion` | published | Mergeado PR #310 |
 | 81 | Gemini: resumir un hilo de Gmail en decisiones | prompt | `gemini-resumir-hilo-gmail` | queued | Ejemplo de hilo y resultado con decisiones, fechas y «no consta». Enlaza gemini-workspace-primer-flujo |
 | 82 | Midjourney: still de producto para una ficha | prompt | `midjourney-still-producto` | queued | Prompt listo y ejemplo de plano (sujeto, luz, fondo, exclusión). Enlaza midjourney-prompts-que-funcionan |
 | 83 | Claude: reescribir una sección sin perder la voz | prompt | `claude-reescribir-seccion` | queued | Ejemplo: un párrafo propio y la sección reescrita. Enlaza claude-escritura-larga |
