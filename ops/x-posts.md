@@ -607,7 +607,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Ninguna hace el examen por ti.
    <!-- fuente: comparativa mejores-herramientas-ia-estudiar. Veredicto: NotebookLM si el temario ya está y quieres cita al pasaje; ChatGPT para practicar; Claude para un capítulo largo; Perplexity cuando aún no tienes las fuentes. FAQ: ninguna hace el examen por ti. -->
-124. (mejores-herramientas-ia-video, suelto)
+124. [usado 2026-12-22] (mejores-herramientas-ia-video, suelto)
    Lo que casi nadie separa en un clip: plano, movimiento y voz.
 
    Frames y look, en Midjourney. El movimiento, en Runway. La locución de un guion cerrado, en ElevenLabs. No le pidas la música.
