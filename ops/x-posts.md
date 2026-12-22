@@ -600,7 +600,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Para idear desde cero, usa el chat.
    <!-- fuente: comparativa mejores-herramientas-ia-escribir. Veredicto: ChatGPT para borradores y variar tono; Claude para texto largo y tono cuidado; Notion AI donde ya viven las notas. FAQ: el error es elegir por marketing y no por dónde empieza el texto. Para idear desde cero, un chat dedicado. -->
-123. (mejores-herramientas-ia-estudiar, suelto)
+123. [usado 2026-12-22] (mejores-herramientas-ia-estudiar, suelto)
    Cuatro momentos de estudio. Una herramienta para cada uno.
 
    Temario que ya tienes, con cita al pasaje: NotebookLM. Practicar: ChatGPT. Capítulo largo: Claude. Aún sin fuentes: Perplexity.
