@@ -664,3 +664,40 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/mejores-herramientas-ia-automatizar/
    <!-- fuente: comparativa mejores-herramientas-ia-automatizar. Veredicto: Zapier para un flujo recto con IA dentro del Zap (Publish solo después de leer Data out). Make para un escenario visual (Run once leído y entonces Activate scenario). Cuando el mismo disparo se ramifica, hay que transformar JSON o el aviso va a dos sitios según un campo, el criterio está en zapier-ai-vs-make. FAQ: la IA no monta el flujo sola. -->
+131. (gemini-resumir-hilo-gmail, suelto)
+   Error caro: pedir «resume este hilo» y dar por cerrado lo propuesto.
+
+   Prompt:
+   Resume solo este hilo. Decisiones, fechas y «no consta». Sin respuesta.
+
+   Ejemplo: Lucía propone el taller. Marcos confirma sala y hora. Catering: no consta la cifra.
+
+   https://stackailearn.com/es/prompts/gemini-resumir-hilo-gmail/
+   <!-- fuente: prompt gemini-resumir-hilo-gmail. El prompt pide resumir solo el hilo, sin redactar respuesta: decisiones, fechas y «no consta» si falta el dato, sin convertir una propuesta en decisión. Ejemplo: Lucía propone el taller (mensaje 1); Marcos confirma sala y hora (mensaje 2); no consta la cifra del catering. -->
+132. (elevenlabs-vs-descript-locucion, suelto)
+   Lo que casi nadie mira al elegir locución: la lista de español.
+
+   ElevenLabs, en Multilingual v2, lista Spanish (Spain, Mexico). La ayuda de Descript lista solo Spanish (US).
+
+   Si el audio es el entregable, ElevenLabs. Si la voz vive en el vídeo, Descript.
+
+   https://stackailearn.com/es/compare/elevenlabs-vs-descript-locucion/
+   <!-- fuente: comparativa elevenlabs-vs-descript-locucion. Multilingual v2 de ElevenLabs lista Spanish (Spain, Mexico). La ayuda de Descript lista solo Spanish (US). Veredicto: ElevenLabs si el entregable es el audio; Descript si la locución vive dentro del vídeo o del episodio. -->
+133. (notebooklm-vs-chatgpt-projects, suelto)
+   Para un paquete cerrado con cita al pasaje, ChatGPT Projects pierde. Gana NotebookLM.
+
+   Si además redactas y varios hilos heredan instrucciones, usa un Project.
+
+   NotebookLM solo usa lo que subes. Un archivo que no está en el Project no se recuerda.
+
+   https://stackailearn.com/es/compare/notebooklm-vs-chatgpt-projects/
+   <!-- fuente: comparativa notebooklm-vs-chatgpt-projects. Veredicto: NotebookLM para un conjunto fijo de material con citas al pasaje, sin mezclar la web. ChatGPT Projects cuando además redactas entregables y varios hilos heredan instrucciones. NotebookLM: solo lo que subes al cuaderno. Riesgo de ChatGPT Projects: asumir que recuerda un archivo que no está en el Project. -->
+134. (claude-vs-chatgpt-escritura, suelto)
+   Elegir un solo chat para escribir es un error.
+
+   Primer borrador y variantes de tono: ChatGPT. Informe largo, secciones y varias pasadas: Claude.
+
+   Combo habitual: esbozo en ChatGPT, edición fina en Claude. No publiques el primer borrador.
+
+   https://stackailearn.com/es/compare/claude-vs-chatgpt-escritura/
+   <!-- fuente: comparativa claude-vs-chatgpt-escritura. Veredicto: ChatGPT para el primer borrador rápido y muchas variantes de tono. Claude para un informe largo con secciones claras, tono uniforme y varias pasadas. Combo habitual: esbozo en ChatGPT, edición fina en Claude. Riesgo de ChatGPT: publicar el primer borrador sin pasada de edición. -->
