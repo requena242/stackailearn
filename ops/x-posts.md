@@ -593,21 +593,21 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/grok-vs-chatgpt/
    <!-- fuente: comparativa grok-vs-chatgpt. Veredicto: Grok para una primera lectura de algo reciente o un tono más seco. ChatGPT cuando el trabajo es repetible (GPTs, proyectos) o el entregable es redacción con variantes. FAQ: Grok no es Grok Bot; el bot con ordenador es otra ficha. -->
-122. (mejores-herramientas-ia-escribir, suelto)
+122. [usado 2026-12-21] (mejores-herramientas-ia-escribir, suelto)
    De elegir por el anuncio a mirar dónde empieza tu texto.
 
    Si partes de cero y quieres variantes, ChatGPT. Si es un texto largo con tono cuidado, Claude. Si ya vive en la página, Notion AI.
 
    Para idear desde cero, usa el chat.
    <!-- fuente: comparativa mejores-herramientas-ia-escribir. Veredicto: ChatGPT para borradores y variar tono; Claude para texto largo y tono cuidado; Notion AI donde ya viven las notas. FAQ: el error es elegir por marketing y no por dónde empieza el texto. Para idear desde cero, un chat dedicado. -->
-123. (mejores-herramientas-ia-estudiar, suelto)
+123. [usado 2026-12-22] (mejores-herramientas-ia-estudiar, suelto)
    Cuatro momentos de estudio. Una herramienta para cada uno.
 
    Temario que ya tienes, con cita al pasaje: NotebookLM. Practicar: ChatGPT. Capítulo largo: Claude. Aún sin fuentes: Perplexity.
 
    Ninguna hace el examen por ti.
    <!-- fuente: comparativa mejores-herramientas-ia-estudiar. Veredicto: NotebookLM si el temario ya está y quieres cita al pasaje; ChatGPT para practicar; Claude para un capítulo largo; Perplexity cuando aún no tienes las fuentes. FAQ: ninguna hace el examen por ti. -->
-124. (mejores-herramientas-ia-video, suelto)
+124. [usado 2026-12-22] (mejores-herramientas-ia-video, suelto)
    Lo que casi nadie separa en un clip: plano, movimiento y voz.
 
    Frames y look, en Midjourney. El movimiento, en Runway. La locución de un guion cerrado, en ElevenLabs. No le pidas la música.
