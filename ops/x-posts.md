@@ -634,7 +634,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/tutorials/notebooklm-estudiar-temario/
    <!-- fuente: tutorial notebooklm-estudiar-temario. Error caro: preguntar al cuaderno entero mezcla unidades. Dejar marcadas solo las fuentes de la unidad, abrir la cita en el pasaje, y si la frase no está en el pasaje no entra en la hoja de estudio. -->
-127. (perplexity-vs-chatgpt-busqueda, suelto)
+127. [usado 2026-12-23] (perplexity-vs-chatgpt-busqueda, suelto)
    Para una pregunta con fuentes que vas a abrir, ChatGPT pierde. Gana Perplexity.
 
    Si ya redactas en el mismo hilo y solo contrastas un dato, usa la búsqueda de ChatGPT.
