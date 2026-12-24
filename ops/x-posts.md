@@ -648,7 +648,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Runway saca frames, pero créditos e interfaz están pensados para vídeo. Úsalo para imágenes solo si ya trabajas ahí y necesitas un frame antes de animar.
    <!-- fuente: comparativa mejor-ia-imagenes. Veredicto: para moodboards, concept art, stills de campaña y variaciones de estilo, Midjourney gana. Runway puede sacar stills, pero su interfaz y sus créditos están pensados para vídeo; úsalo para imágenes solo si ya trabajas en Runway y necesitas un frame de partida antes de animar. -->
-129. (mejores-herramientas-ia-codigo, suelto)
+129. [usado 2026-12-24] (mejores-herramientas-ia-codigo, suelto)
    Tres pasos de código. Una herramienta para cada uno.
 
    Aplicar el cambio en el repo, con diffs: Cursor. Diseñar el enfoque y pegar un snippet: ChatGPT. Revisar con calma: Claude.
