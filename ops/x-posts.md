@@ -641,7 +641,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    El fallo habitual: leer el resumen como si fuera la fuente. Abre al menos dos citas.
    <!-- fuente: comparativa perplexity-vs-chatgpt-busqueda. Veredicto: para una pregunta acotada con fuentes que vas a abrir, Perplexity gana. ChatGPT con búsqueda sirve cuando ya estás en un hilo de redacción y solo necesitas contrastar un dato. El fallo habitual: leer el resumen como si fuera la fuente y no abrir dos citas. Hábito: abrir al menos dos fuentes antes de copiar un dato. -->
-128. (mejor-ia-imagenes, suelto)
+128. [usado 2026-12-24] (mejor-ia-imagenes, suelto)
    Error caro: sacar stills de campaña con Runway.
 
    Si el entregable es un moodboard o un still fijo, gana Midjourney.
