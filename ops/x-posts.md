@@ -655,7 +655,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Lo habitual: diseñar en Claude o ChatGPT y ejecutar en Cursor.
    <!-- fuente: comparativa mejores-herramientas-ia-codigo. Veredicto: Cursor para aplicar cambios en el repo con diffs revisables. ChatGPT para diseñar enfoques y desatascar con snippets. Claude para revisar código con calma y leer varios archivos. Combinación habitual: arquitectura y revisión en Claude o ChatGPT, ejecutar y pulir en Cursor. -->
-130. (mejores-herramientas-ia-automatizar, suelto)
+130. [usado 2026-12-25] (mejores-herramientas-ia-automatizar, suelto)
    Lo que casi nadie separa al automatizar: si el flujo es una línea o se ramifica.
 
    Línea recta con un paso de modelo: Zapier. Lienzo, JSON o un aviso a dos sitios: Make.
