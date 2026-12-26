@@ -664,7 +664,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/mejores-herramientas-ia-automatizar/
    <!-- fuente: comparativa mejores-herramientas-ia-automatizar. Veredicto: Zapier para un flujo recto con IA dentro del Zap (Publish solo después de leer Data out). Make para un escenario visual (Run once leído y entonces Activate scenario). Cuando el mismo disparo se ramifica, hay que transformar JSON o el aviso va a dos sitios según un campo, el criterio está en zapier-ai-vs-make. FAQ: la IA no monta el flujo sola. -->
-131. (gemini-resumir-hilo-gmail, suelto)
+131. [usado 2026-12-26] (gemini-resumir-hilo-gmail, suelto)
    Error caro: pedir «resume este hilo» y dar por cerrado lo propuesto.
 
    Prompt:
