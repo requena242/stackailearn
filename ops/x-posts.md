@@ -674,7 +674,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/prompts/gemini-resumir-hilo-gmail/
    <!-- fuente: prompt gemini-resumir-hilo-gmail. El prompt pide resumir solo el hilo, sin redactar respuesta: decisiones, fechas y «no consta» si falta el dato, sin convertir una propuesta en decisión. Ejemplo: Lucía propone el taller (mensaje 1); Marcos confirma sala y hora (mensaje 2); no consta la cifra del catering. -->
-132. (elevenlabs-vs-descript-locucion, suelto)
+132. [usado 2026-12-26] (elevenlabs-vs-descript-locucion, suelto)
    Lo que casi nadie mira al elegir locución: la lista de español.
 
    ElevenLabs, en Multilingual v2, lista Spanish (Spain, Mexico). La ayuda de Descript lista solo Spanish (US).
@@ -701,3 +701,34 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/claude-vs-chatgpt-escritura/
    <!-- fuente: comparativa claude-vs-chatgpt-escritura. Veredicto: ChatGPT para el primer borrador rápido y muchas variantes de tono. Claude para un informe largo con secciones claras, tono uniforme y varias pasadas. Combo habitual: esbozo en ChatGPT, edición fina en Claude. Riesgo de ChatGPT: publicar el primer borrador sin pasada de edición. -->
+135. (midjourney-still-producto, suelto)
+   Error caro: cambiar la luz, el fondo y el ángulo en la misma ronda.
+
+   En el still de producto, mueve una sola variable. Si pruebas otra luz, deja sujeto, plano, fondo y exclusiones.
+
+   El nombre, el precio y el texto de la ficha no van en el JPG. Se montan después.
+   <!-- fuente: prompt midjourney-still-producto. Una variable por ronda. La misma pieza, otra luz: deja sujeto, plano, fondo y exclusiones. El nombre del producto, el precio y el texto de la ficha se montan después, en diseño. -->
+
+136. (notion-ai-notas-reunion, suelto)
+   Publicar el resumen de Notetaker sin abrir las citas guarda frases que el audio no sostiene.
+
+   Antes de transcribir, deja en Notes la agenda y qué hay que decidir. No escribas ahí lo que quieres que haya pasado.
+
+   Al parar, la cita manda. El acta viene después.
+   <!-- fuente: tutorial notion-ai-notas-reunion. Publicar el resumen de Notetaker sin abrir las citas guarda dueños, fechas y frases que el audio no sostiene. Escribe la agenda en Notes antes de transcribir. Error: escribir en Notes lo que quieres que haya pasado. La cita manda. El acta viene después, en la misma página. -->
+
+137. (kling-vs-runway-clip, suelto)
+   Para el primer clip con el coste escrito, Kling pierde. Gana Runway.
+
+   Gen-4 Turbo: 5 créditos por segundo. Una acción, una cámara, 5 segundos.
+
+   Si el still es la escena y diriges al sujeto con «sujeto + movimiento», usa Kling.
+   <!-- fuente: comparativa kling-vs-runway-clip. Veredicto: para el primer clip cuando quieres contar el coste antes de generar (una acción, una cámara, 5 segundos), Runway. Gen-4 Turbo, 5 créditos por segundo. Para el primer clip cuando el still es la escena y diriges al sujeto con sujeto + movimiento, Kling. -->
+
+138. (gemini-vs-claude-diario, suelto)
+   Si el día ya está en Gmail y Drive, no abras otro chat para un email corto.
+
+   Gemini: email, acta corta, checklist o plan. Claude: el informe que vas a reescribir por capas.
+
+   El panel de Gmail no es el chat de gemini.google.com. Ese chat no ve el hilo abierto.
+   <!-- fuente: comparativa gemini-vs-claude-diario. Veredicto: Gemini cuando el día pasa por Gmail, Drive, Docs o Calendar y el entregable es corto (email, acta, checklist o plan). Claude cuando el entregable es un documento, un informe o un texto que vas a pasar varias veces, reescritura por capas. En el ordenador, Pregunta a Gemini es el panel del hilo, no el chat de gemini.google.com: ese chat no ve el hilo abierto. -->
