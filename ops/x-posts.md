@@ -683,7 +683,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/elevenlabs-vs-descript-locucion/
    <!-- fuente: comparativa elevenlabs-vs-descript-locucion. Multilingual v2 de ElevenLabs lista Spanish (Spain, Mexico). La ayuda de Descript lista solo Spanish (US). Veredicto: ElevenLabs si el entregable es el audio; Descript si la locución vive dentro del vídeo o del episodio. -->
-133. (notebooklm-vs-chatgpt-projects, suelto)
+133. [usado 2026-12-27] (notebooklm-vs-chatgpt-projects, suelto)
    Para un paquete cerrado con cita al pasaje, ChatGPT Projects pierde. Gana NotebookLM.
 
    Si además redactas y varios hilos heredan instrucciones, usa un Project.
