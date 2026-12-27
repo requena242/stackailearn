@@ -692,7 +692,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/notebooklm-vs-chatgpt-projects/
    <!-- fuente: comparativa notebooklm-vs-chatgpt-projects. Veredicto: NotebookLM para un conjunto fijo de material con citas al pasaje, sin mezclar la web. ChatGPT Projects cuando además redactas entregables y varios hilos heredan instrucciones. NotebookLM: solo lo que subes al cuaderno. Riesgo de ChatGPT Projects: asumir que recuerda un archivo que no está en el Project. -->
-134. (claude-vs-chatgpt-escritura, suelto)
+134. [usado 2026-12-27] (claude-vs-chatgpt-escritura, suelto)
    Elegir un solo chat para escribir es un error.
 
    Primer borrador y variantes de tono: ChatGPT. Informe largo, secciones y varias pasadas: Claude.
