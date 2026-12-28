@@ -701,7 +701,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    https://stackailearn.com/es/compare/claude-vs-chatgpt-escritura/
    <!-- fuente: comparativa claude-vs-chatgpt-escritura. Veredicto: ChatGPT para el primer borrador rápido y muchas variantes de tono. Claude para un informe largo con secciones claras, tono uniforme y varias pasadas. Combo habitual: esbozo en ChatGPT, edición fina en Claude. Riesgo de ChatGPT: publicar el primer borrador sin pasada de edición. -->
-135. (midjourney-still-producto, suelto)
+135. [usado 2026-12-28] (midjourney-still-producto, suelto)
    Error caro: cambiar la luz, el fondo y el ángulo en la misma ronda.
 
    En el still de producto, mueve una sola variable. Si pruebas otra luz, deja sujeto, plano, fondo y exclusiones.
@@ -732,3 +732,35 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    El panel de Gmail no es el chat de gemini.google.com. Ese chat no ve el hilo abierto.
    <!-- fuente: comparativa gemini-vs-claude-diario. Veredicto: Gemini cuando el día pasa por Gmail, Drive, Docs o Calendar y el entregable es corto (email, acta, checklist o plan). Claude cuando el entregable es un documento, un informe o un texto que vas a pasar varias veces, reescritura por capas. En el ordenador, Pregunta a Gemini es el panel del hilo, no el chat de gemini.google.com: ese chat no ve el hilo abierto. -->
+
+139. (claude-reescribir-seccion, suelto)
+   Lo que casi nadie pide al aceptar una sección: el control.
+
+   Cuando la des por buena, pide solo: «Marca afirmaciones, cifras y nombres que no estaban en el original.»
+
+   Si una frase tuya es torpe y el hecho se entiende, que no la alise para que suene más profesional.
+   <!-- fuente: prompt claude-reescribir-seccion. Después, el control de honestidad: «Marca afirmaciones, cifras y nombres que no estaban en el original.» Si una frase mía es torpe y el hecho se entiende, no la alises solo para que suene «más profesional». -->
+
+140. (gemini-resumir-hilo-gmail, suelto)
+   Error caro: pegar la URL del correo en la aplicación Gemini.
+
+   La ayuda avisa de que puede inventar o usar un correo más antiguo. Conecta Google Workspace y nombra Gmail.
+
+   Si el panel Pregunta a Gemini no está, pega el hilo. No pegues la URL.
+   <!-- fuente: prompt gemini-resumir-hilo-gmail. En la aplicación Gemini, conecta Google Workspace, nombra Gmail y no pegues la URL del correo: la ayuda avisa de que puede inventar o usar un correo más antiguo. Si el panel no está, pega el hilo. -->
+
+141. (notion-ai-notas-reunion, suelto)
+   En una videollamada, el navegador puede dejarte sin la otra voz.
+
+   Notion documenta que en el navegador solo entra el micrófono. Con auriculares, no transcribe a las demás personas.
+
+   Usa la app de escritorio: captura el micrófono y el audio del sistema.
+   <!-- fuente: tutorial notion-ai-notas-reunion. En una videollamada usa la app de escritorio: captura el micrófono y el audio del sistema. En el navegador solo entra el micrófono; con auriculares, Notion documenta que no transcribe a las demás personas. -->
+
+142. (midjourney-still-producto, suelto)
+   No apiles cinematic, masterpiece ni 8k en un still de producto.
+
+   Rellena sujeto, luz, fondo y lo que no debe salir. Los parámetros van al final.
+
+   Si el nombre tiene que leerse dentro del JPG, este still no lo resuelve.
+   <!-- fuente: prompt midjourney-still-producto. No apiles cinematic, masterpiece ni 8k. Rellena sujeto, luz, fondo y lo que no debe salir. Los parámetros van al final. Si el nombre tiene que leerse dentro del JPG, esta pieza no lo resuelve: ideogram-vs-midjourney-tipografia. -->
