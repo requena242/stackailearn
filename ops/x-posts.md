@@ -717,7 +717,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Al parar, la cita manda. El acta viene después.
    <!-- fuente: tutorial notion-ai-notas-reunion. Publicar el resumen de Notetaker sin abrir las citas guarda dueños, fechas y frases que el audio no sostiene. Escribe la agenda en Notes antes de transcribir. Error: escribir en Notes lo que quieres que haya pasado. La cita manda. El acta viene después, en la misma página. -->
 
-137. (kling-vs-runway-clip, suelto)
+137. [usado 2026-12-29] (kling-vs-runway-clip, suelto)
    Para el primer clip con el coste escrito, Kling pierde. Gana Runway.
 
    Gen-4 Turbo: 5 créditos por segundo. Una acción, una cámara, 5 segundos.
