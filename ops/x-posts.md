@@ -709,7 +709,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    El nombre, el precio y el texto de la ficha no van en el JPG. Se montan después.
    <!-- fuente: prompt midjourney-still-producto. Una variable por ronda. La misma pieza, otra luz: deja sujeto, plano, fondo y exclusiones. El nombre del producto, el precio y el texto de la ficha se montan después, en diseño. -->
 
-136. (notion-ai-notas-reunion, suelto)
+136. [usado 2026-12-29] (notion-ai-notas-reunion, suelto)
    Publicar el resumen de Notetaker sin abrir las citas guarda frases que el audio no sostiene.
 
    Antes de transcribir, deja en Notes la agenda y qué hay que decidir. No escribas ahí lo que quieres que haya pasado.
