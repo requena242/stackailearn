@@ -725,7 +725,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Si el still es la escena y diriges al sujeto con «sujeto + movimiento», usa Kling.
    <!-- fuente: comparativa kling-vs-runway-clip. Veredicto: para el primer clip cuando quieres contar el coste antes de generar (una acción, una cámara, 5 segundos), Runway. Gen-4 Turbo, 5 créditos por segundo. Para el primer clip cuando el still es la escena y diriges al sujeto con sujeto + movimiento, Kling. -->
 
-138. (gemini-vs-claude-diario, suelto)
+138. [usado 2026-12-30] (gemini-vs-claude-diario, suelto)
    Si el día ya está en Gmail y Drive, no abras otro chat para un email corto.
 
    Gemini: email, acta corta, checklist o plan. Claude: el informe que vas a reescribir por capas.
