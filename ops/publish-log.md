@@ -97,3 +97,4 @@ Una línea por página mergeada.
 | 2026-12-23 | prompt | gemini-resumir-hilo-gmail | Gemini: resumir un hilo de Gmail en decisiones | https://stackailearn.com/es/prompts/gemini-resumir-hilo-gmail/ | https://stackailearn.com/en/prompts/gemini-resumir-hilo-gmail/ |
 | 2026-12-25 | prompt | midjourney-still-producto | Midjourney: still de producto para una ficha | https://stackailearn.com/es/prompts/midjourney-still-producto/ | https://stackailearn.com/en/prompts/midjourney-still-producto/ |
 | 2026-12-28 | prompt | claude-reescribir-seccion | Claude: reescribir una sección sin perder la voz | https://stackailearn.com/es/prompts/claude-reescribir-seccion/ | https://stackailearn.com/en/prompts/claude-reescribir-seccion/ |
+| 2026-12-30 | prompt | chatgpt-mapa-excel | ChatGPT: mapa de un Excel antes de calcular | https://stackailearn.com/es/prompts/chatgpt-mapa-excel/ | https://stackailearn.com/en/prompts/chatgpt-mapa-excel/ |
