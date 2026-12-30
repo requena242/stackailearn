@@ -1,4 +1,5 @@
 import type { Prompt } from "@/types/content";
+import { chatgptMapaExcel } from "./chatgpt-mapa-excel";
 import { chatgptNotasACorreo } from "./chatgpt-notas-a-correo";
 import { claudeAuditarContrato } from "./claude-auditar-contrato";
 import { claudeReescribirSeccion } from "./claude-reescribir-seccion";
@@ -19,4 +20,5 @@ export const catalogPrompts: Prompt[] = [
   notebooklmBriefingDeFuentes,
   geminiResumirHiloGmail,
   midjourneyStillProducto,
+  chatgptMapaExcel,
 ];
