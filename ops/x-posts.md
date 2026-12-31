@@ -741,7 +741,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Si una frase tuya es torpe y el hecho se entiende, que no la alise para que suene más profesional.
    <!-- fuente: prompt claude-reescribir-seccion. Después, el control de honestidad: «Marca afirmaciones, cifras y nombres que no estaban en el original.» Si una frase mía es torpe y el hecho se entiende, no la alises solo para que suene «más profesional». -->
 
-140. (gemini-resumir-hilo-gmail, suelto)
+140. [usado 2026-12-31] (gemini-resumir-hilo-gmail, suelto)
    Error caro: pegar la URL del correo en la aplicación Gemini.
 
    La ayuda avisa de que puede inventar o usar un correo más antiguo. Conecta Google Workspace y nombra Gmail.
@@ -764,3 +764,33 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Si el nombre tiene que leerse dentro del JPG, este still no lo resuelve.
    <!-- fuente: prompt midjourney-still-producto. No apiles cinematic, masterpiece ni 8k. Rellena sujeto, luz, fondo y lo que no debe salir. Los parámetros van al final. Si el nombre tiene que leerse dentro del JPG, esta pieza no lo resuelve: ideogram-vs-midjourney-tipografia. -->
+
+143. (chatgpt-mapa-excel, suelto)
+   Si el CSV empieza con un título, no lo trates como cabecera.
+
+   Dilo en el hueco de la hoja: «La cabecera no está en la fila 1.» Pide que marque esas filas y que no las use como datos.
+
+   Si hay varias hojas, nombra la que importa: «Lista las demás hojas y no las uses.»
+   <!-- fuente: prompt chatgpt-mapa-excel. Si las primeras filas son un título o un preámbulo, dilo en el hueco de la hoja: «La cabecera no está en la fila 1.» Pide que marque esas filas y que no las trate como datos. Varias hojas: nombra la hoja en el hueco. Añade: «Lista las demás hojas y no las uses.» -->
+
+144. (cursor-revisar-pr, suelto)
+   Error caro: mergear un PR porque el check de Bugbot dice success.
+
+   success significa que Bugbot no encontró issues y que no quedan comentarios suyos sin resolver. El alcance y el diff los compruebas tú.
+   <!-- fuente: tutorial cursor-revisar-pr. Mergear en cuanto el check dice success: success significa que Bugbot no encontró issues y que no quedan comentarios suyos sin resolver. El alcance y el diff los compruebas tú. -->
+
+145. (elevenlabs-vs-descript-locucion, suelto)
+   Si el entregable es el audio, gana ElevenLabs. Si la voz vive dentro del proyecto que editas, gana Descript.
+
+   ElevenLabs: guion cerrado, una voz, un archivo que luego pegas en el clip.
+
+   Descript: el guion se escribe en el proyecto, o una toma grabada se sustituye por una voz.
+   <!-- fuente: comparativa elevenlabs-vs-descript-locucion. Veredicto: para una locución cuyo entregable es el audio — un guion ya cerrado, una voz, un archivo que luego pegas en el clip — ElevenLabs. Para una locución que tiene que vivir dentro de un vídeo o un episodio que ya editas por texto — el guion se escribe en el proyecto, o una toma grabada se sustituye por una voz — Descript. -->
+
+146. (notebooklm-estudiar-temario, suelto)
+   Preguntar al cuaderno entero mezcla unidades.
+
+   En NotebookLM, marca solo las fuentes de la unidad de hoy y desmarca el resto.
+
+   Abre la cita en el pasaje antes de guardar lo que vas a repasar.
+   <!-- fuente: tutorial notebooklm-estudiar-temario. Preguntar al cuaderno entero, o copiar la guía de estudio sin abrir la cita, mezcla unidades y deja afirmaciones que el pasaje no sostiene. En el panel Fuentes, marca solo las lecturas de la unidad de hoy y desmarca el resto. Abrir la cita en el pasaje. -->
