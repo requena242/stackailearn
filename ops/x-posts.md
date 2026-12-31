@@ -733,7 +733,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    El panel de Gmail no es el chat de gemini.google.com. Ese chat no ve el hilo abierto.
    <!-- fuente: comparativa gemini-vs-claude-diario. Veredicto: Gemini cuando el día pasa por Gmail, Drive, Docs o Calendar y el entregable es corto (email, acta, checklist o plan). Claude cuando el entregable es un documento, un informe o un texto que vas a pasar varias veces, reescritura por capas. En el ordenador, Pregunta a Gemini es el panel del hilo, no el chat de gemini.google.com: ese chat no ve el hilo abierto. -->
 
-139. (claude-reescribir-seccion, suelto)
+139. [usado 2026-12-31] (claude-reescribir-seccion, suelto)
    Lo que casi nadie pide al aceptar una sección: el control.
 
    Cuando la des por buena, pide solo: «Marca afirmaciones, cifras y nombres que no estaban en el original.»
