@@ -749,7 +749,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Si el panel Pregunta a Gemini no está, pega el hilo. No pegues la URL.
    <!-- fuente: prompt gemini-resumir-hilo-gmail. En la aplicación Gemini, conecta Google Workspace, nombra Gmail y no pegues la URL del correo: la ayuda avisa de que puede inventar o usar un correo más antiguo. Si el panel no está, pega el hilo. -->
 
-141. (notion-ai-notas-reunion, suelto)
+141. [usado 2027-01-01] (notion-ai-notas-reunion, suelto)
    En una videollamada, el navegador puede dejarte sin la otra voz.
 
    Notion documenta que en el navegador solo entra el micrófono. Con auriculares, no transcribe a las demás personas.
