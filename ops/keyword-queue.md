@@ -88,5 +88,5 @@ Una fila = un PR. El bot coge la primera `queued`. Estados: `queued` → `in-pr`
 | 82 | Midjourney: still de producto para una ficha | prompt | `midjourney-still-producto` | published | Mergeado PR #323. Prompt listo y ejemplo de plano (sujeto, luz, fondo, exclusión). Enlaza midjourney-prompts-que-funcionan |
 | 83 | Claude: reescribir una sección sin perder la voz | prompt | `claude-reescribir-seccion` | published | Mergeado PR #330. Ejemplo: un párrafo propio y la sección reescrita. Enlaza claude-escritura-larga |
 | 84 | ChatGPT: mapa de un Excel antes de calcular | prompt | `chatgpt-mapa-excel` | published | Mergeado PR #335. Ejemplo de tabla y mapa de columnas, sin totales inventados. Enlaza chatgpt-analizar-excel |
-| 85 | Cursor: plan de cinco líneas antes de editar | prompt | `cursor-plan-antes-de-editar` | queued | Ejemplo de encargo y plan, sin diff todavía. Enlaza cursor-como-ide-con-ia |
+| 85 | Cursor: plan de cinco líneas antes de editar | prompt | `cursor-plan-antes-de-editar` | in-pr | Ejemplo de encargo y plan, sin diff todavía. Enlaza cursor-como-ide-con-ia |
 | 86 | Perplexity: tres preguntas para una reunión | prompt | `perplexity-preguntas-reunion` | queued | Ejemplo de decisión y preguntas con cita. Enlaza perplexity-preparar-reunion |
