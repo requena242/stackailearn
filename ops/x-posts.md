@@ -757,7 +757,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Usa la app de escritorio: captura el micrófono y el audio del sistema.
    <!-- fuente: tutorial notion-ai-notas-reunion. En una videollamada usa la app de escritorio: captura el micrófono y el audio del sistema. En el navegador solo entra el micrófono; con auriculares, Notion documenta que no transcribe a las demás personas. -->
 
-142. (midjourney-still-producto, suelto)
+142. [usado 2027-01-02] (midjourney-still-producto, suelto)
    No apiles cinematic, masterpiece ni 8k en un still de producto.
 
    Rellena sujeto, luz, fondo y lo que no debe salir. Los parámetros van al final.
