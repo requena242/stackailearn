@@ -765,7 +765,7 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
    Si el nombre tiene que leerse dentro del JPG, este still no lo resuelve.
    <!-- fuente: prompt midjourney-still-producto. No apiles cinematic, masterpiece ni 8k. Rellena sujeto, luz, fondo y lo que no debe salir. Los parámetros van al final. Si el nombre tiene que leerse dentro del JPG, esta pieza no lo resuelve: ideogram-vs-midjourney-tipografia. -->
 
-143. (chatgpt-mapa-excel, suelto)
+143. [usado 2027-01-02] (chatgpt-mapa-excel, suelto)
    Si el CSV empieza con un título, no lo trates como cabecera.
 
    Dilo en el hueco de la hoja: «La cabecera no está en la fila 1.» Pide que marque esas filas y que no las use como datos.
@@ -794,3 +794,33 @@ Desde el #60. El siguiente sin usar es el primer número que no lleva `[usado �
 
    Abre la cita en el pasaje antes de guardar lo que vas a repasar.
    <!-- fuente: tutorial notebooklm-estudiar-temario. Preguntar al cuaderno entero, o copiar la guía de estudio sin abrir la cita, mezcla unidades y deja afirmaciones que el pasaje no sostiene. En el panel Fuentes, marca solo las lecturas de la unidad de hoy y desmarca el resto. Abrir la cita en el pasaje. -->
+
+147. (cursor-plan-antes-de-editar, suelto)
+   Si el plan de Cursor nombra un archivo que no le diste, devuélvelo.
+
+   Deja las rutas en el hueco y pide que el plan no añada ninguna.
+
+   El resto se queda: no editar todavía, cinco líneas y esperar tu OK.
+   <!-- fuente: prompt cursor-plan-antes-de-editar. Ya sabes los archivos: deja las rutas en el hueco y pide que el plan no añada ninguna. Si el plan nombra un archivo que no estaba, devuélvelo. El resto (no editar, cinco líneas, esperar el OK) se queda. -->
+
+148. (claude-reescribir-seccion, suelto)
+   Una sección floja no es motivo para reescribir el documento entero.
+
+   Pega un párrafo que sí enviarías, pega esa sección y pide solo ese bloque.
+
+   La respuesta es la sección reescrita, no un artículo nuevo.
+   <!-- fuente: prompt claude-reescribir-seccion. Sirve cuando una sección de un texto largo está floja y no quieres que Claude alise el resto. Pegas un párrafo que sí enviarías, pegas esa sección y pides solo ese bloque. La respuesta es la sección reescrita, no un artículo nuevo. -->
+
+149. (cursor-revisar-pr, suelto)
+   Si Bugbot pide partir el PR, esa pasada no cuenta como revisión.
+
+   Pasa cuando el PR supera el límite de tamaño. Parte el cambio y vuelve a pedir la revisión.
+   <!-- fuente: tutorial cursor-revisar-pr. Si el PR supera el límite de tamaño, Bugbot deja un comentario pidiendo partir el cambio y esa pasada no cuenta como revisión. -->
+
+150. (gemini-resumir-hilo-gmail, suelto)
+   Si el archivo de Drive y el hilo no dicen lo mismo, no dejes que Gemini elija.
+
+   Añádelo con Añadir fuentes y pide que escriba qué dice cada uno.
+
+   Aunque Fuentes liste el archivo, la ayuda avisa de que puede omitir una fuente o citar un documento que no sostiene la frase.
+   <!-- fuente: prompt gemini-resumir-hilo-gmail. Si el alcance está en un Documento, una Hoja, una Presentación o un PDF ya subido a Drive, añádelo con Añadir fuentes. Pide que, si el archivo y el hilo no coinciden, escriba qué dice cada uno y no elija. Aunque Fuentes liste el archivo, la ayuda avisa de que Gemini puede omitir una fuente, citar un documento que no sostiene la frase o inventarse una fuente. -->
